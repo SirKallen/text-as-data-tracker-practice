@@ -42,7 +42,7 @@ h2 a{color:inherit;text-decoration:none}h2 a:hover{text-decoration:underline;tex
 mark{color:inherit;padding:1px 3px;margin:0 -1px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .acts{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;margin-top:10px}
 .go{background:var(--ink);color:#fff;text-decoration:none;padding:7px 14px;font-weight:500}.go:hover{background:var(--act)}
-.own{margin:16px 0 0}
+.own{margin:16px 0 0}.weak{margin:16px 0 0;font-weight:700}.weak:empty{display:none}
 .empty{padding:40px 0;max-width:60ch}
 #more{margin:26px 0;border:1.5px solid var(--ink);background:#fff;padding:11px 20px;cursor:pointer}
 #more:hover{background:var(--wash)}
@@ -59,7 +59,8 @@ footer{padding:36px 0 60px;color:var(--soft)}
 <header>
  <h1 id="title">Text as Data Tracker</h1>
  <p class="lede" id="lede">Loading papers.</p>
- <p class="own"><a href="reader.html">Practice with your own PDF</a><span id="own"></span></p>
+ <p class="weak" id="weak"></p>
+ <p class="own"><a href="reader.html">Use your own PDF</a><span id="own"></span></p>
  <div id="warn"></div>
 </header>
 <div class="cols">
@@ -84,7 +85,7 @@ const safe=u=>/^https?:\/\//i.test(u)?u:"#";
 const id=p=>p.id;
 const work=p=>{try{return JSON.parse(localStorage.getItem("work:"+id(p)))}catch{return null}};
 const progress=w=>{const g=Object.values(w?.parts||{}).map(x=>x.grade).filter(Boolean);return g.length?g.filter(x=>x=="match").length+" of "+g.length+" matched":w&&Object.values(w.parts).some(x=>x.marks.length||x.note||x.none)?"In progress":""};
-let D,limit=30,F={methods:new Set,fields:new Set,kind:new Set,saved:new Set,read:new Set},saved=new Set;
+let tests={},D,limit=30,F={methods:new Set,fields:new Set,kind:new Set,saved:new Set,read:new Set},saved=new Set;
 try{saved=new Set(JSON.parse(localStorage.getItem("saved")||"[]"))}catch{}
 const fmt=d=>new Date(d+"T12:00:00Z").toLocaleDateString(undefined,{year:"numeric",month:"short",day:"numeric",timeZone:"UTC"});
 
@@ -102,7 +103,7 @@ function match(p,skip){
   if(skip!="fields"&&F.fields.size&&!p.fields.some(m=>F.fields.has(m)))return false;
   if(skip!="kind"&&F.kind.size&&!F.kind.has(p.kind))return false;
   if(skip!="saved"&&F.saved.size&&!saved.has(id(p)))return false;
-  if(skip!="read"&&F.read.size&&![...F.read].every(o=>o=="ready"?p.pdf:p._w))return false;
+  if(skip!="read"&&F.read.size&&![...F.read].every(o=>o=="test"?tests[p.id]:o=="done"?p._r:o=="ready"?p.pdf:p._w))return false;
   const n=$("days").value;if(n&&p.date<new Date(Date.now()-n*864e5).toISOString().slice(0,10))return false;
   return $("q").value.toLowerCase().split(/\s+/).filter(Boolean).every(w=>p._t.includes(w));
 }
@@ -120,7 +121,7 @@ function side(){
       b.onclick=()=>{F[key].has(o)?F[key].delete(o):F[key].add(o);limit=30;render()};fs.append(b)});
     return fs};
   $("side").replaceChildren(
-    group("Reading practice","read",["ready","begun"],(p,o)=>o=="ready"?!!p.pdf:!!p._w,o=>o=="ready"?"Opens in one click":"Practiced or in progress"),
+    group("Reading practice","read",["test","done","ready","begun"],(p,o)=>!!(o=="test"?tests[p.id]:o=="done"?p._r:o=="ready"?p.pdf:p._w),o=>({test:"Test ready",done:"Test taken",ready:"PDF opens in one click",begun:"Parts marked"})[o]),
     group("Method","methods",D.methods,(p,o)=>p.methods.includes(o)),
     group("Field","fields",D.fields,(p,o)=>p.fields.includes(o)),
     group("Status","kind",["preprint","published"],(p,o)=>p.kind==o,o=>kindName[o]),
@@ -134,13 +135,13 @@ function card(p){
   const by=el("p",{className:"by"},(au?au+". ":"")+fmt(p.date)+". ");
   const seen=new Set;p.versions.forEach(v=>{const n=v.venue||v.source;if(seen.has(n))return;if(seen.size)by.append(", ");seen.add(n);
     by.append(el("a",{href:safe(v.url),target:"_blank",rel:"noopener"},n))});
-  const a=el("article",{},el("h2",{},el("a",{href:"reader.html?id="+encodeURIComponent(p.id)},...highlight(p.title,p.hits))),by);
+  const a=el("article",{},el("h2",{},el("a",{href:(tests[p.id]?"test":"reader")+".html?id="+encodeURIComponent(p.id)},...highlight(p.title,p.hits))),by);
   const acts=el("div",{className:"acts"});
-  acts.append(el("a",{className:"go",href:"reader.html?id="+encodeURIComponent(p.id)},p._w?"Continue practice":"Practice reading"));
+  acts.append(...(tests[p.id]?[el("a",{className:"go",href:"test.html?id="+encodeURIComponent(p.id)},p._r?"Review or retake test":"Take the test"),el("a",{href:"reader.html?id="+encodeURIComponent(p.id)},"Mark the parts")]:[el("a",{className:"go",href:"reader.html?id="+encodeURIComponent(p.id)},"Mark the parts"),el("a",{href:"test.html?id="+encodeURIComponent(p.id)},"Make a test")]));
   if(p.abstract){const first=blurb(p.abstract),abs=el("p",{className:"abs"},...highlight(first,p.hits));a.append(abs);
     if(first!=p.abstract){const t=el("button",{className:"link",type:"button",title:"The abstract usually gives away the findings"},"Show full abstract");t.setAttribute("aria-expanded","false");let open=false;
       t.onclick=()=>{open=!open;abs.replaceChildren(...highlight(open?p.abstract:first,p.hits));t.textContent=open?"Hide full abstract":"Show full abstract";t.setAttribute("aria-expanded",open)};acts.append(t)}}
-  if(p._w)by.append(". "+p._w);
+  if(p._w)by.append(". Parts: "+p._w);if(p._r)by.append(". Test: "+p._r);
   const s=el("button",{className:"link",type:"button"},saved.has(id(p))?"Remove from saved":"Save paper");
   s.onclick=()=>{const k=id(p);saved.has(k)?saved.delete(k):saved.add(k);try{localStorage.setItem("saved",JSON.stringify([...saved]))}catch{}
     s.textContent=saved.has(k)?"Remove from saved":"Save paper";F.saved.size?render():side()};
@@ -168,10 +169,15 @@ $("days").onchange=$("sort").onchange=()=>{limit=30;render()};
 $("more").onclick=()=>{limit+=30;render()};$("bib").onclick=bibtex;
 $("clear").onclick=()=>{$("q").value=$("days").value="";for(const s of Object.values(F))s.clear();render();$("q").focus()};
 $("show").onclick=()=>{const o=$("side").classList.toggle("open");$("show").textContent=o?"Hide filters":"Show filters";$("show").setAttribute("aria-expanded",o)};
-fetch("data/papers.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
-  D=d;D.papers.forEach(p=>{p._w=progress(work(p));p._t=[p.title,p.abstract,...p.authors,...p.versions.map(v=>v.venue)].join(" ").toLowerCase()});
+// Adds up every test taken in this browser to find the question type missed most.
+try{const n={};for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(!k.startsWith("result:"))continue;for(const [t,[r,o]] of Object.entries(JSON.parse(localStorage.getItem(k)).types)){n[t]=n[t]||[0,0];n[t][0]+=r;n[t][1]+=o}}
+const w=Object.entries(n).filter(([,[r,o]])=>o>=3&&r<o).sort((a,b)=>a[1][0]/a[1][1]-b[1][0]/b[1][1])[0];
+if(w)$("weak").textContent="Practice next: "+w[0]+". You have "+w[1][0]+" of "+w[1][1]+" right so far."}catch{}
+Promise.all([fetch("data/papers.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw 0;return r.json()}),fetch("data/tests/index.json",{cache:"no-cache"}).then(r=>r.ok?r.json():{}).catch(()=>({}))]).then(([d,t])=>{
+  tests=t.ready||{};
+  D=d;D.papers.forEach(p=>{p._w=progress(work(p));try{const r=JSON.parse(localStorage.getItem("result:"+p.id));p._r=r?r.right+" of "+r.of:""}catch{p._r=""}p._t=[p.title,p.abstract,...p.authors,...p.versions.map(v=>v.venue)].join(" ").toLowerCase()});
   document.title=$("title").textContent=d.title;
-  $("lede").textContent="New computational social science research that treats text as data, gathered daily. Pick a paper, mark its key parts yourself, then check them against the site\u2019s answers."+(d.updated?" Last updated "+new Date(d.updated).toLocaleString(undefined,{dateStyle:"medium",timeStyle:"short"})+".":"");
+  $("lede").textContent="New computational social science research that treats text as data, gathered daily. Take a timed reading test on a paper, or mark its key parts yourself and check them."+(d.updated?" Last updated "+new Date(d.updated).toLocaleString(undefined,{dateStyle:"medium",timeStyle:"short"})+".":"");
   const bad=Object.entries(d.sources||{}).filter(([,s])=>s.error).map(([n])=>n);
   if(bad.length)$("warn").append(el("p",{className:"warn"},"The last update could not reach "+bad.join(" or ")+". Newer papers from there will appear after the next successful update."));
   render();

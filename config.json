@@ -5,6 +5,7 @@
   "pdf_keep": 120,
   "pdf_new_per_run": 40,
   "pdf_max_mb": 6,
+  "tests_per_day": 5,
   "contact_email": "",
   "search_phrases": [
     "text as data", "computational text analysis", "automated text analysis",

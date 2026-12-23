@@ -1,6 +1,4 @@
-import * as pdfjs from "./vendor/pdfjs/pdf.min.mjs";
-const base = new URL("./vendor/pdfjs/", import.meta.url).href;
-pdfjs.GlobalWorkerOptions.workerSrc = base + "pdf.worker.min.mjs";
+import { pdfjs, openDoc, $, el, safe, store, db, findPaper } from "./common.js";
 
 // The Gemini model used for detailed answers. Change it here if Google retires this one.
 const MODEL = "gemini-3.8-flash";
@@ -25,26 +23,6 @@ const PARTS = [
 ];
 const part = id => PARTS.find(p => p.id == id);
 
-const $ = id => document.getElementById(id);
-const el = (t, p = {}, ...k) => { const e = Object.assign(document.createElement(t), p); e.append(...k); return e; };
-const safe = u => /^https?:\/\//i.test(u || "") ? u : "#";
-const store = {
-  get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } },
-  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* storage is off or full */ } },
-};
-
-// PDFs you add are kept in this browser, so each one only has to be added once.
-const db = (mode, run) => new Promise((ok, no) => {
-  const open = indexedDB.open("reader", 1);
-  open.onupgradeneeded = () => open.result.createObjectStore("pdf");
-  open.onerror = () => no(open.error);
-  open.onsuccess = () => {
-    const tx = open.result.transaction("pdf", mode), r = run(tx.objectStore("pdf"));
-    tx.oncomplete = () => { open.result.close(); ok(r.result); };
-    tx.onerror = tx.onabort = () => no(tx.error);
-  };
-});
-
 let id = new URLSearchParams(location.search).get("id"), paper = null, work = null;
 let pdf = null, pages = [], text = "", scale = 1, busy = false, problem = "", generation = 0;
 
@@ -52,7 +30,7 @@ let pdf = null, pages = [], text = "", scale = 1, busy = false, problem = "", ge
 
 async function boot() {
   if (id) {
-    try { paper = (await (await fetch("data/papers.json", { cache: "no-cache" })).json()).papers.find(p => p.id == id); } catch { /* own files still work */ }
+    paper = await findPaper(id);
     const own = store.get("own", {})[id];
     if (paper || own) $("title").textContent = document.title = paper ? paper.title : own;
     const kept = await db("readonly", s => s.get(id)).catch(() => null);
@@ -102,7 +80,7 @@ async function openPdf(bytes) {
   $("start").hidden = false;
   $("start").replaceChildren(el("p", {}, "Opening the paper."));
   try {
-    pdf = await pdfjs.getDocument({ data: new Uint8Array(bytes), standardFontDataUrl: base + "standard_fonts/", wasmUrl: base + "wasm/" }).promise;
+    pdf = await openDoc(bytes);
     pages = []; text = "";
     for (let n = 1; n <= pdf.numPages; n++) {
       const p = await pdf.getPage(n), content = await p.getTextContent(), items = [];
@@ -120,6 +98,7 @@ async function openPdf(bytes) {
     return askForFile("This PDF could not be opened. It may be damaged or locked with a password.");
   }
   $("start").hidden = true; $("zoom").hidden = false;
+  $("test").hidden = false; $("test").href = "test.html?id=" + encodeURIComponent(id);
   work = store.get("work:" + id, null) || { parts: {} };
   for (const p of PARTS) work.parts[p.id] = { marks: [], note: "", none: false, checked: false, grade: "", ...work.parts[p.id] };
   if (text.replace(/\s/g, "").length < 500) problem = "This PDF looks like a scan, so its text cannot be selected or checked. Try another copy of the paper.";
