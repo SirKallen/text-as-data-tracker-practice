@@ -1,6 +1,6 @@
 {
 "title": "Text as Data Tracker",
-"updated": "2026-12-23T00:22:06+00:00",
+"updated": "2026-12-23T00:38:08+00:00",
 "methods": [
 "Topic models",
 "Sentiment and stance",
@@ -37,6 +37,88 @@
 }
 },
 "papers": [
+{
+"title": "Moral framing and narrative complexity predict differences in movie preferences",
+"abstract": "Do cultural disagreements reflect political conflict over competing moral values or differences in artistic taste? Using natural language processing and large language models, we analyzed ~10,000 US movie scripts and ~5.6 million online movie reviews. In preregistered models, we then tested whether moral framing—the balance between liberal- and conservative-associated moral foundations—and narrative complexity predict polarized ratings between critics and audiences and within audiences. Critics’ ratings were relatively more favorable when scripts’ liberal-associated moral language was more salient or more negatively valenced, narrowing the gap to audiences. Within audiences, polarized movie ratings were predicted by divergent moral framings of the reviews but not of the scripts. Importantly, critics favored complex movies more than audiences, and simpler movies showed both larger critic–audience gaps and within-audience polarization. Cultural disagreement may thus reflect distinct processes, with moral values shaping how viewers express judgments and narrative complexity predicting when they disagree.",
+"authors": [
+"Olaf Borghi",
+"Mehmet Tan Günes",
+"Manos Tsakiris",
+"Claus Lamm",
+"Mauricio J.D. Martins"
+],
+"date": "2026-12-22",
+"url": "https://doi.org/10.31234/fbqw2_v1",
+"doi": "10.31234/fbqw2",
+"kind": "preprint",
+"pdf_url": "https://osf.io/fbqw2_v1/download",
+"license": "https://creativecommons.org/licenses/by/4.0/legalcode",
+"versions": [
+{
+"source": "PsyArXiv",
+"venue": "PsyArXiv",
+"url": "https://doi.org/10.31234/fbqw2_v1"
+}
+],
+"score": 5.0,
+"methods": [
+"Content and discourse"
+],
+"fields": [
+"Politics",
+"Society and culture"
+],
+"hits": {
+"Content and discourse": [
+"natural language processing"
+]
+},
+"first_seen": "2026-12-23",
+"id": "70cea8f93a69c98b",
+"pdf": "",
+"pdf_tries": 1
+},
+{
+"title": "Statistical and computational methods for youth mental health: protocol for a scoping review of validation, equity and racial safety",
+"abstract": "Background Statistical and computational methods are increasingly used to detect, predict, monitor and support mental health, such as depression, anxiety, suicidality or self-harm, in young people. They range from statistical prediction models developed within frequentist or Bayesian frameworks to machine learning, natural language processing (NLP) and large language model (LLM)-based conversational agents (CA). Whether these methods are ready for clinical and population health use depends not only on predictive performance but also on their validity, generalizability, safety and quantification of uncertainty. Reported model performance is typically averaged across heterogeneous development populations, so poorer performance in racialized groups can go undetected. Outcome prevalence, symptom expression, help-seeking and documentation may differ between racialized young people and those from majority groups, as well as among racialized groups, largely due to structural racism and unequal access to care. This scoping review will map the statistical models, computational methods and CA developed for youth mental health, and examine how validation, equity and racial safety are considered, evaluated and reported. The findings will inform a racial safety evaluation framework applicable to mental health and other conditions. Methods The review will follow JBI formerly the Joanna Briggs Institute methodology and Preferred Reporting Items for Systematic reviews and Meta-Analyses extension for Scoping Reviews. We will search MEDLINE, Embase, PsycINFO, CINAHL, Web of Science, IEEE Xplore and the ACM Digital Library for studies published from January 1, 2017, to the date of the final search. Eligible studies will develop, validate or evaluate prediction models or CA for mental health in young people aged 10–24 years, using routinely collected or digitally generated data. Two reviewers will independently screen studies and chart data on modelling approach, inferential framework, data sources, validation strategy, discrimination and calibration, uncertainty quantification and subgroup performance. Racial safety indicators will also be charted, including how race and ethnicity were defined and used, sample composition, race-stratified performance, bias mitigation and engagement with racially marginalized population in development or validation of these tools. Reporting completeness will be assessed against Transparent Reporting of Multivariable Prediction Model for Individual Prognosis or Diagnosis (TRIPOD) +AI, TRIPOD-LLM and the Chatbot Assessment Reporting Tool in a stratified random sample of up to 100 included studies. The proportions of studies reporting key practices will be estimated using descriptive statistics such as frequency and percentages. Ethics and dissemination Ethical approval is not required, because the review uses published data only. The protocol pre-specifies two outputs drawn from a single search. The first is an evidence map comparing statistical and computational methods and evaluation practices across modelling approaches. The second is an in-depth analysis of racial safety and evaluation in CA applications. Findings will be disseminated through peer-reviewed publications, and conference presentations.",
+"authors": [
+"Sheriff Ibrahim",
+"Opeyemi Afolabi",
+"Marta Maslej",
+"Laura Sikstron",
+"Hayley A. Hamilton"
+],
+"date": "2026-12-22",
+"url": "https://doi.org/10.31234/j9uv9_v1",
+"doi": "10.31234/j9uv9",
+"kind": "preprint",
+"pdf_url": "https://osf.io/j9uv9_v1/download",
+"license": "https://creativecommons.org/licenses/by/4.0/legalcode",
+"versions": [
+{
+"source": "PsyArXiv",
+"venue": "PsyArXiv",
+"url": "https://doi.org/10.31234/j9uv9_v1"
+}
+],
+"score": 5.0,
+"methods": [
+"Content and discourse"
+],
+"fields": [
+"Society and culture",
+"Health and climate"
+],
+"hits": {
+"Content and discourse": [
+"natural language processing"
+]
+},
+"first_seen": "2026-12-23",
+"id": "fb75e16cad37d0ba",
+"pdf": "",
+"pdf_tries": 1
+},
 {
 "title": "How Much Labelled Data Is Needed? A Simulation Study of Prompt Evaluation Workflows for LLM-Based Text Annotation",
 "abstract": "Large language models (LLMs) are increasingly used in computational social science to annotate text at scale. Annotation workflows rely on limited labelled data to compare prompts, inspect errors, refine instructions, and evaluate performance. Reusing these data can lead to optimistically biased performance estimates. We present a simulation study comparing two data-reuse baselines, a two-way development/evaluation split, and three variants of the three-way Explore-Select-Evaluate (ESE) workflow. Candidate prompts are fixed in advance, revised without inspecting individual errors, or revised in response to observed errors. For error-driven revisions, we vary the extent to which improvements generalise beyond the inspected texts. Across 4,083 scenarios and 5.9 million workflow-level records, workflows with untouched evaluation data yielded essentially unbiased performance estimates and close-to-nominal interval coverage, whereas data reuse inflated reported accuracy by up to 12 percentage points. The benefits of a separate Select stage depended on how prompts were developed. With fixed candidates or blind revisions, ESE selected slightly weaker prompts than the two-way split. When revisions primarily improved performance on inspected texts, ESE yielded accuracy gains of up to 2 percentage points, particularly when Select scores guided iterative development. Conversely, when revisions generalised well, ESE incurred accuracy losses of up to 3 percentage points at small sample sizes. Holding out 30-50% of labelled data for evaluation, achieving a mean 95% confidence interval half-width of at most 5 percentage points required approximately 350-900 labelled items, depending on underlying accuracy. Reducing the half-width to 3 percentage points required approximately 950-2,500 items.",
@@ -407,7 +489,7 @@
 "first_seen": "2026-12-23",
 "id": "9cd5d599b6eddd02",
 "pdf": "",
-"pdf_tries": 1
+"pdf_tries": 2
 },
 {
 "title": "Destination Images and Local Cultural Visibility in China’s Borderland Cities: Implications for Sustainable Tourism Development",
@@ -895,8 +977,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "cdb1d529c558da3e",
-"pdf": "pdfs/cdb1d529c558da3e.pdf",
-"pdf_tries": 0
+"pdf": "",
+"pdf_tries": 1
 },
 {
 "title": "Classical, BiLSTM, IndoBERT, and mBERT Models for Low-Resource Indonesian Tourism Sentiment Analysis: A Case Study of Melung Tourism Village",
@@ -975,6 +1057,43 @@
 "pdf_tries": 0
 },
 {
+"title": "Beyond AI Adoption: The Emerging Place of Artificial Intelligence in Black Parenting During Early Childhood",
+"abstract": "The relevance of technology to parenting depends, in part, on what parents seek to accomplish in raising their children. Drawing on scholarship on Black family cultural wealth and domestication theory, this exploratory study examined the emerging place of artificial intelligence (AI) in Black parenting during early childhood. Data from a national survey subsample of 202 non-Hispanic Black parents and caregivers of children from birth through age eight were examined using descriptive analyses, logistic regression, and qualitative content analysis. Although 88.6% reported personal AI use, 51.5% reported using technologies they believed incorporated AI with their children. Reported AI use with children was positively associated with the early elementary years relative to infancy and toddlerhood, greater perceived AI familiarity, and more frequent technology-related decision-making. Among parents reporting nonuse or uncertainty, educational and developmental value was the most frequently expressed consideration for potential use; some expressed no interest in using AI. The findings suggest that personal AI use does not necessarily extend to parenting and that nonuse may reflect parents’ judgments about what serves their children.",
+"authors": [
+"Dalhia D. Lloyd"
+],
+"date": "2026-12-20",
+"url": "https://doi.org/10.31234/33wr4_v1",
+"doi": "10.31234/33wr4",
+"kind": "preprint",
+"pdf_url": "https://osf.io/33wr4_v1/download",
+"license": "https://creativecommons.org/licenses/by/4.0/legalcode",
+"versions": [
+{
+"source": "PsyArXiv",
+"venue": "PsyArXiv",
+"url": "https://doi.org/10.31234/33wr4_v1"
+}
+],
+"score": 5.0,
+"methods": [
+"Content and discourse"
+],
+"fields": [
+"Education",
+"Society and culture"
+],
+"hits": {
+"Content and discourse": [
+"content analysis"
+]
+},
+"first_seen": "2026-12-23",
+"id": "6b35456fc8b99f65",
+"pdf": "",
+"pdf_tries": 1
+},
+{
 "title": "UConStance: From Utterance-Level to Evidence-Grounded User-Level Conversational Stance Detection",
 "abstract": "Conversational stance detection aims to interpret attitudes toward specific targets in discussions, yet understanding a user's overall stance requires identifying evidence across turns rather than in an isolated utterance. However, existing studies largely focus on utterance-level stance toward predefined topics or entities, leaving users' overall stances in the conversation and their evidence underexplored. To address this gap, we introduce UConStance, a user-level conversational stance detection benchmark containing 2,250 conversations, 204,803 utterances, 10,328 annotated users, and 19,648 evidence annotations. UConStance uses natural-language claims from social-media discussions as targets, annotates a user's overall stance across the conversation, and grounds a stance in the user's own utterances. We evaluate seven large language models (LLMs) under multiple input settings to systematically evaluate their capabilities in user-level conversational stance detection and evidence grounding. We further propose TRACE, Tree-path Reasoning with Anchored Confidence Evidence, which constructs a user-centric information-relation tree, identifies evidence from its reasoning paths, and predicts stance by aggregating evidence-grounded paths. Experimental results show that TRACE consistently outperforms representative baselines, demonstrating the effectiveness of structured reasoning paths for user-level conversational stance detection. Data is available on https://github.com/xyfyyds/UconStance",
 "authors": [
@@ -1013,6 +1132,42 @@
 "first_seen": "2026-12-23",
 "id": "dac61572ed2e52e0",
 "pdf": ""
+},
+{
+"title": "Jingle and Jangle Fallacies in the Measurement of Gender Dysphoria, Congruence, and Euphoria: An Item-Content Analysis of 20 Instruments",
+"abstract": "Scales that share the label gender dysphoria may measure different things (the jingle fallacy), and scales with different labels may measure the same things (the jangle fallacy). This study examined both possibilities at the level of item content. A structured literature search identified 20 self-report instruments with accessible item wording: 12 labeled as dysphoria or distress, five as congruence, affirmation, or euphoria, and three as adjacent constructs. Their 368 items were coded into 55 content categories, each marked as direct (explicit target of an item) or indirect (implied, exemplified, or conditional). Overlap was quantified with the Jaccard index. Mean overlap across the 190 pairs was .19. Dysphoria-labeled scales overlapped with one another (.22) only slightly more than with congruence-labeled scales (.17), and the label did not reliably predict shared content (permutation p = .062). No content category appeared in all 12 dysphoria scales. Five of them shared no category with the Gender Dysphoria Triggers Scale, whose closest match was the Gender Euphoria Scale. Results were similar under direct-only and weighted coding. Studies of gender dysphoria may thus measure different mixtures of bodily distress, social experience, identity, and role expectations, which limits meta-analytic pooling and the interpretation of treatment outcomes. Scores should not be assumed interchangeable, and associations between dysphoria and congruence measures may partly reflect shared item content. Studies should specify the component assessed, and the field needs agreed core content developed with transgender and nonbinary people.",
+"authors": [
+"Ellie Bastos Degobi"
+],
+"date": "2026-12-20",
+"url": "https://doi.org/10.31234/hujrb_v1",
+"doi": "10.31234/hujrb",
+"kind": "preprint",
+"pdf_url": "https://osf.io/hujrb_v1/download",
+"license": "https://creativecommons.org/licenses/by/4.0/legalcode",
+"versions": [
+{
+"source": "PsyArXiv",
+"venue": "PsyArXiv",
+"url": "https://doi.org/10.31234/hujrb_v1"
+}
+],
+"score": 4.5,
+"methods": [
+"Content and discourse"
+],
+"fields": [
+"Society and culture"
+],
+"hits": {
+"Content and discourse": [
+"Content Analysis"
+]
+},
+"first_seen": "2026-12-23",
+"id": "46294f4fbc20fcd2",
+"pdf": "",
+"pdf_tries": 1
 },
 {
 "title": "Corporate Social Responsibility Performance Through Tone and Readability: Evidence from FTSE 350",
@@ -1446,8 +1601,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "bac1ea0faa09b80f",
-"pdf": "pdfs/bac1ea0faa09b80f.pdf",
-"pdf_tries": 0
+"pdf": "",
+"pdf_tries": 1
 },
 {
 "title": "Emotional solidarity in the cracks of platforms: menopausal women's UGC practices on Xiaohongshu and the limits of empowerment",
@@ -1531,7 +1686,7 @@
 "first_seen": "2026-12-23",
 "id": "ee9413be26767c69",
 "pdf": "",
-"pdf_tries": 1
+"pdf_tries": 2
 },
 {
 "title": "Climate-Change Fake News on X: Post-truth, Populism and Disinformation in Mediterranean Wildfire Debates",
@@ -1609,8 +1764,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "f772be4f2ad1588f",
-"pdf_tries": 0,
-"pdf": "pdfs/f772be4f2ad1588f.pdf"
+"pdf_tries": 1,
+"pdf": ""
 },
 {
 "title": "Visitor Sentiment Across 40 Heritage Sites in China: Environmental and Cultural Associations Revealed by Explainable Machine Learning",
@@ -1893,6 +2048,48 @@
 "pdf_tries": 0
 },
 {
+"title": "Digital journaling for wellbeing enhancement",
+"abstract": "Background: Traditional journaling can support reflection, but it often lacks structure, feedback, and guidance, which may limit sustained engagement and emotional pattern recognition. Digital technologies, particularly large language models, offer opportunities to create structured, interactive journaling tools that support introspection and self-awareness. Methods: Participants (N = 72 eligible of 265 enrolled) completed a 14-day smartphone-based journaling intervention delivered through a custom rule-based Telegram chatbot, which sent daily reminders asking for text or voice entries. Participants were randomised to emotional feedback, cognitive feedback, or no feedback; every three days, participants in the feedback conditions received GPT-4-generated summaries of their recent journal entries. We assessed changes in mental health scores and extracted linguistic features using bag-of-words and transformer-based emotion classifier approaches. Results: Significant improvements were observed in wellbeing (+5.3%), anxiety (-6.7%), and depression (-6.9%) across the sample, though with no reliable differences between feedback arms. Over time, participants’ language changed: positive affect and joy increased, while cognitive processing vocabulary and nervousness decreased. Linguistic markers also correlated with post-study mental health scores; participants who wrote with more positive emotion and less cognitive language showed better wellbeing and lower anxiety and depression. Qualitative post-study feedback was predominantly positive, emphasising engagement, comfort, and emotional support. Conclusions: Journaling through a mobile chat interface was found to be an acceptable and promising wellbeing support tool, resulting in mental health improvements and allowing for capture of linguistic data at scale. The current study underscores the potential of NLP in mental health monitoring and personalised intervention development, though further research is needed to validate these findings in larger and more diverse populations.",
+"authors": [
+"Joanna Kuc",
+"Daniel Robert Lametti",
+"Bronte Mckeown",
+"Subigya Nepal",
+"Oana-Maria Camburu",
+"Jeremy I Skipper"
+],
+"date": "2026-12-18",
+"url": "https://doi.org/10.31234/zmuf5_v1",
+"doi": "10.31234/zmuf5",
+"kind": "preprint",
+"pdf_url": "https://osf.io/zmuf5_v1/download",
+"license": "https://creativecommons.org/licenses/by/4.0/legalcode",
+"versions": [
+{
+"source": "PsyArXiv",
+"venue": "PsyArXiv",
+"url": "https://doi.org/10.31234/zmuf5_v1"
+}
+],
+"score": 5.0,
+"methods": [
+"Sentiment and stance"
+],
+"fields": [
+"Media and platforms",
+"Health and climate"
+],
+"hits": {
+"Sentiment and stance": [
+"emotion classifier"
+]
+},
+"first_seen": "2026-12-23",
+"id": "fcb55f9b4f87c00e",
+"pdf": "",
+"pdf_tries": 1
+},
+{
 "title": "Can a Distilled BiLSTM Replace an LLM for Fast Financial Sentiment Analysis?",
 "abstract": "Large Language Models (LLMs) are strong at financial sentiment classification, yet API latency, token costs, and rate limits constrain real-time production pipelines. Following the experimental protocol of Michelucci and Venturini (2025), this study evaluates whether a compact bidirectional LSTM (447,491 parameters, 1.79 MB in FP32) distilled from LLM teachers can retain accuracy while reducing compute cost and latency. Using the deduplicated Financial PhraseBank benchmark (n = 2,259; test n = 339), Gemini 3.5-Flash-Lite achieves 0.9396 Macro-F1 (94.10% accuracy). On a 5-seed fixed split, a hard-label BiLSTM averages 0.8337 ± 0.1170 Macro-F1 with a Seed 4 collapse (0.6264), whereas pure KL soft distillation reaches 0.8820 ± 0.0097 and mixed CE+KL distillation (λ = 0.5) achieves 0.8895 ± 0.0140 (91.92% accuracy) with zero collapses. Incorporating 1,500 unlabeled TFNS headlines raises mixed distillation to 0.9017 ± 0.0150 Macro-F1 (92.63% accuracy) and improves unseen Wall Street headline generalization (external_tfns_val, n = 2,388). Across 5-split Monte Carlo cross-validation, distillation also mitigates cross-entropy overfitting compared with hard labels (LOR_CE = -0.790 vs. -2.122; COS_CE = 0.872 vs. 0.281). On an Apple M1 Pro CPU, the distilled BiLSTM runs at 0.18 ms/sentence batched (bs = 256) and 1.13 ms/sentence (bs = 1)—476× faster than batched Gemini (85.58 ms median) and 3,545× faster than single calls (~637 ms), with zero API fees (vs. USD 98.08 per 1M requests) and a 244× smaller footprint than FinBERT.",
 "authors": [
@@ -2055,7 +2252,7 @@
 "first_seen": "2026-12-23",
 "id": "a719a6ea193140ac",
 "pdf": "",
-"pdf_tries": 1
+"pdf_tries": 2
 },
 {
 "title": "Identifying Engaging Facebook Content for Actionable Recommendations to Four Partner Community Health Networks Addressing Obesity and Health Inequity: Natural Language Processing–Aided Retrospective Observational Study",
@@ -2433,7 +2630,7 @@
 "first_seen": "2026-12-23",
 "id": "bea6ddc704167405",
 "pdf": "",
-"pdf_tries": 1
+"pdf_tries": 2
 },
 {
 "title": "Natural Language Processing in Education: Research Trends and Future Directions",
@@ -2674,7 +2871,7 @@
 "first_seen": "2026-12-23",
 "id": "acf5d6a95b011fbd",
 "pdf": "",
-"pdf_tries": 1
+"pdf_tries": 2
 },
 {
 "title": "Cultural Narratives and Sentiment Engagement of Game Discourse: Comparing Black Myth: Wukong Discussions on Douyin and TikTok",
@@ -2753,7 +2950,7 @@
 "first_seen": "2026-12-23",
 "id": "800d60b4e68cea9b",
 "pdf": "",
-"pdf_tries": 1
+"pdf_tries": 2
 },
 {
 "title": "Generative AI-based design of cultural heritage VR serious games: Tongzhou section of Grand Canal",
@@ -2873,7 +3070,7 @@
 "first_seen": "2026-12-23",
 "id": "6b9bdf95c604e7b8",
 "pdf": "",
-"pdf_tries": 1
+"pdf_tries": 2
 },
 {
 "title": "ANALISIS SENTIMEN EKSPLORATIF TANTANGAN IMPLEMENTASI KOPDES MERAH PUTIH DENGAN MULTINOMIAL NAIVE BAYES BERBASIS ASPEK",
@@ -2911,8 +3108,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "add4a79f09c87d3c",
-"pdf": "pdfs/add4a79f09c87d3c.pdf",
-"pdf_tries": 0
+"pdf": "",
+"pdf_tries": 1
 },
 {
 "title": "A Comprehensive Review of Sentiment Analysis Using Transformer Model",
@@ -3318,7 +3515,7 @@
 "first_seen": "2026-12-23",
 "id": "8fa1d372e1d8211f",
 "pdf": "",
-"pdf_tries": 1
+"pdf_tries": 2
 },
 {
 "title": "How Platform Workers Experience Algorithmic Management Revealed through Theory-Anchored Topic Modelling and Hierarchical Clustering of Driver and Rider App Reviews",
@@ -3517,7 +3714,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "eb8b1e31f9b29a38",
-"pdf": ""
+"pdf": "pdfs/eb8b1e31f9b29a38.pdf",
+"pdf_tries": 0
 },
 {
 "title": "War, Religion, and Emotion Online: Mapping YouTube Discourse on Gaza",
@@ -3613,7 +3811,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "93738443521f68e2",
-"pdf": ""
+"pdf": "",
+"pdf_tries": 1
 },
 {
 "title": "The ChatGPT Effect on AI-Health Discourse on Reddit (2020-2026): Longitudinal Mixed Methods Analysis",
@@ -3707,7 +3906,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "8747eb18cc1138fb",
-"pdf": ""
+"pdf": "pdfs/8747eb18cc1138fb.pdf",
+"pdf_tries": 0
 },
 {
 "title": "A Computational Text Analysis of the Hebrew Bible: Structure, Vocabulary, Sentiment and Rashi Commentary across the Torah, Nevi’im and Ketuvim",
@@ -3773,7 +3973,8 @@
 "hits": {},
 "first_seen": "2026-12-23",
 "id": "cbd5f7b6c404e977",
-"pdf": ""
+"pdf": "pdfs/cbd5f7b6c404e977.pdf",
+"pdf_tries": 0
 },
 {
 "title": "ANALISIS SENTIMEN KEBIJAKAN PUBLIK PADA MEDIA SOSIAL X MENGGUNAKAN ALGORITMA SUPPORT VECTOR MACHINE (SVM) DAN WORD EMBEDDING",
@@ -3819,7 +4020,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "f01f63637504d4db",
-"pdf": ""
+"pdf": "",
+"pdf_tries": 1
 },
 {
 "title": "Political Perspectives on Japan in 1960s California. The Work of David Abosch and the Academic Debate of His Time",
@@ -3856,7 +4058,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "85bf26a758e55ba1",
-"pdf": ""
+"pdf": "pdfs/85bf26a758e55ba1.pdf",
+"pdf_tries": 0
 },
 {
 "title": "Haïti et le monde en histoire et géographie: COMPARER LES MONDES ET ARGUMENTER AU BACCALAURÉAT · NS4",
@@ -11554,6 +11757,33 @@
 "pdf": ""
 },
 {
+"title": "Stemmatics",
+"abstract": "Lecture 9 for the Text as Data course at UAntwerpen",
+"authors": [
+"Joey McCollum"
+],
+"date": "2026-12-03",
+"url": "https://lirias.kuleuven.be/handle/20.500.12942/798600",
+"doi": "",
+"kind": "published",
+"pdf_url": "https://lirias.kuleuven.be/retrieve/cb1f8184-f8b2-4045-8d53-aec14303217a",
+"license": "other-oa",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Lirias (KU Leuven)",
+"url": "https://lirias.kuleuven.be/handle/20.500.12942/798600"
+}
+],
+"score": 4.0,
+"methods": [],
+"fields": [],
+"hits": {},
+"first_seen": "2026-12-23",
+"id": "4292d3c822d08e38",
+"pdf": ""
+},
+{
 "title": "Extracting Child Maltreatment Features from Australian Child Protection Intake Reports: A Computational Text Analysis Study (Preprint)",
 "abstract": "BACKGROUND Child protection intake reports document notifications containing details of notifier’s concerns, person(s) involved and other detailed relevant information. Although child protection intake reports contain valuable information, their use in statistical reporting is limited by the difficulty of extracting structured information from free-text unstructured data. OBJECTIVE This study aimed to evaluate the technical feasibility of employing a computational text-analysis framework for extracting child maltreatment information from these highly sensitive data sources. METHODS 10,100 South Australian Department for Child Protection (DCP) intake reports were used in this study: 100 redacted reports were manually annotated by domain experts for 13 out of 14 features (age, sex, gender, Aboriginal and Torres Strait Islander status, special health care needs or disabilities, mental, behavioural or neurodevelopmental (MBN) disorders, suicidality, substance use, physical, emotional and sexual abuse acts, and mentions of neglect and injuries), with family household composition being the only non-annotated feature. Aboriginal Torres Strait Islander status was examined solely to verify exclusion following ethics compliance. These annotations were used to develop an annotation guide to be used as a reference for an additional 300 (out of 10,000) randomly selected reports which were used as development (n=100), validation (n=100), and evaluation (n=100) sets for the text mining methods. Subsequently, 10,000 reports were text mined on-site. The text mining pipeline incorporated three rule-based approaches: regular expressions, rule-based with subject-feature linkage, and dictionary-based with regular expressions. RESULTS Our evaluation showed promising performance for all three approaches (F1-Score>0.87) across all features. ‘Physical abuse acts’ and ‘injury mentions’ had the best F1-Scores with 0.936 and 0.950. Text mining 10,000 reports identified 39.6% (n=3,961) of reports containing at least one MBN disorder mention, including 14.8% (n=1,480) linked to children and 13.1% (n=1,307) linked to alleged perpetrators. CONCLUSIONS The results demonstrate that it is feasible to use rule-based approaches to child protection intake reports to extract information previously not available in structured format for research and reporting purposes. To our knowledge, this is the first Australian study to demonstrate the technical feasibility of computational text analysis on sensitive child protection data. Further research is needed to refine the methods and assess their application in practice; findings should be interpreted with caution.",
 "authors": [
@@ -13812,6 +14042,41 @@
 },
 "first_seen": "2026-12-23",
 "id": "9beb262119256e6b",
+"pdf": ""
+},
+{
+"title": "From anatomy to affection: the historical semantics of the Turkic lexeme baɣїr “liver”",
+"abstract": "This article examines the historical semantics of the Turkic lexical family represented by Old Turkic “baɣїr”, Kazakh “bawyr”, Tatar “bavır”, Tuvan “baar”, Khakas “paar”, and cognate forms. It explores how anatomical reference intersects with the linguistic conceptualisation of kinship, affection, compassion, and emotional distress across geographically dispersed Turkic speech communities. The central objective is to reconstruct the relationships among these meanings while distinguishing historically attested semantic developments from analytically plausible interpretations and later cultural reinterpretations. The study reanalyses a previously assembled comparative dataset comprising historical lexicographic attestations, literary passages, contemporary dictionary entries, phraseological units, and proverbs. Its sources encompass Old Uyghur materials, Dīwān Luġāt at-Turk, Kutadgu Bilig, Kipchak lexicography, Old Anatolian Turkish, and selected modern Turkic languages. The methodological framework integrates historical-comparative linguistics, contextual lexicalsemantic analysis, conceptual metaphor and metonymy theory, and a cultural-linguistic account of shared conceptualisations. Particular attention is paid to evidential status: dictionary definitions, contextual meanings, conventionalised figurative expressions, and interpretive reconstructions are evaluated separately. Correspondences between written forms support lexical comparison but are not presented as a comprehensive demonstration of regular phonological developments. The analysis identifies a recurrent polysemous network linking ‘liver’, ‘inner body’, ‘chest/bosom’, ‘emotional interiority’, ‘affection’ and ‘kinship’. Within this network, bodily interiority and physical proximityprovide recurrent motivations for expressions of attachment, protection, adoption, and familial belonging. Metonymic associations between an internal organ and emotional experience interact withmetaphorical mappings through which burning, hardness, and bodily pain articulate suffering and emotional disposition. Historical derivatives glossed as ‘compassionate’ establish that affective meanings are attested in earlier linguistic periods and cannot be treated as exclusively modern innovations. Nevertheless, the available evidence does not warrant arranging all meanings into a single, universallyapplicable sequence of semantic change. Cross-linguistic comparison also reveals substantial asymmetry in the distribution and conventionalisation of individual senses. In contemporary standard Turkish, “bağır” primarily denotes the chest, bosom, or figurative interior, whereas “ciğer” and “karaciğer” conventionally express the anatomical meaning ‘liver’. Such differences demonstrate that cognate vocabulary can preserve shared semantic associations while undergoing divergent lexical specialisation. The article argues that this lexical family constitutes a significant and internally differentiated component of shared Turkic linguistic and cultural heritage. Its contribution lies in connecting diachronic lexical evidence with embodied and culturally mediated meaning construction without conflating semantic recurrence with uninterrupted ritual transmission or exclusive ethnic ownership. By distinguishing lexical inheritance, documented semantic extension, and cultural reinterpretation, the study establishes a transparent analytical framework for future corpus-based investigation of semantic chronology, phraseological conventionalisation, and regional variation. It thereby clarifies both the explanatory value and the evidential limits of using organ vocabulary to investigate the historical articulation of emotion, intimacy, and social relatedness.",
+"authors": [
+"З. Отузбай"
+],
+"date": "2026-12-01",
+"url": "https://doaj.org/article/4f29f6ea56a1462d9d6f47d31b630e25",
+"doi": "",
+"kind": "published",
+"pdf_url": "",
+"license": "cc-by-nc",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Turkic Studies Journal",
+"url": "https://doaj.org/article/4f29f6ea56a1462d9d6f47d31b630e25"
+}
+],
+"score": 4.5,
+"methods": [
+"Embeddings and meaning"
+],
+"fields": [
+"Society and culture"
+],
+"hits": {
+"Embeddings and meaning": [
+"semantic change"
+]
+},
+"first_seen": "2026-12-23",
+"id": "af333b9b5826f9b1",
 "pdf": ""
 },
 {
