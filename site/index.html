@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script src="theme.js"></script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Text as Data Tracker</title>
 <meta name="description" content="Practice reading new computational social science papers that use text as data.">
@@ -12,7 +13,7 @@
 :root{--ink:#1a1c3a;--soft:#5a5d78;--line:#d8dae6;--wash:#f3f4f9;--act:#3036a8;
 --m0:#ffe45c;--m1:#ffbfd0;--m2:#b5dcff;--m3:#b4ecc0;--m4:#dcc9ff;--m5:#ffd0a1}
 *{box-sizing:border-box}
-body{margin:0;background:#fff;color:var(--ink);font:16px/1.55 "Schibsted Grotesk",system-ui,sans-serif}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 "Schibsted Grotesk",system-ui,sans-serif}
 button,input,select{font:inherit;color:inherit}
 a{color:var(--act)}
 :focus-visible{outline:3px solid var(--act);outline-offset:2px}
@@ -20,7 +21,7 @@ a{color:var(--act)}
 header{padding:44px 0 26px}
 h1{font-size:clamp(2.1rem,5.5vw,3.7rem);line-height:1.04;font-weight:800;letter-spacing:-.035em;margin:0 0 14px}
 .lede{max-width:62ch;margin:0;color:var(--soft)}
-.warn{background:#fff3cd;padding:10px 14px;margin:18px 0 0;max-width:75ch}
+.warn{background:var(--warn);padding:10px 14px;margin:18px 0 0;max-width:75ch}
 .cols{display:grid;grid-template-columns:270px minmax(0,1fr);gap:48px;border-top:2px solid var(--ink);padding-top:26px}
 aside{align-self:start;position:sticky;top:20px;max-height:calc(100vh - 40px);overflow:auto;padding:3px}
 fieldset{border:0;padding:0;margin:0 0 26px}
@@ -29,9 +30,9 @@ legend{font-weight:700;padding:0;margin-bottom:8px}
 .f span:first-child{padding:1px 7px;margin-left:-7px}
 .f span:last-child{color:var(--soft);font-variant-numeric:tabular-nums}
 .f:hover span:first-child{text-decoration:underline}
-.f[aria-pressed=true] span:first-child{background:var(--ink)!important;color:#fff}
+.f[aria-pressed=true] span:first-child{background:var(--ink)!important;color:var(--paper)}
 .bar{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:10px}
-.bar input,.bar select{border:1.5px solid var(--ink);background:#fff;padding:10px 12px;min-width:0;border-radius:0;min-height:46px}
+.bar input,.bar select{border:1.5px solid var(--ink);background:var(--paper);padding:10px 12px;min-width:0;border-radius:0;min-height:46px}
 .meta{display:flex;flex-wrap:wrap;gap:6px 20px;align-items:center;margin:14px 0 4px;color:var(--soft)}
 .link{border:0;background:none;color:var(--act);padding:4px 0;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
 article{padding:24px 0;border-bottom:1px solid var(--line)}
@@ -41,10 +42,10 @@ h2 a{color:inherit;text-decoration:none}h2 a:hover{text-decoration:underline;tex
 .abs{margin:10px 0 6px;max-width:72ch;overflow-wrap:anywhere}
 mark{color:inherit;padding:1px 3px;margin:0 -1px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .acts{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;margin-top:10px}
-.go{background:var(--ink);color:#fff;text-decoration:none;padding:7px 14px;font-weight:500}.go:hover{background:var(--act)}
+.go{background:var(--ink);color:var(--paper);text-decoration:none;padding:7px 14px;font-weight:500}.go:hover{background:var(--act)}
 .own{margin:16px 0 0}.weak{margin:16px 0 0;font-weight:700}.weak:empty{display:none}
 .empty{padding:40px 0;max-width:60ch}
-#more{margin:26px 0;border:1.5px solid var(--ink);background:#fff;padding:11px 20px;cursor:pointer}
+#more{margin:26px 0;border:1.5px solid var(--ink);background:var(--paper);padding:11px 20px;cursor:pointer}
 #more:hover{background:var(--wash)}
 footer{padding:36px 0 60px;color:var(--soft)}
 #show{display:none}
@@ -53,6 +54,7 @@ footer{padding:36px 0 60px;color:var(--soft)}
  #show{display:inline-block}.bar{grid-template-columns:1fr 1fr}.bar input{grid-column:1/-1}header{padding-top:28px}.wrap{padding:0 18px}
 }
 </style>
+<link rel="stylesheet" href="theme.css">
 </head>
 <body>
 <div class="wrap">

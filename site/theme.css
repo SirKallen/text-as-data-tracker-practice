@@ -1,0 +1,17 @@
+/* Light and dark colors for every page. theme.js sets data-theme on <html>. */
+:root{--paper:#fff;--warn:#fff3cd;--err:#ffe3e3;--over:#eef0ff;color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark;--paper:#14162a;--ink:#e8e9f4;--soft:#abaec8;--line:#363a5c;--wash:#20233f;--act:#aab1ff;
+--warn:#4a3d10;--err:#5c2230;--over:#282c55;
+--m0:#655700;--m1:#75304a;--m2:#22507a;--m3:#23623a;--m4:#4d3a82;--m5:#74481a;
+--gap:#75304a;--question:#655700;--data:#22507a;--method:#4d3a82;--findings:#23623a;--contribution:#74481a;--limits:#474b66;
+--yes:#1f5a35;--no:#75304a;--proof:#655700}
+/* PDF pages keep their light colors, then the whole page is flipped so highlights stay readable. */
+:root[data-theme=dark] .page{filter:invert(.9) hue-rotate(180deg);color-scheme:light;--paper:#fff;--ink:#1a1c3a;--line:#d8dae6;
+--gap:#ffbfd0;--question:#ffe45c;--data:#b5dcff;--method:#dcc9ff;--findings:#b4ecc0;--contribution:#ffd0a1;--limits:#d3d6e2;--proof:#f0c200}
+#theme{border:1.5px solid var(--ink);background:var(--paper);color:var(--ink);padding:5px 12px;min-height:36px;cursor:pointer;white-space:nowrap}
+#theme:hover{background:var(--wash)}
+.wrap>header{position:relative}.wrap>header #theme{position:absolute;top:16px;right:0}
+@media(max-width:820px){.wrap>header{padding-top:66px!important}}
+@media(max-width:560px){body>header{flex-wrap:wrap;gap:6px 14px!important}body>header h1{order:9;flex:1 0 100%}body>header #theme{margin-left:auto;order:2}}
+textarea,input:not([type=checkbox]):not([type=radio]){background:var(--paper)}
+::placeholder{color:var(--soft);opacity:1}

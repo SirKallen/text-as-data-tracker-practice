@@ -33,8 +33,9 @@ async function ready() {
   catch { await db("readwrite", s => s.delete(id)).catch(() => {}); needPdf("The PDF could not be opened. Try another copy."); return false; }
 }
 function split(side) {
-  const zoom = (label, by, text) => { const b = el("button", { type: "button", onclick: () => view.zoom(by) }, text); b.setAttribute("aria-label", label); return b; };
-  app.replaceChildren(el("div", { className: "split" }, el("div", { className: "left" }, view.box, el("div", { className: "zoom" }, zoom("Zoom out", 1 / 1.2, "\u2212"), zoom("Zoom in", 1.2, "+"))), side));
+  run.ink ||= { hl: [], notes: [] };
+  app.replaceChildren(el("div", { className: "split" }, el("div", { className: "left" }, view.bar, view.box, view.menu), side));
+  view.marks(run.ink, keep);
   view.fit();
 }
 
@@ -42,7 +43,7 @@ function intro() {
   const n = test.questions.length, quick = test.questions.filter(q => TYPES[q.type].group == "quick").length;
   card(el("h2", {}, name), paper && el("p", {}, paper.authors.slice(0, 6).join(", ") + (paper.authors.length > 6 ? " and others" : "")),
     el("p", {}, `${n} questions on the full paper${test.words ? `, about ${(Math.round(test.words / 100) * 100).toLocaleString()} words` : ""}. ${quick} test quick, accurate reading. ${n - quick} ask you to identify parts of the research, such as the gap or the method.`),
-    el("p", {}, "The whole paper stays open beside the questions. Every answer is stated in it, so look for it rather than guessing what the authors might think."),
+    el("p", {}, "The whole paper stays open beside the questions, with a highlighter and sticky notes. Every answer is stated in it, so look for it rather than guessing what the authors might think."),
     el("div", { className: "row" }, btn(`Start timed test, ${minutes(test)} minutes`, () => begin(true), true), btn("Take it untimed", () => begin(false))),
     el("p", {}, "The questions were written by AI and checked against the paper. One can still be wrong, and you can remove it from your score afterward."));
 }
@@ -82,13 +83,15 @@ async function take() {
   const ask4Finish = () => { const left = run.picks.filter(p => p == null).length; if (!left || confirm(`You have ${left} unanswered ${left == 1 ? "question" : "questions"}. Finish anyway?`)) finish(); };
   draw();
   clearInterval(tick);
-  clock.hidden = false; clock.title = "Show or hide the time";
+  clock.hidden = !run.ends;      // untimed tests show no clock
+  if (!run.ends) return;
+  clock.title = "Show or hide the time";
   clock.onclick = () => { hidden = !hidden; beat(); };
   const beat = () => {
     const left = (run.ends - Date.now()) / 1000;
-    if (run.ends && left <= 0) return finish(true);
-    clock.textContent = hidden ? "Show time" : time(run.ends ? Math.ceil(left) : (Date.now() - run.began) / 1000);
-    clock.classList.toggle("low", !!run.ends && left < 60);
+    if (left <= 0) return finish(true);
+    clock.textContent = hidden ? "Show time" : time(Math.ceil(left));
+    clock.classList.toggle("low", left < 60);
   };
   beat(); if (!run.finished) tick = setInterval(beat, 500);
 }
@@ -117,7 +120,7 @@ async function review() {
     const line = (a, [r, o]) => el("tr", {}, el("td", {}, a), el("td", {}, `${r} of ${o}`));
     side.replaceChildren(
       el("p", { className: "score" }, `${right} of ${of}`),
-      el("p", {}, `${run.late ? "Time ran out. " : ""}You took ${time(run.took)}, about ${Math.round(run.took / test.questions.length)} seconds a question.`),
+      ...(run.ends ? [el("p", {}, `${run.late ? "Time ran out. " : ""}You took ${time(run.took)}, about ${Math.round(run.took / test.questions.length)} seconds a question.`)] : []),
       el("table", {}, el("tbody", {}, line("Quick reading", groups.quick), line("Research reading", groups.research))),
       el("div", { className: "row" }, btn("Retake test", () => { store.drop("run:" + id); intro(); }), el("a", { href: "reader.html?id=" + encodeURIComponent(id) }, "Mark the parts")),
       ...test.questions.map((q, i) => {
