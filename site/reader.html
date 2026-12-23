@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Practice reading</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="reader.css">
+</head>
+<body>
+<header>
+ <a href="index.html">All papers</a>
+ <h1 id="title">Practice reading</h1>
+ <div class="zoom" id="zoom" hidden><button id="out" aria-label="Zoom out">−</button><button id="in" aria-label="Zoom in">+</button></div>
+</header>
+<div class="split">
+ <main id="view" tabindex="0" aria-label="Paper">
+  <div id="start" class="start"><p>Loading.</p></div>
+  <div id="pages"></div>
+ </main>
+ <aside id="panel" aria-label="Your answers"></aside>
+</div>
+<div id="pop" role="toolbar" aria-label="Mark selected text" hidden></div>
+<input type="file" id="file" accept="application/pdf,.pdf" hidden>
+<script type="module" src="reader.js"></script>
+</body>
+</html>

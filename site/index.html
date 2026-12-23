@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Text as Data Tracker</title>
+<meta name="description" content="Practice reading new computational social science papers that use text as data.">
+<link rel="alternate" type="application/rss+xml" title="New papers" href="data/feed.xml">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1a1c3a;--soft:#5a5d78;--line:#d8dae6;--wash:#f3f4f9;--act:#3036a8;
+--m0:#ffe45c;--m1:#ffbfd0;--m2:#b5dcff;--m3:#b4ecc0;--m4:#dcc9ff;--m5:#ffd0a1}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.55 "Schibsted Grotesk",system-ui,sans-serif}
+button,input,select{font:inherit;color:inherit}
+a{color:var(--act)}
+:focus-visible{outline:3px solid var(--act);outline-offset:2px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+header{padding:44px 0 26px}
+h1{font-size:clamp(2.1rem,5.5vw,3.7rem);line-height:1.04;font-weight:800;letter-spacing:-.035em;margin:0 0 14px}
+.lede{max-width:62ch;margin:0;color:var(--soft)}
+.warn{background:#fff3cd;padding:10px 14px;margin:18px 0 0;max-width:75ch}
+.cols{display:grid;grid-template-columns:270px minmax(0,1fr);gap:48px;border-top:2px solid var(--ink);padding-top:26px}
+aside{align-self:start;position:sticky;top:20px;max-height:calc(100vh - 40px);overflow:auto;padding:3px}
+fieldset{border:0;padding:0;margin:0 0 26px}
+legend{font-weight:700;padding:0;margin-bottom:8px}
+.f{display:flex;width:100%;justify-content:space-between;gap:10px;align-items:center;border:0;background:none;padding:5px 0;min-height:34px;text-align:left;cursor:pointer}
+.f span:first-child{padding:1px 7px;margin-left:-7px}
+.f span:last-child{color:var(--soft);font-variant-numeric:tabular-nums}
+.f:hover span:first-child{text-decoration:underline}
+.f[aria-pressed=true] span:first-child{background:var(--ink)!important;color:#fff}
+.bar{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:10px}
+.bar input,.bar select{border:1.5px solid var(--ink);background:#fff;padding:10px 12px;min-width:0;border-radius:0;min-height:46px}
+.meta{display:flex;flex-wrap:wrap;gap:6px 20px;align-items:center;margin:14px 0 4px;color:var(--soft)}
+.link{border:0;background:none;color:var(--act);padding:4px 0;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+article{padding:24px 0;border-bottom:1px solid var(--line)}
+h2{font-size:1.3rem;line-height:1.28;font-weight:700;letter-spacing:-.012em;margin:0 0 6px;max-width:44em;overflow-wrap:anywhere}
+h2 a{color:inherit;text-decoration:none}h2 a:hover{text-decoration:underline;text-underline-offset:3px}
+.by{margin:0;color:var(--soft);max-width:75ch}
+.abs{margin:10px 0 6px;max-width:72ch;overflow-wrap:anywhere}
+mark{color:inherit;padding:1px 3px;margin:0 -1px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.acts{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;margin-top:10px}
+.go{background:var(--ink);color:#fff;text-decoration:none;padding:7px 14px;font-weight:500}.go:hover{background:var(--act)}
+.own{margin:16px 0 0}
+.empty{padding:40px 0;max-width:60ch}
+#more{margin:26px 0;border:1.5px solid var(--ink);background:#fff;padding:11px 20px;cursor:pointer}
+#more:hover{background:var(--wash)}
+footer{padding:36px 0 60px;color:var(--soft)}
+#show{display:none}
+@media(max-width:820px){
+ .cols{display:block}aside{position:static;max-height:none;display:none;margin-top:18px}aside.open{display:block}
+ #show{display:inline-block}.bar{grid-template-columns:1fr 1fr}.bar input{grid-column:1/-1}header{padding-top:28px}.wrap{padding:0 18px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+ <h1 id="title">Text as Data Tracker</h1>
+ <p class="lede" id="lede">Loading papers.</p>
+ <p class="own"><a href="reader.html">Practice with your own PDF</a><span id="own"></span></p>
+ <div id="warn"></div>
+</header>
+<div class="cols">
+ <aside id="side" aria-label="Filters"></aside>
+ <main>
+  <div class="bar">
+   <input id="q" type="search" placeholder="Search titles, abstracts, authors" aria-label="Search papers">
+   <select id="days" aria-label="Date range"><option value="">Any date</option><option value="7">Past week</option><option value="30">Past month</option><option value="90">Past 3 months</option></select>
+   <select id="sort" aria-label="Sort order"><option value="new">Newest</option><option value="fit">Best match</option></select>
+  </div>
+  <div class="meta"><span id="count" role="status"></span><button class="link" id="show" aria-expanded="false">Show filters</button><button class="link" id="clear" hidden>Clear filters</button><button class="link" id="bib">Export BibTeX</button></div>
+  <div id="list"></div>
+  <button id="more" hidden>Show more papers</button>
+ </main>
+</div>
+<footer>Highlights show the terms that made each paper match. <a href="data/papers.csv">Download all as CSV</a> or <a href="data/feed.xml">follow by RSS</a>.</footer>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const el=(t,p={},...k)=>{const e=Object.assign(document.createElement(t),p);e.append(...k);return e};
+const safe=u=>/^https?:\/\//i.test(u)?u:"#";
+const id=p=>p.id;
+const work=p=>{try{return JSON.parse(localStorage.getItem("work:"+id(p)))}catch{return null}};
+const progress=w=>{const g=Object.values(w?.parts||{}).map(x=>x.grade).filter(Boolean);return g.length?g.filter(x=>x=="match").length+" of "+g.length+" matched":w&&Object.values(w.parts).some(x=>x.marks.length||x.note||x.none)?"In progress":""};
+let D,limit=30,F={methods:new Set,fields:new Set,kind:new Set,saved:new Set,read:new Set},saved=new Set;
+try{saved=new Set(JSON.parse(localStorage.getItem("saved")||"[]"))}catch{}
+const fmt=d=>new Date(d+"T12:00:00Z").toLocaleDateString(undefined,{year:"numeric",month:"short",day:"numeric",timeZone:"UTC"});
+
+function highlight(text,hits){
+  const map=new Map;for(const [m,ws] of Object.entries(hits||{}))for(const w of ws)if(!map.has(w))map.set(w,D.methods.indexOf(m));
+  if(!map.size)return [text];
+  const rx=new RegExp("("+[...map.keys()].sort((a,b)=>b.length-a.length).map(w=>w.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")).join("|")+")","g");
+  return text.split(rx).filter(Boolean).map(s=>{
+    if(!map.has(s))return s;
+    const m=el("mark",{title:D.methods[map.get(s)]},s);m.style.background=`var(--m${map.get(s)%6})`;return m});
+}
+const kindName={preprint:"Preprints",published:"Published"};
+function match(p,skip){
+  if(skip!="methods"&&F.methods.size&&!p.methods.some(m=>F.methods.has(m)))return false;
+  if(skip!="fields"&&F.fields.size&&!p.fields.some(m=>F.fields.has(m)))return false;
+  if(skip!="kind"&&F.kind.size&&!F.kind.has(p.kind))return false;
+  if(skip!="saved"&&F.saved.size&&!saved.has(id(p)))return false;
+  if(skip!="read"&&F.read.size&&![...F.read].every(o=>o=="ready"?p.pdf:p._w))return false;
+  const n=$("days").value;if(n&&p.date<new Date(Date.now()-n*864e5).toISOString().slice(0,10))return false;
+  return $("q").value.toLowerCase().split(/\s+/).filter(Boolean).every(w=>p._t.includes(w));
+}
+function results(){
+  const r=D.papers.filter(p=>match(p));
+  return $("sort").value=="fit"?r.sort((a,b)=>b.score-a.score||b.date.localeCompare(a.date)):r;
+}
+function side(){
+  const active=document.activeElement?.dataset?.k;
+  const group=(name,key,opts,test,label=x=>x)=>{
+    const pool=D.papers.filter(p=>match(p,key)),fs=el("fieldset",{},el("legend",{},name));
+    opts.forEach((o,i)=>{const s=el("span",{},label(o));if(key=="methods")s.style.background=`var(--m${i%6})`;
+      const b=el("button",{className:"f",type:"button"},s,el("span",{},String(pool.filter(p=>test(p,o)).length)));
+      b.dataset.k=key+o;b.setAttribute("aria-pressed",F[key].has(o));
+      b.onclick=()=>{F[key].has(o)?F[key].delete(o):F[key].add(o);limit=30;render()};fs.append(b)});
+    return fs};
+  $("side").replaceChildren(
+    group("Reading practice","read",["ready","begun"],(p,o)=>o=="ready"?!!p.pdf:!!p._w,o=>o=="ready"?"Opens in one click":"Practiced or in progress"),
+    group("Method","methods",D.methods,(p,o)=>p.methods.includes(o)),
+    group("Field","fields",D.fields,(p,o)=>p.fields.includes(o)),
+    group("Status","kind",["preprint","published"],(p,o)=>p.kind==o,o=>kindName[o]),
+    group("Your list","saved",["yes"],p=>saved.has(id(p)),()=>"Saved papers"));
+  if(active)[...$("side").querySelectorAll("button")].find(b=>b.dataset.k==active)?.focus({preventScroll:true});
+}
+// First sentence or two of the abstract, which sets up the topic without giving away the findings.
+function blurb(t){const m=t.match(/^.{60,}?[.!?](?=\s+[A-Z]|$)/);const f=m?m[0]:t;return f.length>280?f.slice(0,f.lastIndexOf(" ",270))+"...":f}
+function card(p){
+  const au=p.authors.length>6?p.authors.slice(0,6).join(", ")+" and "+(p.authors.length-6)+" more":p.authors.join(", ");
+  const by=el("p",{className:"by"},(au?au+". ":"")+fmt(p.date)+". ");
+  const seen=new Set;p.versions.forEach(v=>{const n=v.venue||v.source;if(seen.has(n))return;if(seen.size)by.append(", ");seen.add(n);
+    by.append(el("a",{href:safe(v.url),target:"_blank",rel:"noopener"},n))});
+  const a=el("article",{},el("h2",{},el("a",{href:"reader.html?id="+encodeURIComponent(p.id)},...highlight(p.title,p.hits))),by);
+  const acts=el("div",{className:"acts"});
+  acts.append(el("a",{className:"go",href:"reader.html?id="+encodeURIComponent(p.id)},p._w?"Continue practice":"Practice reading"));
+  if(p.abstract){const first=blurb(p.abstract),abs=el("p",{className:"abs"},...highlight(first,p.hits));a.append(abs);
+    if(first!=p.abstract){const t=el("button",{className:"link",type:"button",title:"The abstract usually gives away the findings"},"Show full abstract");t.setAttribute("aria-expanded","false");let open=false;
+      t.onclick=()=>{open=!open;abs.replaceChildren(...highlight(open?p.abstract:first,p.hits));t.textContent=open?"Hide full abstract":"Show full abstract";t.setAttribute("aria-expanded",open)};acts.append(t)}}
+  if(p._w)by.append(". "+p._w);
+  const s=el("button",{className:"link",type:"button"},saved.has(id(p))?"Remove from saved":"Save paper");
+  s.onclick=()=>{const k=id(p);saved.has(k)?saved.delete(k):saved.add(k);try{localStorage.setItem("saved",JSON.stringify([...saved]))}catch{}
+    s.textContent=saved.has(k)?"Remove from saved":"Save paper";F.saved.size?render():side()};
+  acts.append(s);a.append(acts);return a;
+}
+function render(){
+  side();const r=results();
+  $("count").textContent=r.length+(r.length==1?" paper":" papers");
+  $("clear").hidden=!($("q").value||$("days").value||Object.values(F).some(s=>s.size));
+  $("bib").hidden=!r.length;$("more").hidden=r.length<=limit;
+  $("list").replaceChildren(...(r.length?r.slice(0,limit).map(card):[el("p",{className:"empty"},D.papers.length?"No papers match these filters. Clear one or try a broader search.":"No papers collected yet. Run the update from the Actions tab in your GitHub repository, then reload this page.")]));
+}
+function bibtex(){
+  const esc=s=>s.replace(/\\/g,"\\textbackslash ").replace(/[{}]/g,"").replace(/([&%$#_])/g,"\\$1"),used={};
+  const t=results().map(p=>{
+    let k=((p.authors[0]||"anon").split(" ").pop()+p.date.slice(0,4)+(p.title.match(/\w{4,}/)||["x"])[0]).normalize("NFD").replace(/[^\w]/g,"").toLowerCase();
+    used[k]=(used[k]||0)+1;if(used[k]>1)k+="_"+used[k];
+    const pub=p.kind=="published",v=(p.versions.find(v=>v.url==p.url)||p.versions[0]).venue;
+    return `@${pub?"article":"misc"}{${k},\n  title = {{${esc(p.title)}}},\n  author = {${p.authors.map(esc).join(" and ")}},\n  year = {${p.date.slice(0,4)}},\n${v?`  ${pub?"journal":"howpublished"} = {${esc(v)}},\n`:""}${p.doi?`  doi = {${p.doi}},\n`:""}  url = {${p.url}}\n}`}).join("\n\n");
+  const u=URL.createObjectURL(new Blob([t],{type:"text/plain"}));el("a",{href:u,download:"papers.bib"}).click();setTimeout(()=>URL.revokeObjectURL(u),2e3);
+}
+try{const own=Object.entries(JSON.parse(localStorage.getItem("own")||"{}"));own.forEach(([k,n],i)=>$("own").append(i?", ":". Your files: ",el("a",{href:"reader.html?id="+encodeURIComponent(k)},n)))}catch{}
+let timer;$("q").oninput=()=>{clearTimeout(timer);timer=setTimeout(()=>{limit=30;render()},150)};
+$("days").onchange=$("sort").onchange=()=>{limit=30;render()};
+$("more").onclick=()=>{limit+=30;render()};$("bib").onclick=bibtex;
+$("clear").onclick=()=>{$("q").value=$("days").value="";for(const s of Object.values(F))s.clear();render();$("q").focus()};
+$("show").onclick=()=>{const o=$("side").classList.toggle("open");$("show").textContent=o?"Hide filters":"Show filters";$("show").setAttribute("aria-expanded",o)};
+fetch("data/papers.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
+  D=d;D.papers.forEach(p=>{p._w=progress(work(p));p._t=[p.title,p.abstract,...p.authors,...p.versions.map(v=>v.venue)].join(" ").toLowerCase()});
+  document.title=$("title").textContent=d.title;
+  $("lede").textContent="New computational social science research that treats text as data, gathered daily. Pick a paper, mark its key parts yourself, then check them against the site\u2019s answers."+(d.updated?" Last updated "+new Date(d.updated).toLocaleString(undefined,{dateStyle:"medium",timeStyle:"short"})+".":"");
+  const bad=Object.entries(d.sources||{}).filter(([,s])=>s.error).map(([n])=>n);
+  if(bad.length)$("warn").append(el("p",{className:"warn"},"The last update could not reach "+bad.join(" or ")+". Newer papers from there will appear after the next successful update."));
+  render();
+}).catch(()=>{$("lede").textContent="The paper list did not load. If you opened this file directly, start a local server first with: python -m http.server -d site"});
+</script>
+</body>
+</html>

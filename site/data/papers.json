@@ -1,0 +1,23 @@
+{
+"title": "Text as Data Tracker",
+"updated": "",
+"methods": [
+"Topic models",
+"Sentiment and stance",
+"Embeddings and meaning",
+"LLM annotation",
+"Classification",
+"Content and discourse"
+],
+"fields": [
+"Politics",
+"Media and platforms",
+"Education",
+"Law and policy",
+"Economy and work",
+"Society and culture",
+"Health and climate"
+],
+"sources": {},
+"papers": []
+}
