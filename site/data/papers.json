@@ -1,6 +1,6 @@
 {
 "title": "Text as Data Tracker",
-"updated": "2026-12-23T00:38:08+00:00",
+"updated": "2026-12-23T05:45:29+00:00",
 "methods": [
 "Topic models",
 "Sentiment and stance",
@@ -37,6 +37,57 @@
 }
 },
 "papers": [
+{
+"title": "Can a Fine-Tuned Language Model Assess Personality Equitably Across Race in Older Adults?",
+"abstract": "Artificial intelligence (AI) enables large-scale personality assessment from language. Differential performance across racial groups should be evaluated before applied use. The present study systematically examines bias in language-based personality prediction from life narrative interviews across Black and White American community older adults. Linguistic Inquiry and Word Count (LIWC), BERTopic, and fine-tuned RoBERTa language model predictions of FFM traits were evaluated in a sample of n = 450 Black and n = 450 White older adults matched on education and income. LIWC and BERTopic associations with personality were largely similar across race; the few significant differences small, and for BERTopic about as many as expected by chance. Fine-tuned RoBERTa predictive accuracy differed significantly for extraversion: the model performed better for White than for Black participants (r = .44 vs. .30), though this gap was smaller and not statistically significant when the White group was not matched to the Black group on education and income. Calibration likewise differed significantly across race only for extraversion. Openness showed significant directional bias, underpredicting scores for Black participants relative to White participants, without a significant calibration difference. These findings indicate that strong aggregate performance across race can mask differential subgroup performance. Keywords: language, natural language processing (NLP), artificial intelligence (AI), personality, five-factor model, big five, racial differences",
+"authors": [
+"Tu Do",
+"Tong Li",
+"Sarah S. Kim",
+"Patrick Hill",
+"Seanna Leath",
+"Mehak Gupta",
+"Joshua R. Oltmanns"
+],
+"date": "2026-12-23",
+"url": "https://doi.org/10.31234/osf.io/hqj67_v3",
+"doi": "10.31234/osf.io/hqj67",
+"kind": "preprint",
+"pdf_url": "https://osf.io/hqj67_v3/download",
+"license": "https://creativecommons.org/licenses/by/4.0/legalcode",
+"versions": [
+{
+"source": "PsyArXiv",
+"venue": "PsyArXiv",
+"url": "https://doi.org/10.31234/osf.io/hqj67_v3"
+}
+],
+"score": 7.5,
+"methods": [
+"Topic models",
+"Classification",
+"Content and discourse"
+],
+"fields": [
+"Society and culture"
+],
+"hits": {
+"Topic models": [
+"BERTopic"
+],
+"Classification": [
+"RoBERTa"
+],
+"Content and discourse": [
+"LIWC",
+"natural language processing"
+]
+},
+"first_seen": "2026-12-23",
+"id": "7063f820e6af67d7",
+"pdf": "",
+"pdf_tries": 1
+},
 {
 "title": "Moral framing and narrative complexity predict differences in movie preferences",
 "abstract": "Do cultural disagreements reflect political conflict over competing moral values or differences in artistic taste? Using natural language processing and large language models, we analyzed ~10,000 US movie scripts and ~5.6 million online movie reviews. In preregistered models, we then tested whether moral framing—the balance between liberal- and conservative-associated moral foundations—and narrative complexity predict polarized ratings between critics and audiences and within audiences. Critics’ ratings were relatively more favorable when scripts’ liberal-associated moral language was more salient or more negatively valenced, narrowing the gap to audiences. Within audiences, polarized movie ratings were predicted by divergent moral framings of the reviews but not of the scripts. Importantly, critics favored complex movies more than audiences, and simpler movies showed both larger critic–audience gaps and within-audience polarization. Cultural disagreement may thus reflect distinct processes, with moral values shaping how viewers express judgments and narrative complexity predicting when they disagree.",
@@ -76,7 +127,7 @@
 "first_seen": "2026-12-23",
 "id": "70cea8f93a69c98b",
 "pdf": "",
-"pdf_tries": 1
+"pdf_tries": 2
 },
 {
 "title": "Statistical and computational methods for youth mental health: protocol for a scoping review of validation, equity and racial safety",
@@ -117,7 +168,7 @@
 "first_seen": "2026-12-23",
 "id": "fb75e16cad37d0ba",
 "pdf": "",
-"pdf_tries": 1
+"pdf_tries": 2
 },
 {
 "title": "How Much Labelled Data Is Needed? A Simulation Study of Prompt Evaluation Workflows for LLM-Based Text Annotation",
@@ -489,7 +540,7 @@
 "first_seen": "2026-12-23",
 "id": "9cd5d599b6eddd02",
 "pdf": "",
-"pdf_tries": 2
+"pdf_tries": 3
 },
 {
 "title": "Destination Images and Local Cultural Visibility in China’s Borderland Cities: Implications for Sustainable Tourism Development",
@@ -977,8 +1028,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "cdb1d529c558da3e",
-"pdf": "",
-"pdf_tries": 1
+"pdf": "pdfs/cdb1d529c558da3e.pdf",
+"pdf_tries": 0
 },
 {
 "title": "Classical, BiLSTM, IndoBERT, and mBERT Models for Low-Resource Indonesian Tourism Sentiment Analysis: A Case Study of Melung Tourism Village",
@@ -1091,7 +1142,7 @@
 "first_seen": "2026-12-23",
 "id": "6b35456fc8b99f65",
 "pdf": "",
-"pdf_tries": 1
+"pdf_tries": 2
 },
 {
 "title": "UConStance: From Utterance-Level to Evidence-Grounded User-Level Conversational Stance Detection",
@@ -1167,7 +1218,7 @@
 "first_seen": "2026-12-23",
 "id": "46294f4fbc20fcd2",
 "pdf": "",
-"pdf_tries": 1
+"pdf_tries": 2
 },
 {
 "title": "Corporate Social Responsibility Performance Through Tone and Readability: Evidence from FTSE 350",
@@ -1601,8 +1652,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "bac1ea0faa09b80f",
-"pdf": "",
-"pdf_tries": 1
+"pdf": "pdfs/bac1ea0faa09b80f.pdf",
+"pdf_tries": 0
 },
 {
 "title": "Emotional solidarity in the cracks of platforms: menopausal women's UGC practices on Xiaohongshu and the limits of empowerment",
@@ -1686,7 +1737,7 @@
 "first_seen": "2026-12-23",
 "id": "ee9413be26767c69",
 "pdf": "",
-"pdf_tries": 2
+"pdf_tries": 3
 },
 {
 "title": "Climate-Change Fake News on X: Post-truth, Populism and Disinformation in Mediterranean Wildfire Debates",
@@ -1764,8 +1815,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "f772be4f2ad1588f",
-"pdf_tries": 1,
-"pdf": ""
+"pdf_tries": 0,
+"pdf": "pdfs/f772be4f2ad1588f.pdf"
 },
 {
 "title": "Visitor Sentiment Across 40 Heritage Sites in China: Environmental and Cultural Associations Revealed by Explainable Machine Learning",
@@ -2087,7 +2138,7 @@
 "first_seen": "2026-12-23",
 "id": "fcb55f9b4f87c00e",
 "pdf": "",
-"pdf_tries": 1
+"pdf_tries": 2
 },
 {
 "title": "Can a Distilled BiLSTM Replace an LLM for Fast Financial Sentiment Analysis?",
@@ -2251,8 +2302,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "a719a6ea193140ac",
-"pdf": "",
-"pdf_tries": 2
+"pdf": "pdfs/a719a6ea193140ac.pdf",
+"pdf_tries": 0
 },
 {
 "title": "Identifying Engaging Facebook Content for Actionable Recommendations to Four Partner Community Health Networks Addressing Obesity and Health Inequity: Natural Language Processing–Aided Retrospective Observational Study",
@@ -2630,7 +2681,7 @@
 "first_seen": "2026-12-23",
 "id": "bea6ddc704167405",
 "pdf": "",
-"pdf_tries": 2
+"pdf_tries": 3
 },
 {
 "title": "Natural Language Processing in Education: Research Trends and Future Directions",
@@ -2871,7 +2922,7 @@
 "first_seen": "2026-12-23",
 "id": "acf5d6a95b011fbd",
 "pdf": "",
-"pdf_tries": 2
+"pdf_tries": 3
 },
 {
 "title": "Cultural Narratives and Sentiment Engagement of Game Discourse: Comparing Black Myth: Wukong Discussions on Douyin and TikTok",
@@ -2950,7 +3001,7 @@
 "first_seen": "2026-12-23",
 "id": "800d60b4e68cea9b",
 "pdf": "",
-"pdf_tries": 2
+"pdf_tries": 3
 },
 {
 "title": "Generative AI-based design of cultural heritage VR serious games: Tongzhou section of Grand Canal",
@@ -3070,7 +3121,7 @@
 "first_seen": "2026-12-23",
 "id": "6b9bdf95c604e7b8",
 "pdf": "",
-"pdf_tries": 2
+"pdf_tries": 3
 },
 {
 "title": "ANALISIS SENTIMEN EKSPLORATIF TANTANGAN IMPLEMENTASI KOPDES MERAH PUTIH DENGAN MULTINOMIAL NAIVE BAYES BERBASIS ASPEK",
@@ -3108,8 +3159,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "add4a79f09c87d3c",
-"pdf": "",
-"pdf_tries": 1
+"pdf": "pdfs/add4a79f09c87d3c.pdf",
+"pdf_tries": 0
 },
 {
 "title": "A Comprehensive Review of Sentiment Analysis Using Transformer Model",
@@ -3515,7 +3566,7 @@
 "first_seen": "2026-12-23",
 "id": "8fa1d372e1d8211f",
 "pdf": "",
-"pdf_tries": 2
+"pdf_tries": 3
 },
 {
 "title": "How Platform Workers Experience Algorithmic Management Revealed through Theory-Anchored Topic Modelling and Hierarchical Clustering of Driver and Rider App Reviews",
@@ -3812,7 +3863,7 @@
 "first_seen": "2026-12-23",
 "id": "93738443521f68e2",
 "pdf": "",
-"pdf_tries": 1
+"pdf_tries": 2
 },
 {
 "title": "The ChatGPT Effect on AI-Health Discourse on Reddit (2020-2026): Longitudinal Mixed Methods Analysis",
@@ -4020,8 +4071,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "f01f63637504d4db",
-"pdf": "",
-"pdf_tries": 1
+"pdf": "pdfs/f01f63637504d4db.pdf",
+"pdf_tries": 0
 },
 {
 "title": "Political Perspectives on Japan in 1960s California. The Work of David Abosch and the Academic Debate of His Time",
@@ -4194,7 +4245,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "6f28e65babda134f",
-"pdf": ""
+"pdf": "pdfs/6f28e65babda134f.pdf",
+"pdf_tries": 0
 },
 {
 "title": "POLITICS OF REPRESENTATION AND POWER RELATIONS IN ALGORITHMIC SPACE: A METHODOLOGICAL CRITIQUE OF THE SOCIAL LISTENING APPROACH IN DIGITAL POPULAR CULTURE STUDIES",
@@ -4266,7 +4318,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "9883c83cbcd97047",
-"pdf": ""
+"pdf": "pdfs/9883c83cbcd97047.pdf",
+"pdf_tries": 0
 },
 {
 "title": "BEYOND THE FEED: THE RELATIONSHIP BETWEEN TWITTER AND THE BEHAVIOR OF BRAZILIAN STOCKS",
@@ -4307,7 +4360,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "eecb87a481e47142",
-"pdf": ""
+"pdf": "pdfs/eecb87a481e47142.pdf",
+"pdf_tries": 0
 },
 {
 "title": "AI and Indian Politics: Opportunities, Challenges and Implications",
@@ -4345,7 +4399,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "3119ed0d7e911060",
-"pdf": ""
+"pdf": "pdfs/3119ed0d7e911060.pdf",
+"pdf_tries": 0
 },
 {
 "title": "Algorithmic Technostress: extending technostress theory for generative artificial intelligence in knowledge work",
@@ -4383,7 +4438,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "2be1309684658a12",
-"pdf": ""
+"pdf": "pdfs/2be1309684658a12.pdf",
+"pdf_tries": 0
 },
 {
 "title": "A deep learning framework for multimodal sentiment analysis using attention mechanisms",
@@ -4424,7 +4480,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "a8b108adecd9e057",
-"pdf": ""
+"pdf": "",
+"pdf_tries": 1
 },
 {
 "title": "A Topic-Modelling-Based Mapping Review of AI and Machine Learning in Sustainable Supply Chains",
@@ -4462,7 +4519,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "918ecf5698793ff2",
-"pdf": ""
+"pdf": "pdfs/918ecf5698793ff2.pdf",
+"pdf_tries": 0
 },
 {
 "title": "ANALISIS SENTIMEN BERBASIS ASPEK TERHADAP LAYANAN AKADEMIK PERGURUAN TINGGI MENGGUNAKAN INDOBERT",
@@ -4505,7 +4563,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "77fcb67cb2ee79a1",
-"pdf": ""
+"pdf": "pdfs/77fcb67cb2ee79a1.pdf",
+"pdf_tries": 0
 },
 {
 "title": "Explainable AI (XAI) Sentiment Analysis of Community Tweet Data on Twitter Social Media",
@@ -4543,7 +4602,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "217fc7e8dd237759",
-"pdf": ""
+"pdf": "pdfs/217fc7e8dd237759.pdf",
+"pdf_tries": 0
 },
 {
 "title": "Methodological Trends in Educational Administration Research in Türkiye: An AI-Assisted Analysis",
@@ -4580,7 +4640,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "b50153ae046875c5",
-"pdf": ""
+"pdf": "pdfs/b50153ae046875c5.pdf",
+"pdf_tries": 0
 },
 {
 "title": "Models of Securities Market and Behavioral Investment",
@@ -4616,7 +4677,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "2b72250d442ba9c2",
-"pdf": ""
+"pdf": "pdfs/2b72250d442ba9c2.pdf",
+"pdf_tries": 0
 },
 {
 "title": "Data-Driven Decision Intelligence in Financial Markets: A Comprehensive Review of Predictive Modeling Paradigms from 2020–2026",
@@ -4653,7 +4715,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "a2beb8a3c39ae3e6",
-"pdf": ""
+"pdf": "pdfs/a2beb8a3c39ae3e6.pdf",
+"pdf_tries": 0
 },
 {
 "title": "Group-serving language of authoritarian leaders tracks the scale of mass violence",
@@ -4695,7 +4758,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "c66233fe32ee8af9",
-"pdf": ""
+"pdf": "pdfs/c66233fe32ee8af9.pdf",
+"pdf_tries": 0
 },
 {
 "title": "ANALISIS SENTIMEN KOMENTAR TIKTOK TERHADAP KEBAKARAN HUTAN KALIMANTAN MENGGUNAKAN METODE NAIVE BAYES SENTIMEN ANALYSIS OF TIKTOK COMMENTS ON KALIMANTAN FOREST FIRES USING NAIVE BAYES",
@@ -4734,7 +4798,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "d3f9236a6fb77ff6",
-"pdf": ""
+"pdf": "pdfs/d3f9236a6fb77ff6.pdf",
+"pdf_tries": 0
 },
 {
 "title": "Cross-Task Aware Stacking of Multi-View Lexical Models for Joint Sarcasm and Sentiment Detection in Arabic Tweets",
@@ -4769,7 +4834,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "e0e91a236dbeab9b",
-"pdf": ""
+"pdf": "pdfs/e0e91a236dbeab9b.pdf",
+"pdf_tries": 0
 },
 {
 "title": "Comparative Analysis of SVM, IndoBERT, and IndoRoBERTa for Social Media Sentiment toward Indonesia’s Free Nutritious Meals Program",
@@ -4806,7 +4872,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "14c80fddbcd4a95a",
-"pdf": ""
+"pdf": "pdfs/14c80fddbcd4a95a.pdf",
+"pdf_tries": 0
 },
 {
 "title": "Information technology for data analyzing on the Reddit platform based on machine learning and natural language processing",
@@ -4935,7 +5002,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "da42050bebf7d65e",
-"pdf": ""
+"pdf": "pdfs/da42050bebf7d65e.pdf",
+"pdf_tries": 0
 },
 {
 "title": "Economic Signaling and Strategic Catering in Presidential Discourse: A Bayesian Analysis of SDG 8 Rhetoric in the 2024 U.S. Debate",
@@ -5037,7 +5105,7 @@
 "doi": "10.48550/arxiv.2612.22583",
 "kind": "preprint",
 "pdf_url": "https://export.arxiv.org/pdf/2612.22583",
-"license": "",
+"license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
 "versions": [
 {
 "source": "arXiv",
@@ -5218,7 +5286,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "86e882ed7a277062",
-"pdf": ""
+"pdf": "pdfs/86e882ed7a277062.pdf",
+"pdf_tries": 0
 },
 {
 "title": "Mapping Affective Polarization in YouTube Shorts: A Data-Driven Analysis of Political Communication During the 2023-2024 Israel-Hamas War",
@@ -5231,7 +5300,7 @@
 "doi": "10.48550/arxiv.2612.22007",
 "kind": "preprint",
 "pdf_url": "https://export.arxiv.org/pdf/2612.22007",
-"license": "",
+"license": "http://creativecommons.org/licenses/by/4.0/",
 "versions": [
 {
 "source": "arXiv",
@@ -5254,7 +5323,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "87e72b1cb7620f6c",
-"pdf": ""
+"pdf": "pdfs/87e72b1cb7620f6c.pdf",
+"pdf_tries": 0
 },
 {
 "title": "Buying into the race war: commodified leisure as ideological infrastructure in the active clubs network",
@@ -5408,7 +5478,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "70cf7d78286ddfd8",
-"pdf": ""
+"pdf": "pdfs/70cf7d78286ddfd8.pdf",
+"pdf_tries": 0
 },
 {
 "title": "Sentiment Analysis On Twitter Data For Disaster Using Support Vector Machine Algorithm",
@@ -5445,7 +5516,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "f1351fc887b0650d",
-"pdf": ""
+"pdf": "",
+"pdf_tries": 1
 },
 {
 "title": "Linking research outputs to key threats for sea turtles",
@@ -5485,7 +5557,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "80dd75c5f43ae24e",
-"pdf": ""
+"pdf": "pdfs/80dd75c5f43ae24e.pdf",
+"pdf_tries": 0
 },
 {
 "title": "Reproducción de la xenofobia en Twitter durante la pandemia de COVID-19 en Argentina: análisis de representaciones sociales y discursos discriminatorios en comentarios a noticias (2020-2021)",
@@ -5522,7 +5595,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "a0bd3eb1ed55c0fc",
-"pdf": ""
+"pdf": "pdfs/a0bd3eb1ed55c0fc.pdf",
+"pdf_tries": 0
 },
 {
 "title": "Influencing for good: greenfluencer messaging and TikTok engagement",
@@ -5560,7 +5634,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "9d13356de598ce70",
-"pdf": ""
+"pdf": "",
+"pdf_tries": 1
 },
 {
 "title": "Russia’s Narrative Dominance beyond the West: Constructing an Alternative Information Order",
@@ -5597,7 +5672,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "a3df6313fdd6b388",
-"pdf": ""
+"pdf": "pdfs/a3df6313fdd6b388.pdf",
+"pdf_tries": 0
 },
 {
 "title": "Beyond the Click: Mapping the Consumer Emotions Towards Online Food Delivery System",
@@ -5715,7 +5791,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "d1cdf14f4e7aae33",
-"pdf": ""
+"pdf": "pdfs/d1cdf14f4e7aae33.pdf",
+"pdf_tries": 0
 },
 {
 "title": "Salt, Iron, and Fiscal Sovereignty: The Han Monopoly Debates and Imperial Finance",
@@ -5788,7 +5865,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "b04153bd14330371",
-"pdf": ""
+"pdf": "pdfs/b04153bd14330371.pdf",
+"pdf_tries": 0
 },
 {
 "title": "Comparative Evaluation of Indo-BERT and XLM-RoBERTa for Three-Class Javanese Sentiment Classification",
@@ -5833,7 +5911,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "ceaafb3b395346fc",
-"pdf": ""
+"pdf": "",
+"pdf_tries": 1
 },
 {
 "title": "Proactive Health Care Support System Using Sentimental Analysis",
@@ -5877,7 +5956,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "110866030f8bedc0",
-"pdf": ""
+"pdf": "pdfs/110866030f8bedc0.pdf",
+"pdf_tries": 0
 },
 {
 "title": "The Evolving Global Landscape of Bullying and Related Victimization Research Among Children and Adolescents: A Bibliometric Study and Topic Modeling Analysis",
@@ -5993,7 +6073,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "89493a78ac60a702",
-"pdf": ""
+"pdf": "pdfs/89493a78ac60a702.pdf",
+"pdf_tries": 0
 },
 {
 "title": "The selection of industrial zones based on GIS-MCDA integration and sentiment analysis",
@@ -6030,7 +6111,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "e72be2ec16a8e81b",
-"pdf": ""
+"pdf": "pdfs/e72be2ec16a8e81b.pdf",
+"pdf_tries": 0
 },
 {
 "title": "Radioactive waste, risk, and public dimensions in online grey literature: a topic modelling analysis",
@@ -6073,7 +6155,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "46dee6162e3309bf",
-"pdf": ""
+"pdf": "",
+"pdf_tries": 1
 },
 {
 "title": "DIGITAL LEXICOGRAPHY AND AUTOMATED TEXT ANALYSIS IN CONTRASTIVE PHRASEOLOGY: ENHANCING VOCABULARY ACQUISITION IN HIGHER EDUCATION",
@@ -6110,7 +6193,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "2b78c4439b79ee96",
-"pdf": ""
+"pdf": "pdfs/2b78c4439b79ee96.pdf",
+"pdf_tries": 0
 },
 {
 "title": "Rhetorical Features of References to the People in Xi Jinping’s Speeches in the Context of the Evolution of Chinese Political Discourse",
@@ -6139,7 +6223,8 @@
 "hits": {},
 "first_seen": "2026-12-23",
 "id": "cccde9e2d73e2226",
-"pdf": ""
+"pdf": "pdfs/cccde9e2d73e2226.pdf",
+"pdf_tries": 0
 },
 {
 "title": "Development of an AI-Powered Toolkit for Film Studies Education: Bridging Electronics and Cinematic Analysis",
@@ -6178,7 +6263,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "d7494bd6196b1103",
-"pdf": ""
+"pdf": "pdfs/d7494bd6196b1103.pdf",
+"pdf_tries": 0
 },
 {
 "title": "Buddhist Spiritual Practices and Organizational Well-Being: A Qualitative Study of Meaning and Impact",
@@ -6254,7 +6340,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "67472d9961c2a5f8",
-"pdf": ""
+"pdf": "pdfs/67472d9961c2a5f8.pdf",
+"pdf_tries": 0
 },
 {
 "title": "Descriptive Quality in the Second Half of Surah Al-Baqarah (Verses 142–286): A Comparative Content-Analysis Architecture and Curricular Implications for Quality 5.0–Grounded Smart Education (Q5-GSE)",
@@ -6293,7 +6380,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "5f761cd08545ec0c",
-"pdf": ""
+"pdf": "pdfs/5f761cd08545ec0c.pdf",
+"pdf_tries": 0
 },
 {
 "title": "The symbiotic logic of debordering and rebordering: spatial reconfiguration of China’s internal borders under multi-level governance",
@@ -6337,7 +6425,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "8f540eb21ca43c5d",
-"pdf": ""
+"pdf": "pdfs/8f540eb21ca43c5d.pdf",
+"pdf_tries": 0
 },
 {
 "title": "Politics, Press, and the Sustainability Agenda: How The New York Times Framed Sustainability Across the Trump–Biden–Trump Administrations (2017–2026)",
@@ -6418,7 +6507,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "05f4be5c00542c52",
-"pdf": ""
+"pdf": "pdfs/05f4be5c00542c52.pdf",
+"pdf_tries": 0
 },
 {
 "title": "GHTM: A graph-based hybrid topic modeling approach for Bengali language",
@@ -11784,6 +11874,33 @@
 "pdf": ""
 },
 {
+"title": "Stemmatics",
+"abstract": "Lecture 9 for the Text as Data course at UAntwerpen",
+"authors": [
+"Joey McCollum"
+],
+"date": "2026-12-03",
+"url": "https://lirias.kuleuven.be/handle/20.500.12942/798600",
+"doi": "",
+"kind": "published",
+"pdf_url": "https://lirias.kuleuven.be/retrieve/cb1f8184-f8b2-4045-8d53-aec14303217a",
+"license": "other-oa",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Lirias (KU Leuven)",
+"url": "https://lirias.kuleuven.be/handle/20.500.12942/798600"
+}
+],
+"score": 4.0,
+"methods": [],
+"fields": [],
+"hits": {},
+"first_seen": "2026-12-23",
+"id": "4292d3c822d08e38",
+"pdf": ""
+},
+{
 "title": "Extracting Child Maltreatment Features from Australian Child Protection Intake Reports: A Computational Text Analysis Study (Preprint)",
 "abstract": "BACKGROUND Child protection intake reports document notifications containing details of notifier’s concerns, person(s) involved and other detailed relevant information. Although child protection intake reports contain valuable information, their use in statistical reporting is limited by the difficulty of extracting structured information from free-text unstructured data. OBJECTIVE This study aimed to evaluate the technical feasibility of employing a computational text-analysis framework for extracting child maltreatment information from these highly sensitive data sources. METHODS 10,100 South Australian Department for Child Protection (DCP) intake reports were used in this study: 100 redacted reports were manually annotated by domain experts for 13 out of 14 features (age, sex, gender, Aboriginal and Torres Strait Islander status, special health care needs or disabilities, mental, behavioural or neurodevelopmental (MBN) disorders, suicidality, substance use, physical, emotional and sexual abuse acts, and mentions of neglect and injuries), with family household composition being the only non-annotated feature. Aboriginal Torres Strait Islander status was examined solely to verify exclusion following ethics compliance. These annotations were used to develop an annotation guide to be used as a reference for an additional 300 (out of 10,000) randomly selected reports which were used as development (n=100), validation (n=100), and evaluation (n=100) sets for the text mining methods. Subsequently, 10,000 reports were text mined on-site. The text mining pipeline incorporated three rule-based approaches: regular expressions, rule-based with subject-feature linkage, and dictionary-based with regular expressions. RESULTS Our evaluation showed promising performance for all three approaches (F1-Score>0.87) across all features. ‘Physical abuse acts’ and ‘injury mentions’ had the best F1-Scores with 0.936 and 0.950. Text mining 10,000 reports identified 39.6% (n=3,961) of reports containing at least one MBN disorder mention, including 14.8% (n=1,480) linked to children and 13.1% (n=1,307) linked to alleged perpetrators. CONCLUSIONS The results demonstrate that it is feasible to use rule-based approaches to child protection intake reports to extract information previously not available in structured format for research and reporting purposes. To our knowledge, this is the first Australian study to demonstrate the technical feasibility of computational text analysis on sensitive child protection data. Further research is needed to refine the methods and assess their application in practice; findings should be interpreted with caution.",
 "authors": [
@@ -14042,6 +14159,41 @@
 },
 "first_seen": "2026-12-23",
 "id": "9beb262119256e6b",
+"pdf": ""
+},
+{
+"title": "From anatomy to affection: the historical semantics of the Turkic lexeme baɣїr “liver”",
+"abstract": "This article examines the historical semantics of the Turkic lexical family represented by Old Turkic “baɣїr”, Kazakh “bawyr”, Tatar “bavır”, Tuvan “baar”, Khakas “paar”, and cognate forms. It explores how anatomical reference intersects with the linguistic conceptualisation of kinship, affection, compassion, and emotional distress across geographically dispersed Turkic speech communities. The central objective is to reconstruct the relationships among these meanings while distinguishing historically attested semantic developments from analytically plausible interpretations and later cultural reinterpretations. The study reanalyses a previously assembled comparative dataset comprising historical lexicographic attestations, literary passages, contemporary dictionary entries, phraseological units, and proverbs. Its sources encompass Old Uyghur materials, Dīwān Luġāt at-Turk, Kutadgu Bilig, Kipchak lexicography, Old Anatolian Turkish, and selected modern Turkic languages. The methodological framework integrates historical-comparative linguistics, contextual lexicalsemantic analysis, conceptual metaphor and metonymy theory, and a cultural-linguistic account of shared conceptualisations. Particular attention is paid to evidential status: dictionary definitions, contextual meanings, conventionalised figurative expressions, and interpretive reconstructions are evaluated separately. Correspondences between written forms support lexical comparison but are not presented as a comprehensive demonstration of regular phonological developments. The analysis identifies a recurrent polysemous network linking ‘liver’, ‘inner body’, ‘chest/bosom’, ‘emotional interiority’, ‘affection’ and ‘kinship’. Within this network, bodily interiority and physical proximityprovide recurrent motivations for expressions of attachment, protection, adoption, and familial belonging. Metonymic associations between an internal organ and emotional experience interact withmetaphorical mappings through which burning, hardness, and bodily pain articulate suffering and emotional disposition. Historical derivatives glossed as ‘compassionate’ establish that affective meanings are attested in earlier linguistic periods and cannot be treated as exclusively modern innovations. Nevertheless, the available evidence does not warrant arranging all meanings into a single, universallyapplicable sequence of semantic change. Cross-linguistic comparison also reveals substantial asymmetry in the distribution and conventionalisation of individual senses. In contemporary standard Turkish, “bağır” primarily denotes the chest, bosom, or figurative interior, whereas “ciğer” and “karaciğer” conventionally express the anatomical meaning ‘liver’. Such differences demonstrate that cognate vocabulary can preserve shared semantic associations while undergoing divergent lexical specialisation. The article argues that this lexical family constitutes a significant and internally differentiated component of shared Turkic linguistic and cultural heritage. Its contribution lies in connecting diachronic lexical evidence with embodied and culturally mediated meaning construction without conflating semantic recurrence with uninterrupted ritual transmission or exclusive ethnic ownership. By distinguishing lexical inheritance, documented semantic extension, and cultural reinterpretation, the study establishes a transparent analytical framework for future corpus-based investigation of semantic chronology, phraseological conventionalisation, and regional variation. It thereby clarifies both the explanatory value and the evidential limits of using organ vocabulary to investigate the historical articulation of emotion, intimacy, and social relatedness.",
+"authors": [
+"З. Отузбай"
+],
+"date": "2026-12-01",
+"url": "https://doaj.org/article/4f29f6ea56a1462d9d6f47d31b630e25",
+"doi": "",
+"kind": "published",
+"pdf_url": "",
+"license": "cc-by-nc",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Turkic Studies Journal",
+"url": "https://doaj.org/article/4f29f6ea56a1462d9d6f47d31b630e25"
+}
+],
+"score": 4.5,
+"methods": [
+"Embeddings and meaning"
+],
+"fields": [
+"Society and culture"
+],
+"hits": {
+"Embeddings and meaning": [
+"semantic change"
+]
+},
+"first_seen": "2026-12-23",
+"id": "af333b9b5826f9b1",
 "pdf": ""
 },
 {
