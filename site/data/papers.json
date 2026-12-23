@@ -1,6 +1,6 @@
 {
 "title": "Text as Data Tracker",
-"updated": "2026-12-23T18:44:25+00:00",
+"updated": "2026-12-23T18:59:10+00:00",
 "methods": [
 "Topic models",
 "Sentiment and stance",
@@ -12861,6 +12861,33 @@
 "pdf": ""
 },
 {
+"title": "Stemmatics",
+"abstract": "Lecture 9 for the Text as Data course at UAntwerpen",
+"authors": [
+"Joey McCollum"
+],
+"date": "2026-12-03",
+"url": "https://lirias.kuleuven.be/handle/20.500.12942/798600",
+"doi": "",
+"kind": "published",
+"pdf_url": "https://lirias.kuleuven.be/retrieve/cb1f8184-f8b2-4045-8d53-aec14303217a",
+"license": "other-oa",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Lirias (KU Leuven)",
+"url": "https://lirias.kuleuven.be/handle/20.500.12942/798600"
+}
+],
+"score": 4.0,
+"methods": [],
+"fields": [],
+"hits": {},
+"first_seen": "2026-12-23",
+"id": "4292d3c822d08e38",
+"pdf": ""
+},
+{
 "title": "Extracting Child Maltreatment Features from Australian Child Protection Intake Reports: A Computational Text Analysis Study (Preprint)",
 "abstract": "BACKGROUND Child protection intake reports document notifications containing details of notifier’s concerns, person(s) involved and other detailed relevant information. Although child protection intake reports contain valuable information, their use in statistical reporting is limited by the difficulty of extracting structured information from free-text unstructured data. OBJECTIVE This study aimed to evaluate the technical feasibility of employing a computational text-analysis framework for extracting child maltreatment information from these highly sensitive data sources. METHODS 10,100 South Australian Department for Child Protection (DCP) intake reports were used in this study: 100 redacted reports were manually annotated by domain experts for 13 out of 14 features (age, sex, gender, Aboriginal and Torres Strait Islander status, special health care needs or disabilities, mental, behavioural or neurodevelopmental (MBN) disorders, suicidality, substance use, physical, emotional and sexual abuse acts, and mentions of neglect and injuries), with family household composition being the only non-annotated feature. Aboriginal Torres Strait Islander status was examined solely to verify exclusion following ethics compliance. These annotations were used to develop an annotation guide to be used as a reference for an additional 300 (out of 10,000) randomly selected reports which were used as development (n=100), validation (n=100), and evaluation (n=100) sets for the text mining methods. Subsequently, 10,000 reports were text mined on-site. The text mining pipeline incorporated three rule-based approaches: regular expressions, rule-based with subject-feature linkage, and dictionary-based with regular expressions. RESULTS Our evaluation showed promising performance for all three approaches (F1-Score>0.87) across all features. ‘Physical abuse acts’ and ‘injury mentions’ had the best F1-Scores with 0.936 and 0.950. Text mining 10,000 reports identified 39.6% (n=3,961) of reports containing at least one MBN disorder mention, including 14.8% (n=1,480) linked to children and 13.1% (n=1,307) linked to alleged perpetrators. CONCLUSIONS The results demonstrate that it is feasible to use rule-based approaches to child protection intake reports to extract information previously not available in structured format for research and reporting purposes. To our knowledge, this is the first Australian study to demonstrate the technical feasibility of computational text analysis on sensitive child protection data. Further research is needed to refine the methods and assess their application in practice; findings should be interpreted with caution.",
 "authors": [
@@ -15119,6 +15146,41 @@
 },
 "first_seen": "2026-12-23",
 "id": "9beb262119256e6b",
+"pdf": ""
+},
+{
+"title": "From anatomy to affection: the historical semantics of the Turkic lexeme baɣїr “liver”",
+"abstract": "This article examines the historical semantics of the Turkic lexical family represented by Old Turkic “baɣїr”, Kazakh “bawyr”, Tatar “bavır”, Tuvan “baar”, Khakas “paar”, and cognate forms. It explores how anatomical reference intersects with the linguistic conceptualisation of kinship, affection, compassion, and emotional distress across geographically dispersed Turkic speech communities. The central objective is to reconstruct the relationships among these meanings while distinguishing historically attested semantic developments from analytically plausible interpretations and later cultural reinterpretations. The study reanalyses a previously assembled comparative dataset comprising historical lexicographic attestations, literary passages, contemporary dictionary entries, phraseological units, and proverbs. Its sources encompass Old Uyghur materials, Dīwān Luġāt at-Turk, Kutadgu Bilig, Kipchak lexicography, Old Anatolian Turkish, and selected modern Turkic languages. The methodological framework integrates historical-comparative linguistics, contextual lexicalsemantic analysis, conceptual metaphor and metonymy theory, and a cultural-linguistic account of shared conceptualisations. Particular attention is paid to evidential status: dictionary definitions, contextual meanings, conventionalised figurative expressions, and interpretive reconstructions are evaluated separately. Correspondences between written forms support lexical comparison but are not presented as a comprehensive demonstration of regular phonological developments. The analysis identifies a recurrent polysemous network linking ‘liver’, ‘inner body’, ‘chest/bosom’, ‘emotional interiority’, ‘affection’ and ‘kinship’. Within this network, bodily interiority and physical proximityprovide recurrent motivations for expressions of attachment, protection, adoption, and familial belonging. Metonymic associations between an internal organ and emotional experience interact withmetaphorical mappings through which burning, hardness, and bodily pain articulate suffering and emotional disposition. Historical derivatives glossed as ‘compassionate’ establish that affective meanings are attested in earlier linguistic periods and cannot be treated as exclusively modern innovations. Nevertheless, the available evidence does not warrant arranging all meanings into a single, universallyapplicable sequence of semantic change. Cross-linguistic comparison also reveals substantial asymmetry in the distribution and conventionalisation of individual senses. In contemporary standard Turkish, “bağır” primarily denotes the chest, bosom, or figurative interior, whereas “ciğer” and “karaciğer” conventionally express the anatomical meaning ‘liver’. Such differences demonstrate that cognate vocabulary can preserve shared semantic associations while undergoing divergent lexical specialisation. The article argues that this lexical family constitutes a significant and internally differentiated component of shared Turkic linguistic and cultural heritage. Its contribution lies in connecting diachronic lexical evidence with embodied and culturally mediated meaning construction without conflating semantic recurrence with uninterrupted ritual transmission or exclusive ethnic ownership. By distinguishing lexical inheritance, documented semantic extension, and cultural reinterpretation, the study establishes a transparent analytical framework for future corpus-based investigation of semantic chronology, phraseological conventionalisation, and regional variation. It thereby clarifies both the explanatory value and the evidential limits of using organ vocabulary to investigate the historical articulation of emotion, intimacy, and social relatedness.",
+"authors": [
+"З. Отузбай"
+],
+"date": "2026-12-01",
+"url": "https://doaj.org/article/4f29f6ea56a1462d9d6f47d31b630e25",
+"doi": "",
+"kind": "published",
+"pdf_url": "",
+"license": "cc-by-nc",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Turkic Studies Journal",
+"url": "https://doaj.org/article/4f29f6ea56a1462d9d6f47d31b630e25"
+}
+],
+"score": 4.5,
+"methods": [
+"Embeddings and meaning"
+],
+"fields": [
+"Society and culture"
+],
+"hits": {
+"Embeddings and meaning": [
+"semantic change"
+]
+},
+"first_seen": "2026-12-23",
+"id": "af333b9b5826f9b1",
 "pdf": ""
 },
 {
