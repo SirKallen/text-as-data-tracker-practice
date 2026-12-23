@@ -53,7 +53,16 @@ async function begin(timed) {
   run = { made: test.made, first: test.questions[0].q, picks: Array(n).fill(null), flags: [], out: [], at: 0, began: Date.now(), ends: timed ? Date.now() + minutes(test) * 60000 : 0 };
   keep(); take();
 }
-const keep = () => store.set("run:" + id, run);
+const keep = () => { if (run) store.set("run:" + id, run); };
+
+/** Erase everything done on this test in this browser. The test itself stays. */
+function wipe() {
+  if (!confirm("Clear this test? Your answers, score, highlights and sticky notes for it will be erased. This cannot be undone.")) return;
+  clearInterval(tick); run = null;
+  store.drop("run:" + id); store.drop("result:" + id);
+  intro();
+}
+const wipeButton = () => el("button", { className: "link", type: "button", onclick: wipe }, "Clear this test");
 
 // ---------- taking the test ----------
 
@@ -76,7 +85,7 @@ async function take() {
     side.replaceChildren(nav, ask, opts, el("div", { className: "row" },
       el("button", { className: "btn", type: "button", disabled: i == 0, onclick: () => go(i - 1) }, "Previous"),
       i < n - 1 ? btn("Next", () => go(i + 1), true) : btn("Finish test", ask4Finish, true),
-      el("button", { className: "link", type: "button", onclick: () => { run.flags = flagged ? run.flags.filter(x => x != i) : [...run.flags, i]; keep(); draw(); } }, flagged ? "Remove flag" : "Flag for later")));
+      el("button", { className: "link", type: "button", onclick: () => { run.flags = flagged ? run.flags.filter(x => x != i) : [...run.flags, i]; keep(); draw(); } }, flagged ? "Remove flag" : "Flag for later")), el("div", { className: "row" }, wipeButton()));
     if (focus) { ask.focus({ preventScroll: true }); side.scrollTop = 0; }
   };
   const go = j => { run.at = j; keep(); draw(true); };
@@ -122,7 +131,7 @@ async function review() {
       el("p", { className: "score" }, `${right} of ${of}`),
       ...(run.ends ? [el("p", {}, `${run.late ? "Time ran out. " : ""}You took ${time(run.took)}, about ${Math.round(run.took / test.questions.length)} seconds a question.`)] : []),
       el("table", {}, el("tbody", {}, line("Quick reading", groups.quick), line("Research reading", groups.research))),
-      el("div", { className: "row" }, btn("Retake test", () => { store.drop("run:" + id); intro(); }), el("a", { href: "reader.html?id=" + encodeURIComponent(id) }, "Mark the parts")),
+      el("div", { className: "row" }, btn("Retake test", () => { store.drop("run:" + id); intro(); }), el("a", { href: "reader.html?id=" + encodeURIComponent(id) }, "Mark the parts"), wipeButton()),
       ...test.questions.map((q, i) => {
         const mine = run.picks[i], out = run.out.includes(i), s = el("section", {}, el("p", { className: "kind" }, `${TYPES[q.type].name}. ${out ? "Not counted." : mine == null ? "Not answered." : mine == q.answer ? "Correct." : "Incorrect."}`), el("p", { className: "ask" }, `${i + 1}. ${q.q}`));
         q.choices.forEach((c, j) => s.append(el("div", { className: "opt" + (j == q.answer ? " yes" : j == mine ? " no" : "") }, el("strong", {}, "ABCD"[j] + ". "), c + (j == q.answer ? " (correct answer)" : j == mine ? " (your answer)" : ""), el("span", {}, q.why[j]))));

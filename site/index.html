@@ -63,6 +63,7 @@ footer{padding:36px 0 60px;color:var(--soft)}
  <p class="lede" id="lede">Loading papers.</p>
  <p class="weak" id="weak"></p>
  <p class="own"><a href="reader.html">Use your own PDF</a><span id="own"></span></p>
+ <p class="own" id="wipe" hidden><button class="link" type="button">Clear all my practice</button></p>
  <div id="warn"></div>
 </header>
 <div class="cols">
@@ -166,6 +167,13 @@ function bibtex(){
   const u=URL.createObjectURL(new Blob([t],{type:"text/plain"}));el("a",{href:u,download:"papers.bib"}).click();setTimeout(()=>URL.revokeObjectURL(u),2e3);
 }
 try{const own=Object.entries(JSON.parse(localStorage.getItem("own")||"{}"));own.forEach(([k,n],i)=>$("own").append(i?", ":". Your files: ",el("a",{href:"reader.html?id="+encodeURIComponent(k)},n)))}catch{}
+// Clears tests, marks and notes for every paper. Saved papers, PDFs, made tests and the Gemini key stay.
+const practice=()=>{try{return Object.keys(localStorage).filter(k=>/^(run|result|work):/.test(k))}catch{return []}};
+$("wipe").hidden=!practice().length;
+$("wipe").firstElementChild.onclick=()=>{const k=practice(),n=new Set(k.map(x=>x.slice(x.indexOf(":")+1))).size;
+  if(!confirm("Clear all your practice on "+n+(n==1?" paper":" papers")+"? Every test answer, score, highlight, sticky note and marked part will be erased. This cannot be undone."))return;
+  k.forEach(x=>localStorage.removeItem(x));location.reload()};
+addEventListener("pageshow",e=>{if(e.persisted)location.reload()});
 let timer;$("q").oninput=()=>{clearTimeout(timer);timer=setTimeout(()=>{limit=30;render()},150)};
 $("days").onchange=$("sort").onchange=()=>{limit=30;render()};
 $("more").onclick=()=>{limit+=30;render()};$("bib").onclick=bibtex;

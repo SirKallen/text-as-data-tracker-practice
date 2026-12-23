@@ -153,19 +153,25 @@ export async function viewer(doc) {
   const sticky = el("button", { type: "button", onclick: () => use(tool == "note" ? "" : "note") }, "Sticky note");
   const dots = el("span", { className: "dots" }), tip = el("span", { className: "tip", role: "status" });
   const size = (label, by, sign) => { const b = el("button", { type: "button", onclick: () => layout(Math.min(3, Math.max(.4, scale * by))) }, sign); b.setAttribute("aria-label", label); return b; };
-  const bar = el("div", { className: "tools" }, pen, dots, sticky, tip, el("span", { className: "zoom" }, size("Zoom out", 1 / 1.2, "\u2212"), size("Zoom in", 1.2, "+")));
+  const erase = el("button", { type: "button", onclick: () => {
+    if (!confirm("Remove every highlight and sticky note on this paper? Your answers stay. This cannot be undone.")) return;
+    ink.hl = []; ink.notes = []; open = null; save(); use(""); repaint(); pages.forEach(pin);
+  } }, "Clear marks");
+  const bar = el("div", { className: "tools" }, pen, dots, sticky, erase, tip, el("span", { className: "zoom" }, size("Zoom out", 1 / 1.2, "\u2212"), size("Zoom in", 1.2, "+")));
   function use(t) {
     tool = t; box.dataset.tool = t; menu.hidden = true;
     pen.setAttribute("aria-pressed", t == "hl"); sticky.setAttribute("aria-pressed", t == "note");
     dots.hidden = t != "hl"; dots.replaceChildren(...COLORS.map((n, c) => swatch(n, c, c == color, () => { color = c; use("hl"); })));
-    tip.textContent = t == "hl" ? "Select text to highlight it" : t == "note" ? "Click where the note should go" : "";
+    tip.textContent = t == "hl" ? "Select text" : t == "note" ? "Click a spot" : "";
   }
   use("");
+  const count = () => { erase.hidden = !ink.hl.length && !ink.notes.length; };
+  count();
 
   return {
     box, bar, menu,
     /** Show the marks saved in data, and call onSave after every change. */
-    marks(data, onSave) { ink = data; save = onSave; open = null; use(""); repaint(); pages.forEach(p => p.box && pin(p)); },
+    marks(data, onSave) { ink = data; save = () => { onSave(); count(); }; count(); open = null; use(""); repaint(); pages.forEach(p => p.box && pin(p)); },
     fit() { if (!scale) layout(Math.min(1.7, Math.max(.45, (box.clientWidth - 28) / pages[0].p.getViewport({ scale: 1 }).width))); },
     clear() { mark = null; pages.forEach(p => p.round == round && paint(p)); },
     async show(quote) {

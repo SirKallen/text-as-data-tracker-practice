@@ -353,7 +353,7 @@ function panel(focus) {
   kids.push(settings());
   if (paper) kids.push(about());
   if (all.some(w => tried(w) || w.checked)) kids.push(el("button", { className: "link", type: "button", onclick: () => {
-    if (confirm("Clear your marks, notes and results for this paper?")) { work = { parts: {} }; for (const p of PARTS) work.parts[p.id] = { marks: [], note: "", none: false, checked: false, grade: "" }; problem = ""; save(); panel(); } } }, "Start this paper over"));
+    if (confirm("Clear this paper? Your marks, notes and results for it will be erased. This cannot be undone.")) { work = { parts: {} }; for (const p of PARTS) work.parts[p.id] = { marks: [], note: "", none: false, checked: false, grade: "" }; problem = ""; save(); panel(); } } }, "Clear this paper"));
   side.replaceChildren(...kids);
   side.scrollTop = top;
   if (focus) $("part-" + focus).scrollIntoView({ block: "nearest" });
