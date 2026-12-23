@@ -40,6 +40,14 @@ jobs:
         env:
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
           CONTACT_EMAIL: ${{ secrets.CONTACT_EMAIL }}
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - name: Write reading tests
+        continue-on-error: true
+        run: node scraper/make_tests.mjs
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       - name: Save papers
         run: |
           git config user.name "github-actions[bot]"
