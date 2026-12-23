@@ -1,6 +1,6 @@
 {
 "title": "Text as Data Tracker",
-"updated": "2026-12-23T05:45:29+00:00",
+"updated": "2026-12-23T05:54:26+00:00",
 "methods": [
 "Topic models",
 "Sentiment and stance",
@@ -86,7 +86,7 @@
 "first_seen": "2026-12-23",
 "id": "7063f820e6af67d7",
 "pdf": "",
-"pdf_tries": 1
+"pdf_tries": 2
 },
 {
 "title": "Moral framing and narrative complexity predict differences in movie preferences",
@@ -127,7 +127,7 @@
 "first_seen": "2026-12-23",
 "id": "70cea8f93a69c98b",
 "pdf": "",
-"pdf_tries": 2
+"pdf_tries": 3
 },
 {
 "title": "Statistical and computational methods for youth mental health: protocol for a scoping review of validation, equity and racial safety",
@@ -168,7 +168,7 @@
 "first_seen": "2026-12-23",
 "id": "fb75e16cad37d0ba",
 "pdf": "",
-"pdf_tries": 2
+"pdf_tries": 3
 },
 {
 "title": "How Much Labelled Data Is Needed? A Simulation Study of Prompt Evaluation Workflows for LLM-Based Text Annotation",
@@ -1142,7 +1142,7 @@
 "first_seen": "2026-12-23",
 "id": "6b35456fc8b99f65",
 "pdf": "",
-"pdf_tries": 2
+"pdf_tries": 3
 },
 {
 "title": "UConStance: From Utterance-Level to Evidence-Grounded User-Level Conversational Stance Detection",
@@ -1218,7 +1218,7 @@
 "first_seen": "2026-12-23",
 "id": "46294f4fbc20fcd2",
 "pdf": "",
-"pdf_tries": 2
+"pdf_tries": 3
 },
 {
 "title": "Corporate Social Responsibility Performance Through Tone and Readability: Evidence from FTSE 350",
@@ -2138,7 +2138,7 @@
 "first_seen": "2026-12-23",
 "id": "fcb55f9b4f87c00e",
 "pdf": "",
-"pdf_tries": 2
+"pdf_tries": 3
 },
 {
 "title": "Can a Distilled BiLSTM Replace an LLM for Fast Financial Sentiment Analysis?",
@@ -3863,7 +3863,7 @@
 "first_seen": "2026-12-23",
 "id": "93738443521f68e2",
 "pdf": "",
-"pdf_tries": 2
+"pdf_tries": 3
 },
 {
 "title": "The ChatGPT Effect on AI-Health Discourse on Reddit (2020-2026): Longitudinal Mixed Methods Analysis",
@@ -4481,7 +4481,7 @@
 "first_seen": "2026-12-23",
 "id": "a8b108adecd9e057",
 "pdf": "",
-"pdf_tries": 1
+"pdf_tries": 2
 },
 {
 "title": "A Topic-Modelling-Based Mapping Review of AI and Machine Learning in Sustainable Supply Chains",
@@ -5517,7 +5517,7 @@
 "first_seen": "2026-12-23",
 "id": "f1351fc887b0650d",
 "pdf": "",
-"pdf_tries": 1
+"pdf_tries": 2
 },
 {
 "title": "Linking research outputs to key threats for sea turtles",
@@ -5635,7 +5635,7 @@
 "first_seen": "2026-12-23",
 "id": "9d13356de598ce70",
 "pdf": "",
-"pdf_tries": 1
+"pdf_tries": 2
 },
 {
 "title": "Russia’s Narrative Dominance beyond the West: Constructing an Alternative Information Order",
@@ -5912,7 +5912,7 @@
 "first_seen": "2026-12-23",
 "id": "ceaafb3b395346fc",
 "pdf": "",
-"pdf_tries": 1
+"pdf_tries": 2
 },
 {
 "title": "Proactive Health Care Support System Using Sentimental Analysis",
@@ -6156,7 +6156,7 @@
 "first_seen": "2026-12-23",
 "id": "46dee6162e3309bf",
 "pdf": "",
-"pdf_tries": 1
+"pdf_tries": 2
 },
 {
 "title": "DIGITAL LEXICOGRAPHY AND AUTOMATED TEXT ANALYSIS IN CONTRASTIVE PHRASEOLOGY: ENHANCING VOCABULARY ACQUISITION IN HIGHER EDUCATION",
@@ -6551,7 +6551,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "87be3e84b0beeb81",
-"pdf": ""
+"pdf": "pdfs/87be3e84b0beeb81.pdf",
+"pdf_tries": 0
 },
 {
 "title": "Integrating Sentiment Analysis with Machine Learning for Cyberbullying Detection on Social Media",
@@ -6591,7 +6592,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "7999e0b4d9278a21",
-"pdf": ""
+"pdf": "pdfs/7999e0b4d9278a21.pdf",
+"pdf_tries": 0
 },
 {
 "title": "No home in sight: Discursive constructions on social media of who “deserves” housing",
@@ -6674,7 +6676,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "8218d42fbed172a6",
-"pdf": ""
+"pdf": "pdfs/8218d42fbed172a6.pdf",
+"pdf_tries": 0
 },
 {
 "title": "Cross-tier configuration of sports–health integration policy instruments in China: a full-text analysis of national, provincial and municipal documents",
@@ -6717,7 +6720,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "705f58e4beb60ea4",
-"pdf": ""
+"pdf": "pdfs/705f58e4beb60ea4.pdf",
+"pdf_tries": 0
 },
 {
 "title": "How Do Words and Images Promote Local Tourism? A Multimodal Discourse Analysis of Banyumas Instagram Reels",
@@ -6756,7 +6760,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "943b296f35073cf1",
-"pdf": ""
+"pdf": "pdfs/943b296f35073cf1.pdf",
+"pdf_tries": 0
 },
 {
 "title": "Governing aging: policy evolution in China’s older adult care services (2006–2025)",
@@ -6796,7 +6801,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "c334b5a00d30be57",
-"pdf": ""
+"pdf": "pdfs/c334b5a00d30be57.pdf",
+"pdf_tries": 0
 },
 {
 "title": "Diverse Prompt-Based Multi-Modal Sentiment Analysis for Low-Resource Social Media Environments",
@@ -6835,7 +6841,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "401c84610cebac12",
-"pdf": ""
+"pdf": "",
+"pdf_tries": 1
 },
 {
 "title": "Arabic Financial Sentiment Analysis of the Saudi Stock Market Using Machine Learning and Transformer Models",
@@ -6951,7 +6958,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "a8c828307b162711",
-"pdf": ""
+"pdf": "pdfs/a8c828307b162711.pdf",
+"pdf_tries": 0
 },
 {
 "title": "Sentiment Analysis of TikTok User Comments on the Free Nutritious Meal Program Using an Emoji Aware Hybrid IndoBERT BiLSTM Attention Model",
@@ -7001,7 +7009,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "be9e45abedb8577e",
-"pdf": ""
+"pdf": "",
+"pdf_tries": 1
 },
 {
 "title": "Analytic Practices of Latent Dirichlet Allocation in Nursing Science: Scoping Review",
@@ -7182,7 +7191,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "64774f83c24c8682",
-"pdf": ""
+"pdf": "pdfs/64774f83c24c8682.pdf",
+"pdf_tries": 0
 },
 {
 "title": "The language of avoidance: mainstream party communication on EU integration",
@@ -7265,7 +7275,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "585f60090eb8121f",
-"pdf": ""
+"pdf": "",
+"pdf_tries": 1
 },
 {
 "title": "Measuring concepts with AI: an inductive approach to LLM-assisted text analysis and an illustrative example",
@@ -7300,7 +7311,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "c27cbda23bc59c36",
-"pdf": ""
+"pdf": "pdfs/c27cbda23bc59c36.pdf",
+"pdf_tries": 0
 },
 {
 "title": "Digital Transformation of Blockchain Technology Through Design Science Research in Information Systems",
@@ -7314,7 +7326,7 @@
 "doi": "10.48550/arxiv.2612.16180",
 "kind": "preprint",
 "pdf_url": "https://export.arxiv.org/pdf/2612.16180",
-"license": "",
+"license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
 "versions": [
 {
 "source": "arXiv",
@@ -7468,7 +7480,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "e7196bc09814777d",
-"pdf": ""
+"pdf": "pdfs/e7196bc09814777d.pdf",
+"pdf_tries": 0
 },
 {
 "title": "Beyond Technological Rationality: A Systematic Mapping Review of Human–Technology Relations in Chinese Smart Publishing Research",
@@ -7505,7 +7518,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "3fb48de980c04af8",
-"pdf": ""
+"pdf": "pdfs/3fb48de980c04af8.pdf",
+"pdf_tries": 0
 },
 {
 "title": "Customer Experience with Malaysia's Digital Banks Revealed through Machine Learning Sentiment Analysis and K-means Clustering of App Reviews",
@@ -7580,7 +7594,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "799c45792ce497e2",
-"pdf": ""
+"pdf": "pdfs/799c45792ce497e2.pdf",
+"pdf_tries": 0
 },
 {
 "title": "Cross-Measuring the Topics and Characters of Othello via Dynamic Networks",
@@ -7595,7 +7610,7 @@
 "doi": "10.48550/arxiv.2612.16836",
 "kind": "preprint",
 "pdf_url": "https://export.arxiv.org/pdf/2612.16836",
-"license": "",
+"license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
 "versions": [
 {
 "source": "arXiv",
@@ -7696,7 +7711,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "dca3e1d2388dae57",
-"pdf": ""
+"pdf": "pdfs/dca3e1d2388dae57.pdf",
+"pdf_tries": 0
 },
 {
 "title": "Explainable AI pipeline for legal corpus analysis: An application to six decades of U.S. juvenile justice",
@@ -7732,7 +7748,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "2f58d0c887d2a8ce",
-"pdf": ""
+"pdf": "pdfs/2f58d0c887d2a8ce.pdf",
+"pdf_tries": 0
 },
 {
 "title": "Leveraging social media for geoscience communication: insights from the British Geological Survey's multi-hazard and resilience campaigns",
@@ -7769,7 +7786,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "f6ec9aadac2cce1c",
-"pdf": ""
+"pdf": "pdfs/f6ec9aadac2cce1c.pdf",
+"pdf_tries": 0
 },
 {
 "title": "The Noise Woes of Megacities: Spatiotemporal Patterns and Sentiment Analysis of Noise Complaints in Wuhan, China",
@@ -7902,7 +7920,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "2b5d6df2068559d5",
-"pdf": ""
+"pdf": "pdfs/2b5d6df2068559d5.pdf",
+"pdf_tries": 0
 },
 {
 "title": "From Scanned Pages to Structured Data: A Text-as-Data Framework for Bangladesh’s Parliamentary Archives",
@@ -7975,7 +7994,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "9c4d47c1668e782c",
-"pdf": ""
+"pdf": "pdfs/9c4d47c1668e782c.pdf",
+"pdf_tries": 0
 },
 {
 "title": "A Hybrid Arabic Depression Detection Framework Using Contextual Embeddings and Optimized Ensemble Models",
@@ -8017,7 +8037,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "e42a2c3cf56f3377",
-"pdf": ""
+"pdf": "pdfs/e42a2c3cf56f3377.pdf",
+"pdf_tries": 0
 },
 {
 "title": "SENTIMENT ANALYSIS OF STUDENT FEEDBACK FOR EVALUATING TEACHING QUALITY IN HIGHER EDUCATION",
@@ -8058,7 +8079,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "91a7a9b4ab8694c0",
-"pdf": ""
+"pdf": "pdfs/91a7a9b4ab8694c0.pdf",
+"pdf_tries": 0
 },
 {
 "title": "TEXT ANALYSIS FOR RESEARCH INTEGRATION AND DISCOVERY (TARID) User Manual and Methodological Textbook",
@@ -8165,7 +8187,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "0cfc9847a2737f33",
-"pdf": ""
+"pdf": "pdfs/0cfc9847a2737f33.pdf",
+"pdf_tries": 0
 },
 {
 "title": "Invading the Press: Examining Trends in U.S. Invasive Species News Articles from 2003-2023",
@@ -8205,7 +8228,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "fab12f9c4c309e73",
-"pdf": ""
+"pdf": "pdfs/fab12f9c4c309e73.pdf",
+"pdf_tries": 0
 },
 {
 "title": "Twitter/X and Equity Price Formation: A Critical Review and an Integrated Social Media Market Influence Framework",
@@ -8282,7 +8306,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "05ffa53561f06472",
-"pdf": ""
+"pdf": "pdfs/05ffa53561f06472.pdf",
+"pdf_tries": 0
 },
 {
 "title": "Beyond the Cookie Theft: Topic Modelling for Stimulus-Agnostic CIU Derivation in Picture Description Tasks",
@@ -8328,7 +8353,7 @@
 },
 "first_seen": "2026-12-23",
 "id": "ec558eca2d03779d",
-"pdf_tries": 0,
+"pdf_tries": 1,
 "pdf": ""
 },
 {
@@ -8366,7 +8391,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "079636b251a7c603",
-"pdf": ""
+"pdf": "pdfs/079636b251a7c603.pdf",
+"pdf_tries": 0
 },
 {
 "title": "Sentiment Analysis on the Novel Updates Page of Mushoku Tensei (WN)",
@@ -8403,7 +8429,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "7b6425be6d0dcc19",
-"pdf": ""
+"pdf": "pdfs/7b6425be6d0dcc19.pdf",
+"pdf_tries": 0
 },
 {
 "title": "AI-Enabled Sustained Innovation in Supply Chain Systems: A Systemic Analysis Integrating Bibliometrics, DPTM and Regression Models",
@@ -8529,7 +8556,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "07cd89edebb091dc",
-"pdf": ""
+"pdf": "pdfs/07cd89edebb091dc.pdf",
+"pdf_tries": 0
 },
 {
 "title": "Thematic Framing, Geographic Location, and Temporal Patterns in Depression-Related Discourse on a Chinese Lifestyle Platform Using Latent Dirichlet Allocation and Sentiment Analysis: Computational Content Analysis",
@@ -8699,7 +8727,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "ace67cd3c6c956b3",
-"pdf": ""
+"pdf": "",
+"pdf_tries": 1
 },
 {
 "title": "(Re)Assessing Bias in Group Access to the News Media: From Appearances to Voice",
@@ -8823,7 +8852,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "a0b13c9a82990485",
-"pdf": ""
+"pdf": "",
+"pdf_tries": 1
 },
 {
 "title": "Digital Health Analytics of Responses to a Public Health Malaysia Facebook Poll: Perceived Barriers to Weight Loss, Sentiment and Topics",
@@ -9023,7 +9053,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "c48752e7db071956",
-"pdf": ""
+"pdf": "pdfs/c48752e7db071956.pdf",
+"pdf_tries": 0
 },
 {
 "title": "Temporal Character Networks and BERT-Based Audience Identity Classification for Narrative–Reception Analysis in Chinese Ethnic and Dialect Cinema",
@@ -9142,7 +9173,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "83869594114d183d",
-"pdf": ""
+"pdf": "pdfs/83869594114d183d.pdf",
+"pdf_tries": 0
 },
 {
 "title": "Typology of Coherence in Discourse",
@@ -9181,7 +9213,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "084a1ed2bad9a3ea",
-"pdf": ""
+"pdf": "",
+"pdf_tries": 1
 },
 {
 "title": "Citizen Compass: An AI-Powered Civic Feedback and Grievance Analysis System",
@@ -9221,7 +9254,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "773b5edcad29987e",
-"pdf": ""
+"pdf": "pdfs/773b5edcad29987e.pdf",
+"pdf_tries": 0
 },
 {
 "title": "Smart Agriculture Discourse on X: Transformer-Based Sentiment Analysis and Topic Modeling",
@@ -9271,7 +9305,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "aa765d2d273eb3f6",
-"pdf": ""
+"pdf": "pdfs/aa765d2d273eb3f6.pdf",
+"pdf_tries": 0
 },
 {
 "title": "Nigeria's cultural heritage using topic modelling",
@@ -9307,7 +9342,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "d629bcbaad704e32",
-"pdf": ""
+"pdf": "pdfs/d629bcbaad704e32.pdf",
+"pdf_tries": 0
 },
 {
 "title": "THE EVOLUTİON OF MEANİNG: SEMANTİC CHANGE ACROSS GENERATİONS",
@@ -9343,7 +9379,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "54a2c8cf10797d66",
-"pdf": ""
+"pdf": "pdfs/54a2c8cf10797d66.pdf",
+"pdf_tries": 0
 },
 {
 "title": "RADI: Reasoning Anchor Guided Implicit Chain-of-Thought Distillation for Conversational Stance Detection",
@@ -9360,7 +9397,7 @@
 "doi": "10.48550/arxiv.2612.12649",
 "kind": "preprint",
 "pdf_url": "https://export.arxiv.org/pdf/2612.12649",
-"license": "",
+"license": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
 "versions": [
 {
 "source": "arXiv",
@@ -9425,7 +9462,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "a461402e9788879f",
-"pdf": ""
+"pdf": "",
+"pdf_tries": 1
 },
 {
 "title": "Impact of Artificial Intelligence and Investor Sentiment Analysis on Stock Market Prediction: A Study of Indian Financial Markets",
@@ -9505,7 +9543,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "4e39491c2708c8c8",
-"pdf": ""
+"pdf": "pdfs/4e39491c2708c8c8.pdf",
+"pdf_tries": 0
 },
 {
 "title": "Identifying themes in open-ended survey responses using BERTopic: A tutorial for behavioral, social, and educational researchers",
@@ -9553,7 +9592,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "a6b2c197d2550fad",
-"pdf": ""
+"pdf": "pdfs/a6b2c197d2550fad.pdf",
+"pdf_tries": 0
 },
 {
 "title": "Unleashing neobank service: a hybrid framework of machine learning and text mining",
@@ -9638,7 +9678,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "019ef731d352429f",
-"pdf": ""
+"pdf": "",
+"pdf_tries": 1
 },
 {
 "title": "From Weather to Words: The Impact of Weather Extremes on Candidates' Climate Communication on Twitter",
@@ -9678,7 +9719,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "243acd5a58edcf32",
-"pdf": ""
+"pdf": "",
+"pdf_tries": 1
 },
 {
 "title": "Artificial intelligence as a co-creator of science: From research support to shaping knowledge development",
@@ -9714,7 +9756,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "13f8b4c09c35528c",
-"pdf": ""
+"pdf": "pdfs/13f8b4c09c35528c.pdf",
+"pdf_tries": 0
 },
 {
 "title": "Research Trends in Older Adults’ Leisure in South Korea: A Text-Mining Analysis of Journal Articles Published from 1986 to 2025",
@@ -9801,7 +9844,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "56a697b9127d004a",
-"pdf": ""
+"pdf": "pdfs/56a697b9127d004a.pdf",
+"pdf_tries": 0
 },
 {
 "title": "How Health Beliefs Change Over Time: An LLM-Based Analysis of HPV Vaccine Discourse on Social Media",
@@ -9840,7 +9884,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "46afbcc2415457e4",
-"pdf": ""
+"pdf": "pdfs/46afbcc2415457e4.pdf",
+"pdf_tries": 0
 },
 {
 "title": "Review-Reported Attributes Associated with Recreational Use of Urban Greenways: Evidence from Social Media in Shenzhen, China",
@@ -9884,7 +9929,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "9a92044f3f9f6b66",
-"pdf": ""
+"pdf": "pdfs/9a92044f3f9f6b66.pdf",
+"pdf_tries": 0
 },
 {
 "title": "Interpreting Creativity, Negotiating Territory, and Manifesting Form-Identity: Spaces in Bandung as a Creative City Assemblage",
@@ -9921,7 +9967,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "3d835b664fe0984b",
-"pdf": ""
+"pdf": "",
+"pdf_tries": 1
 },
 {
 "title": "Transformer-Based Sentiment Analysis in the Digital Age: Addressing Multilingual, Code Switching, and Low-Resource Challenges",
@@ -9963,7 +10010,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "6dced11cef45d67f",
-"pdf": ""
+"pdf": "pdfs/6dced11cef45d67f.pdf",
+"pdf_tries": 0
 },
 {
 "title": "O Maquiavel em contexto: reconfigurando as tradições do humanismo",
@@ -9992,7 +10040,8 @@
 "hits": {},
 "first_seen": "2026-12-23",
 "id": "2e2d4ea80d4ef8a0",
-"pdf": ""
+"pdf": "pdfs/2e2d4ea80d4ef8a0.pdf",
+"pdf_tries": 0
 },
 {
 "title": "Klasifikasi Sentimen Multikelas dan Ekstraksi Aspek Layanan TransJakarta Berbasis Smart City melalui Pendekatan Logistic Regression dan Support Vector Machine",
@@ -10032,7 +10081,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "d1d7045451658c8c",
-"pdf": ""
+"pdf": "pdfs/d1d7045451658c8c.pdf",
+"pdf_tries": 0
 },
 {
 "title": "Governing algorithmic health audit systems: a comparative governance analysis of Türkiye's REDES, NHS, and EHFCN",
@@ -11817,6 +11867,33 @@
 },
 "first_seen": "2026-12-23",
 "id": "76bd5840db34ebb8",
+"pdf": ""
+},
+{
+"title": "Stemmatics",
+"abstract": "Lecture 9 for the Text as Data course at UAntwerpen",
+"authors": [
+"Joey McCollum"
+],
+"date": "2026-12-03",
+"url": "https://lirias.kuleuven.be/handle/20.500.12942/798600",
+"doi": "",
+"kind": "published",
+"pdf_url": "https://lirias.kuleuven.be/retrieve/cb1f8184-f8b2-4045-8d53-aec14303217a",
+"license": "other-oa",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Lirias (KU Leuven)",
+"url": "https://lirias.kuleuven.be/handle/20.500.12942/798600"
+}
+],
+"score": 4.0,
+"methods": [],
+"fields": [],
+"hits": {},
+"first_seen": "2026-12-23",
+"id": "4292d3c822d08e38",
 "pdf": ""
 },
 {
@@ -14159,6 +14236,41 @@
 },
 "first_seen": "2026-12-23",
 "id": "9beb262119256e6b",
+"pdf": ""
+},
+{
+"title": "From anatomy to affection: the historical semantics of the Turkic lexeme baɣїr “liver”",
+"abstract": "This article examines the historical semantics of the Turkic lexical family represented by Old Turkic “baɣїr”, Kazakh “bawyr”, Tatar “bavır”, Tuvan “baar”, Khakas “paar”, and cognate forms. It explores how anatomical reference intersects with the linguistic conceptualisation of kinship, affection, compassion, and emotional distress across geographically dispersed Turkic speech communities. The central objective is to reconstruct the relationships among these meanings while distinguishing historically attested semantic developments from analytically plausible interpretations and later cultural reinterpretations. The study reanalyses a previously assembled comparative dataset comprising historical lexicographic attestations, literary passages, contemporary dictionary entries, phraseological units, and proverbs. Its sources encompass Old Uyghur materials, Dīwān Luġāt at-Turk, Kutadgu Bilig, Kipchak lexicography, Old Anatolian Turkish, and selected modern Turkic languages. The methodological framework integrates historical-comparative linguistics, contextual lexicalsemantic analysis, conceptual metaphor and metonymy theory, and a cultural-linguistic account of shared conceptualisations. Particular attention is paid to evidential status: dictionary definitions, contextual meanings, conventionalised figurative expressions, and interpretive reconstructions are evaluated separately. Correspondences between written forms support lexical comparison but are not presented as a comprehensive demonstration of regular phonological developments. The analysis identifies a recurrent polysemous network linking ‘liver’, ‘inner body’, ‘chest/bosom’, ‘emotional interiority’, ‘affection’ and ‘kinship’. Within this network, bodily interiority and physical proximityprovide recurrent motivations for expressions of attachment, protection, adoption, and familial belonging. Metonymic associations between an internal organ and emotional experience interact withmetaphorical mappings through which burning, hardness, and bodily pain articulate suffering and emotional disposition. Historical derivatives glossed as ‘compassionate’ establish that affective meanings are attested in earlier linguistic periods and cannot be treated as exclusively modern innovations. Nevertheless, the available evidence does not warrant arranging all meanings into a single, universallyapplicable sequence of semantic change. Cross-linguistic comparison also reveals substantial asymmetry in the distribution and conventionalisation of individual senses. In contemporary standard Turkish, “bağır” primarily denotes the chest, bosom, or figurative interior, whereas “ciğer” and “karaciğer” conventionally express the anatomical meaning ‘liver’. Such differences demonstrate that cognate vocabulary can preserve shared semantic associations while undergoing divergent lexical specialisation. The article argues that this lexical family constitutes a significant and internally differentiated component of shared Turkic linguistic and cultural heritage. Its contribution lies in connecting diachronic lexical evidence with embodied and culturally mediated meaning construction without conflating semantic recurrence with uninterrupted ritual transmission or exclusive ethnic ownership. By distinguishing lexical inheritance, documented semantic extension, and cultural reinterpretation, the study establishes a transparent analytical framework for future corpus-based investigation of semantic chronology, phraseological conventionalisation, and regional variation. It thereby clarifies both the explanatory value and the evidential limits of using organ vocabulary to investigate the historical articulation of emotion, intimacy, and social relatedness.",
+"authors": [
+"З. Отузбай"
+],
+"date": "2026-12-01",
+"url": "https://doaj.org/article/4f29f6ea56a1462d9d6f47d31b630e25",
+"doi": "",
+"kind": "published",
+"pdf_url": "",
+"license": "cc-by-nc",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Turkic Studies Journal",
+"url": "https://doaj.org/article/4f29f6ea56a1462d9d6f47d31b630e25"
+}
+],
+"score": 4.5,
+"methods": [
+"Embeddings and meaning"
+],
+"fields": [
+"Society and culture"
+],
+"hits": {
+"Embeddings and meaning": [
+"semantic change"
+]
+},
+"first_seen": "2026-12-23",
+"id": "af333b9b5826f9b1",
 "pdf": ""
 },
 {
