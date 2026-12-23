@@ -1,6 +1,6 @@
 {
 "title": "Text as Data Tracker",
-"updated": "2026-12-23T06:33:41+00:00",
+"updated": "2026-12-23T17:29:52+00:00",
 "methods": [
 "Topic models",
 "Sentiment and stance",
@@ -89,6 +89,409 @@
 "pdf_tries": 3
 },
 {
+"title": "Linking research content, NIH funding, and employment broadens scientific workforce evaluation: An application to U.S. drug and alcohol research",
+"abstract": "The U.S. biomedical research workforce is typically defined by degree, field, occupation, or funding, which misses populations that share a research domain across fields, such as an NIH institute’s mission area. We define a population by research content using large language model (LLM) coding of U.S. master’s theses and doctoral dissertations, piloting the approach on drug and alcohol research within the missions of two NIH institutes (NIDA and NIAAA). Among 21,073 ProQuest-indexed candidate works (2010–2023), LLM coding identified 13,227 in-scope works (94.9% precision, 100% sensitivity against adjudicated human coding). For graduate programs, this population supports comparisons across degrees, fields, institutions, and periods, for example, health-record use among public health research doctorates doubled from 2010–2016 to 2017–2023. For science policy evaluation, it provides a domain-wide denominator for funding reach. NIDA/NIAAA connections through funded advisors, committee members, or individual awards reached 40.6% of doctorates and 21.9% of master’s works. Most connected doctorate works (59.8%) were outside biomedical sciences. Among 307 sampled authors linked to public employment information, connected doctorates more often held likely research roles (71.6% vs. 46.1%, unadjusted) across economic sectors. Theses and dissertations offer a scalable population frame for program and policy evaluation.",
+"authors": [
+"Jesse Liss",
+"Maria Davradou"
+],
+"date": "2026-12-23",
+"url": "https://doi.org/10.31235/osf.io/7zyvn",
+"doi": "10.31235/osf.io/7zyvn",
+"kind": "preprint",
+"pdf_url": "https://osf.io/7zyvn/download",
+"license": "https://creativecommons.org/licenses/by/4.0/legalcode",
+"versions": [
+{
+"source": "SocArXiv",
+"venue": "SocArXiv",
+"url": "https://doi.org/10.31235/osf.io/7zyvn"
+}
+],
+"score": 5.0,
+"methods": [
+"LLM annotation"
+],
+"fields": [
+"Economy and work",
+"Health and climate"
+],
+"hits": {
+"LLM annotation": [
+"LLM coding"
+]
+},
+"first_seen": "2026-12-23",
+"id": "d4b1543855da0981",
+"pdf": "pdfs/d4b1543855da0981.pdf",
+"pdf_tries": 0
+},
+{
+"title": "The only good possum is a dead possum? Leisure, discourse, and the perception of possums in Australia and New Zealand",
+"abstract": "Separated by the Tasman Sea, Australia and New Zealand present a paradox in their relationships with the common brushtail possum. This paper examines the contrasting ways in which the common brushtail possum (Trichosurus vulpecula, hereafter ‘possum’) is framed within leisure discourses in Australia and New Zealand. While possums are considered a cohabitative ‘neighbour’ in Australia, they are labelled a consumptive ‘enemy’ in New Zealand. This study explores how leisure practices serve as an ‘ethical valve’ that can normalize both the care and eradication of animals within a leisure–social–legislation nexus. The study employs a computational grounded theory framework that combines lexical co-occurrence analysis with close reading of 12,193 Reddit posts and comments about possums. The findings reveal that while New Zealand residents frame possums as pests to be eradicated, Australian residents emphasize coexistence with possums in domestic and neighbourhood settings. The paper argues that leisure provides a context and vector through which ethical attitudes towards non-human animals are enacted and normalized as either care or control. Beyond the specific case, the study contributes a cross-national, discourse-centred account of how leisure, social norms and legislation jointly shape the moral status of contested wildlife, with implications for wildlife management and multispecies coexistence.",
+"authors": [
+"Yang Yang",
+"Neil Carr"
+],
+"date": "2026-12-22",
+"url": "https://doi.org/10.1080/11745398.2026.2782032",
+"doi": "10.1080/11745398.2026.2782032",
+"kind": "published",
+"pdf_url": "",
+"license": "cc-by-nc-nd",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Annals of Leisure Research",
+"url": "https://doi.org/10.1080/11745398.2026.2782032"
+}
+],
+"score": 9.5,
+"methods": [],
+"fields": [
+"Politics",
+"Media and platforms",
+"Society and culture"
+],
+"hits": {},
+"first_seen": "2026-12-23",
+"id": "039ad8d99982b262",
+"pdf": ""
+},
+{
+"title": "The Material Firewall: International legal hierarchy and the vulnerability of Western proxies",
+"abstract": "Western democracies increasingly rely on non-state armed groups, yet these proxies frequently face devastating clearance offensives by sovereign adversaries soon after high-profile diplomatic support. Moving beyond principal–agent frameworks, this article locates proxy vulnerability in the structural constraints of international legal hierarchy. Western states maintain a strict ‘Material Firewall’, denying proxies the heavy weaponry required for independent deterrence. Western diplomatic praise therefore acts as an unbacked signal. Rather than extending deterrence, this rhetoric signals creeping political legitimacy and triggers an acute security dilemma that provokes preventive military clearance. Drawing on a novel 2014–2024 panel dataset that triangulates clearance strikes, arms transfers and automated text analysis of US, UK and French diplomatic signalling, the study compares three stateless proxies against two recognised sovereign controls. The mixed-methods findings show that diplomatic validation without corresponding material protection actively jeopardises proxy survival, requiring a reassessment of Western proxy warfare doctrine.",
+"authors": [
+"Bülent Aras"
+],
+"date": "2026-12-22",
+"url": "https://doi.org/10.1177/13691481261513253",
+"doi": "10.1177/13691481261513253",
+"kind": "published",
+"pdf_url": "",
+"license": "cc-by",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "The British Journal of Politics and International Relations",
+"url": "https://doi.org/10.1177/13691481261513253"
+}
+],
+"score": 7.5,
+"methods": [
+"Content and discourse"
+],
+"fields": [
+"Politics"
+],
+"hits": {
+"Content and discourse": [
+"text analysis"
+]
+},
+"first_seen": "2026-12-23",
+"id": "98886940d0e830ea",
+"pdf": ""
+},
+{
+"title": "Quantitative evaluation of China’s HPV vaccination policies based on LDA topic model and PMC index model",
+"abstract": "Human papillomavirus (HPV) vaccination is one of the most cost-effective public health interventions for preventing cervical cancer. However, achieving high vaccination coverage depends heavily on systematic policy support. China bears a substantial burden of cervical cancer. Its HPV vaccination policies have evolved from local pilot programs to inclusion in the National Immunization Program (NIP). A systematic quantitative evaluation of the textual design of these policies is therefore warranted to inform policymaking in other resource-constrained developing countries. This study integrated the Latent Dirichlet Allocation (LDA) topic model with the Policy Modeling Consistency (PMC) index model to conduct a multidimensional quantitative evaluation of 26 national and provincial HPV vaccination policy documents in China. PMC surface plots were constructed to visualize structural characteristics and weak dimensions, and sensitivity analyses under alternative scoring and weighting scenarios were performed to test the robustness of the evaluation results. The overall mean PMC index of the 26 HPV vaccination policies was 7.21, corresponding to a Good level and indicating relatively strong content completeness and internal consistency in textual design. Specifically, 4 policies were rated Excellent, 20 Good, 2 Acceptable, and none Bad. Nevertheless, pronounced structural disparities existed across dimensions, with policy measures (X6), policy perspective (X2), and policy target (X3) receiving the lowest mean scores. China’s national and provincial HPV vaccination policies exhibit a generally well-developed textual design, yet three primary shortcomings remain: insufficient micro-level operational detail, incomplete coverage of policy target groups, and a limited diversity of concrete measures. Following the inclusion of HPV vaccination in the NIP in 2025, future policies should further refine local implementation measures, progressively broaden beneficiary populations, and evaluate real-world implementation effectiveness using actual vaccination data. China’s phased approach of prioritizing key populations before nationwide integration also offers a practical reference for other resource-limited developing countries formulating similar policies. Not applicable.",
+"authors": [
+"Kun Wei",
+"Lifeng Wei",
+"Yuanheng Li",
+"Jida Li",
+"Linjun Zhong",
+"Jingfa Ye",
+"Mengke Zheng",
+"Mingxue Ma",
+"Y. Wang",
+"Jian Li",
+"Zhuowa Sha",
+"Lifeng Guo",
+"Mingli Jiao"
+],
+"date": "2026-12-22",
+"url": "https://doi.org/10.1186/s12889-026-30926-4",
+"doi": "10.1186/s12889-026-30926-4",
+"kind": "published",
+"pdf_url": "",
+"license": "cc-by-nc-nd",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "BMC Public Health",
+"url": "https://doi.org/10.1186/s12889-026-30926-4"
+}
+],
+"score": 7.0,
+"methods": [
+"Topic models"
+],
+"fields": [
+"Law and policy",
+"Health and climate"
+],
+"hits": {
+"Topic models": [
+"LDA",
+"Latent Dirichlet Allocation",
+"topic model"
+]
+},
+"first_seen": "2026-12-23",
+"id": "36b02a90d48a12fb",
+"pdf": ""
+},
+{
+"title": "Sentiment Analysis of Public Opinion on the Free Nutritious Meal (MBG) Program on Social Media Platform X Using Multinomial Naïve Bayes and SMOTE",
+"abstract": "The Free Nutritious Meal (MBG) Program is a government initiative aimed at improving public welfare through nutritional support. This study analyzes public sentiment toward the program on social media platform X using the Multinomial Naïve Bayes algorithm and the Synthetic Minority Over-sampling Technique (SMOTE). A total of 2,104 tweets were collected through web crawling using the keyword “makan siang gratis.” The data underwent preprocessing, including text cleaning, normalization, and stopword removal, followed by feature extraction using Term Frequency–Inverse Document Frequency (TF-IDF). The dataset was divided into training and testing sets using an 80:20 ratio, with SMOTE applied to address class imbalance in the training data. The results showed that the model achieved 96% accuracy without SMOTE and 91% after SMOTE application. The classification report indicated strong performance in identifying positive and negative sentiments, while neutral sentiment remained challenging, with a recall of 0.76 and an F1-score of 0.87. These findings indicate that SMOTE does not necessarily improve overall classification accuracy. Future research should focus on improving neutral sentiment classification through better feature engineering, more reliable sentiment labeling, and comparisons with alternative classification methods.",
+"authors": [
+"Widya Aries Kurniawan",
+"Hanifatus Sa’diyah Widihasaniputri",
+"Aziz Musthafa"
+],
+"date": "2026-12-22",
+"url": "https://doi.org/10.59688/v0qbrg84",
+"doi": "10.59688/v0qbrg84",
+"kind": "published",
+"pdf_url": "",
+"license": "cc-by",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Bulletin of Network Engineer and Informatics",
+"url": "https://doi.org/10.59688/v0qbrg84"
+}
+],
+"score": 7.0,
+"methods": [
+"Sentiment and stance"
+],
+"fields": [
+"Media and platforms",
+"Society and culture"
+],
+"hits": {
+"Sentiment and stance": [
+"Sentiment Analysis",
+"sentiment classification"
+]
+},
+"first_seen": "2026-12-23",
+"id": "5aa3b500aa23ff35",
+"pdf": ""
+},
+{
+"title": "AI Applications for Public Health in the Computer Science and Public Health Literature (2004-2025): Computational Mapping and Topic Modeling",
+"abstract": "Background AI and machine learning (ML) are increasingly applied to public health (PH) problems, including disease surveillance, outbreak prediction, social listening, environmental exposure modeling, and population-level health communication. Despite rapid growth, the literature on AI for PH spans both biomedical and computer science (CS) traditions, uses divergent terminology and reporting conventions, and has not been systematically mapped. A mapping assessment that bridges these literatures is needed to characterize the current landscape, identify dominant thematic clusters, and surface gaps for future research and equitable implementation. Objective This study aimed to systematically map and characterize how AI and ML are being applied to PH research and practice across both the PH and biomedical and CS literature published between 2004 and 2025 and derive a transparent, computationally informed typology of application areas using preliminary topic modeling of the deduplicated abstract corpus. Methods We conducted computational mapping and topic modeling of 6 bibliographic databases (PubMed, Embase, CINAHL, IEEE Xplore, ACM Digital Library, and Scopus) and the Association for the Advancement of Artificial Intelligence conference proceedings, which were searched for English-language records published from 2004 to 2025. Records were deduplicated in EndNote and prioritized for human screening using the semisupervised clustering and supervised ML tools from the Document Classification and Topic Extraction Resource software. To characterize the corpus prior to full-text screening, we applied unsupervised topic modeling to the titles and abstracts of all unique records and developed 2 complementary typologies: one organized by AI and ML methodology and data modality and the other organized by PH domain, so each topic could be crosswalked along both dimensions. Results Topic modeling produced 34 latent topics that were aggregated into 6 methodology-based groups (social media analytics and natural language processing [NLP], predictive modeling and ML, surveillance and early warning systems, environmental and remote sensing, AI-driven decision support and chatbots, and misinformation and fake news detection) and 5 PH domain groups (infectious disease surveillance and prediction, chronic disease risk and intervention, mental health and substance use, environmental and food security, and health communication and social media). Bias, fairness, privacy, and other ethical issues in applying AI to public health were not identified through topic modeling as prevalent in the literature. Conclusions Preliminary topic modeling of abstracts from 2004 to 2025 revealed a heterogeneous but identifiable structure to the literature on AI for PH, dominated by predictive modeling and NLP of social media. The dual-typology approach, which crosswalks topics by methodology and by PH domain, provides a map to guide future work in this area; supports cross-disciplinary synthesis between PH and CS; and lays the groundwork to translate technical results into accessible, actionable guidance for researchers, policymakers, and community members.",
+"authors": [
+"Alessandra N. Bazzano",
+"Aron Culotta",
+"Nicholas Mattei",
+"Andrea R. Mantsios",
+"Debra Winberg",
+"Nora Badoui",
+"Avery Prescott",
+"Rumpa Sarker",
+"Denise Wanyana",
+"Raquel Horlick",
+"Carrie Baldwin-SoRelle"
+],
+"date": "2026-12-22",
+"url": "https://doi.org/10.2196/105767",
+"doi": "10.2196/105767",
+"kind": "published",
+"pdf_url": "",
+"license": "cc-by",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "JMIR Formative Research",
+"url": "https://doi.org/10.2196/105767"
+}
+],
+"score": 6.5,
+"methods": [
+"Topic models",
+"Content and discourse"
+],
+"fields": [
+"Media and platforms",
+"Law and policy",
+"Health and climate"
+],
+"hits": {
+"Topic models": [
+"Topic Modeling",
+"Topic modeling",
+"topic modeling"
+],
+"Content and discourse": [
+"natural language processing"
+]
+},
+"first_seen": "2026-12-23",
+"id": "f1f86ee197a64233",
+"pdf": ""
+},
+{
+"title": "Thematic emphasis and tonal register in elite English language FinTech news coverage across twelve high and middle-income economies 2015 to 2025",
+"abstract": "Financial technology reaches most publics as a story before it reaches them as a product, yet the way digital finance is constructed in news coverage across differently positioned economies has rarely been estimated at scale. This study asks whether the mediated meaning of FinTech is common across national presses, or whether it is conditioned by the institutional role digital finance occupies in each financial system. Drawing on banking economics and on comparative media systems theory, we analysed 4,822 articles published between 2015 and 2025 in twelve leading English-language dailies, one in each of six high-income and six middle-income economies, using topic modelling to recover thematic structure and lexicon-based scoring to characterise the valence of headlines. Five thematic structures recur: innovation ecosystems and startups, macroeconomic and regulatory coverage, financial inclusion and digital access, cryptocurrency and speculation, and traditional banking transformation. Thematic emphasis is strongly associated with regional grouping. Because each country is represented by a single newspaper, that association is bounded by partial identification rather than assumed: it remains substantial when any one newspaper is removed. The pattern is not the binary the comparative literature anticipates. Innovation coverage is almost equally prevalent in absolute terms in both groups, and divergence is concentrated in the secondary emphases placed alongside it, which track the depth of the financial-inclusion gap rather than development level as such. Differences in headline valence are an order of magnitude weaker. Because the corpus comprises English-language dailies, these findings describe elite, internationally oriented press discourse rather than whole national media systems.",
+"authors": [
+"Muhammad Usman Saeed",
+"Khalid Abdul Ghafoor",
+"Shahbaz Aslam"
+],
+"date": "2026-12-22",
+"url": "https://doi.org/10.1007/s43621-026-05707-z",
+"doi": "10.1007/s43621-026-05707-z",
+"kind": "published",
+"pdf_url": "",
+"license": "cc-by-nc-nd",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Discover Sustainability",
+"url": "https://doi.org/10.1007/s43621-026-05707-z"
+}
+],
+"score": 6.0,
+"methods": [
+"Topic models"
+],
+"fields": [
+"Media and platforms",
+"Law and policy"
+],
+"hits": {
+"Topic models": [
+"topic modelling"
+]
+},
+"first_seen": "2026-12-23",
+"id": "745ae792b05d19cf",
+"pdf": ""
+},
+{
+"title": "Semantic Recontextualisation of African Proverbs in Oral and Digital Contexts",
+"abstract": "This study examines how proverbs in African cultures have been utilised for generations as sources of traditional wisdom, ethical teachings, and community-based knowledge. These forms of oral expression reflect socially held values and can also convey culturally specific ways of perceiving experience. However, the way proverbs are perceived and applied depends on the context in which they are used. Therefore, this research has evaluated how the meaning and application of Akoose proverbs (from Cameroon) and isiZulu proverbs (from South Africa) focus on conventional meaning, cultural value, and contextual interpretation. Drawing on theoretical frameworks of Cultural Linguistics, Relevance Theory, and Conceptual Metaphor Theory, this study employed a qualitative comparative method, using data from previously published studies on Akoose proverbs and publicly accessible Facebook posts referencing isiZulu proverbs. The results of the study reveal that the collected Akoose expressions communicate ideas related to practical wisdom, familial responsibilities, kinship obligations, social obligations, responsibilities, and expectations of appropriate gender-based behaviour. Furthermore, the isiZulu Facebook post data demonstrate how individuals use proverbs as explanations, how proverbs are incorporated into educational and/or organisational communications, how proverbs are used to stimulate audience engagement, participation, and how individuals reinterpret proverbs to represent their views on current societal issues. While some posts reinforced what had traditionally been seen as \"the meaning\" of the proverb, others illustrated how the proverb's pragmatic function could shift with context or explicitly challenge prevailing social norms. As such, this paper provides evidence for why it is important to distinguish between conventional meaning, contextual interpretation, and semantic change.",
+"authors": [
+"B. Ekanjume",
+"K. Melane"
+],
+"date": "2026-12-22",
+"url": "https://doi.org/10.33193/jalhss.134.2026.1791",
+"doi": "10.33193/jalhss.134.2026.1791",
+"kind": "published",
+"pdf_url": "",
+"license": "cc-by-sa",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Journal of Arts, Literature, Humanities and Social Sciences",
+"url": "https://doi.org/10.33193/jalhss.134.2026.1791"
+}
+],
+"score": 6.0,
+"methods": [
+"Embeddings and meaning"
+],
+"fields": [
+"Education",
+"Society and culture"
+],
+"hits": {
+"Embeddings and meaning": [
+"semantic change"
+]
+},
+"first_seen": "2026-12-23",
+"id": "f46d58b7aa1b91ca",
+"pdf": ""
+},
+{
+"title": "Publication patterns and evolving themes in research on artificial intelligence for pharmacovigilance: bibliometric analysis and latent dirichlet allocation topic modeling",
+"abstract": "Background Adverse drug reactions remain a major public health burden. Artificial intelligence (AI) is increasingly used to expand pharmacovigilance capacity, yet the field’s longitudinal knowledge structure and emerging themes remain incompletely mapped. We aimed to characterize its global development, collaboration patterns, intellectual foundations, and thematic evolution. Methods We searched the Web of Science Core Collection (WoSCC) through 25 March 2026 and selected English-language articles and reviews. PubMed search was completed on the same day for cross-database coverage assessment and augmented sensitivity analysis. Bibliometric analysis and science mapping were performed on the final WoSCC corpus using bibliometrix v4.0.0 and VOSviewer v1.6.20. Latent Dirichlet allocation topic modeling was applied to abstracts; candidate models were compared across 36 hyperparameter combinations, and topic-level temporal tests were adjusted for false discovery rate. Topic trends were reassessed after adding eligible PubMed-only records. Results The final corpus comprised 1,244 publications (1992–2026, with 2026 coverage through 25 March), involving 497 journals, 80 contributing countries, 1,526 institutions, and 5,622 authors. The U.S. and its affiliated institutions led the field in both publication outputs and citations. Output accelerated after 2015. The compound annual growth rate over the complete calendar years 1992–2025 was 18.33%. Science mapping showed a set of highly connected national and institutional hubs, several less-connected author groups, and a multidisciplinary knowledge base within this field. After Benjamini-Hochberg correction across 15 topic-specific tests, Topic 3 (causality-aware risk prediction), 5 (workflow-oriented decision support), and 11 (explainable risk prediction) retained evidence of increasing relative prevalence (q-values of 0.0285, 1.389 × 10 −4, and 0.0013, respectively). PubMed retrieved 1,387 records, including 1,158 matched with 1,283 WoSCC candidates (90.26%) and 72 eligible PubMed-only records. All three topic trends remained significant after augmentation (q = 0.0323, 0.0005, and 0.0249, respectively). Conclusion This bibliometric analysis provides a comprehensive overview of literature trends, development status, and recent research hotspots in AI-driven pharmacovigilance research, hoping to offer valuable insights for future studies.",
+"authors": [
+"Haoning Guo",
+"Silin Wu",
+"Lisha Cao",
+"Shuying Yuan",
+"Xueli Tang",
+"Jing Liu"
+],
+"date": "2026-12-22",
+"url": "https://doi.org/10.3389/fphar.2026.2026668",
+"doi": "10.3389/fphar.2026.2026668",
+"kind": "published",
+"pdf_url": "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2026.2026668/pdf",
+"license": "cc-by",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Frontiers in Pharmacology",
+"url": "https://doi.org/10.3389/fphar.2026.2026668"
+}
+],
+"score": 5.5,
+"methods": [
+"Topic models"
+],
+"fields": [
+"Health and climate"
+],
+"hits": {
+"Topic models": [
+"Latent Dirichlet allocation",
+"latent dirichlet allocation",
+"topic modeling"
+]
+},
+"first_seen": "2026-12-23",
+"id": "0228d480923c21e3",
+"pdf": "",
+"pdf_tries": 1
+},
+{
+"title": "Electoral Legitimacy in Trump’s 2016 and 2024 Presidential Campaign Discourse A Comparison of Word Embeddings and Transcript Evidence",
+"abstract": "When a presidential candidate uses the same electoral vocabulary across campaigns, does it serve the same rhetorical function? This study compares public transcripts associated with Donald Trump’s 2016 and 2024 presidential campaigns. It distinguishes references to ordinary electoral competition from challenges to the validity of an electoral process or outcome. The comparison combines separately trained Word2Vec models, clustering of a shared vocabulary of 1,240 words, and a rule-based reading of 96 randomly sampled election-related passages. The ten-cluster solutions yield mean silhouette coefficients of 0.0282 and 0.0257, which provide limited evidence of sharply separated word groups. In contrast, several focal words show different nearest neighbours across the two corpora. For election, the cross-corpus lists share zero to two words across three training runs. The 2016 sample contains two direct challenges to electoral validity in 48 passages, both concerning party selection contests. The 2024 sample contains five in 48, including claims about ballot manipulation and a disputed election. Removing the March 9, 2024 rally leaves two direct challenges in 40 passages. The results document differences in what was challenged in the sampled material and show that the numeric contrast depends on transcript composition. The contribution is to distinguish electoral vocabulary, contextual challenges to validity, and their distribution across the available transcript records.",
+"authors": [
+"Issam Iyrot",
+"Aysam Airout"
+],
+"date": "2026-12-22",
+"url": "https://doi.org/10.21203/rs.3.rs-11953057/v1",
+"doi": "10.21203/rs.3.rs-11953057/v1",
+"kind": "preprint",
+"pdf_url": "https://www.researchsquare.com/article/rs-11953057/v1.pdf?c=1797944732000",
+"license": "cc-by",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Research Square",
+"url": "https://doi.org/10.21203/rs.3.rs-11953057/v1"
+}
+],
+"score": 5.5,
+"methods": [
+"Embeddings and meaning"
+],
+"fields": [
+"Politics"
+],
+"hits": {
+"Embeddings and meaning": [
+"Word Embeddings",
+"Word2Vec"
+]
+},
+"first_seen": "2026-12-23",
+"id": "11105457b401a694",
+"pdf": "pdfs/11105457b401a694.pdf",
+"pdf_tries": 0
+},
+{
 "title": "Moral framing and narrative complexity predict differences in movie preferences",
 "abstract": "Do cultural disagreements reflect political conflict over competing moral values or differences in artistic taste? Using natural language processing and large language models, we analyzed ~10,000 US movie scripts and ~5.6 million online movie reviews. In preregistered models, we then tested whether moral framing—the balance between liberal- and conservative-associated moral foundations—and narrative complexity predict polarized ratings between critics and audiences and within audiences. Critics’ ratings were relatively more favorable when scripts’ liberal-associated moral language was more salient or more negatively valenced, narrowing the gap to audiences. Within audiences, polarized movie ratings were predicted by divergent moral framings of the reviews but not of the scripts. Importantly, critics favored complex movies more than audiences, and simpler movies showed both larger critic–audience gaps and within-audience polarization. Cultural disagreement may thus reflect distinct processes, with moral values shaping how viewers express judgments and narrative complexity predicting when they disagree.",
 "authors": [
@@ -171,6 +574,45 @@
 "pdf_tries": 3
 },
 {
+"title": "Analytical and Conversational Applications of AI in Reddit Mental Health Discourse: Scoping Review",
+"abstract": "Background AI has rapidly expanded the methods available for analyzing mental health discourse online. Reddit is a valuable source of mental health discussions because of its large, anonymous communities organized around specific topics. Conversational AI has also become a subject of discussion and a resource that some users describe as supportive within these communities. Objective This scoping review examined how AI has been used to analyze mental health discussions on Reddit and how Reddit users describe and evaluate conversational AI for mental health support. Methods A structured search of Scopus identified 925 records. After 924 records were screened by title and abstract and 251 full-text reports were assessed, 18 studies published between 2020 and 2025 met the inclusion criteria. The studies were classified into 3 distinct streams: analytical AI (n=15), conversational AI (user experience; n=2), and conversational AI (technical; n=1). Qualitative studies without an AI component provided background context and were excluded from the evidence base. Data were extracted using a structured charting framework and synthesized narratively. The review authors’ interpretations were distinguished from findings reported in the studies. Interpretation was guided by 3 sensitizing concepts: construct validity, contextual dependence, and epistemological assumptions. Results Analytical AI studies mainly used supervised machine learning, transformer models, and topic modeling to examine linguistic and thematic patterns associated with psychological distress. They often relied on proxy labels and internal performance metrics, with limited attention to construct validity and context. The 2 studies of user experiences provided early signals that some Reddit users perceive conversational AI as accessible and nonjudgmental. Users also described concerns about inaccurate advice, excessive affirmation, privacy, and its limited ability to replace human therapy. These findings reflect user perceptions rather than clinical outcomes. The technical study demonstrated a residual risk of hallucination even when clinical process knowledge was incorporated. No included study provided a controlled evaluation of the safety or efficacy of conversational AI for mental health purposes. Conclusions AI provides useful tools for analyzing large volumes of mental health discourse on Reddit. However, the analytical evidence rests on proxy labels and overlapping datasets. Evidence regarding conversational AI is limited to early signals from 2 studies of user experiences. These studies describe perceived support and concerns reported by users rather than demonstrated therapeutic outcomes. None of the included studies provided controlled evidence of the safety or effectiveness of conversational AI for mental health care. Methodological and ethical challenges remain in construct validity, contextual interpretation, and responsible implementation. Future research should prioritize theoretically grounded operational definitions of mental health constructs, greater methodological transparency, and rigorous evaluation of conversational AI in real-world settings.",
+"authors": [
+"Aleksandra Karlīna Mārtinsone",
+"Kristīne Mārtinsone",
+"Aleksejs Ruža",
+"Anita Pipere"
+],
+"date": "2026-12-22",
+"url": "https://doi.org/10.2196/105426",
+"doi": "10.2196/105426",
+"kind": "published",
+"pdf_url": "",
+"license": "cc-by",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Online Journal of Public Health Informatics",
+"url": "https://doi.org/10.2196/105426"
+}
+],
+"score": 5.0,
+"methods": [
+"Topic models"
+],
+"fields": [
+"Media and platforms",
+"Health and climate"
+],
+"hits": {
+"Topic models": [
+"topic modeling"
+]
+},
+"first_seen": "2026-12-23",
+"id": "5a8f99a94f8b4577",
+"pdf": ""
+},
+{
 "title": "How Much Labelled Data Is Needed? A Simulation Study of Prompt Evaluation Workflows for LLM-Based Text Annotation",
 "abstract": "Large language models (LLMs) are increasingly used in computational social science to annotate text at scale. Annotation workflows rely on limited labelled data to compare prompts, inspect errors, refine instructions, and evaluate performance. Reusing these data can lead to optimistically biased performance estimates. We present a simulation study comparing two data-reuse baselines, a two-way development/evaluation split, and three variants of the three-way Explore-Select-Evaluate (ESE) workflow. Candidate prompts are fixed in advance, revised without inspecting individual errors, or revised in response to observed errors. For error-driven revisions, we vary the extent to which improvements generalise beyond the inspected texts. Across 4,083 scenarios and 5.9 million workflow-level records, workflows with untouched evaluation data yielded essentially unbiased performance estimates and close-to-nominal interval coverage, whereas data reuse inflated reported accuracy by up to 12 percentage points. The benefits of a separate Select stage depended on how prompts were developed. With fixed candidates or blind revisions, ESE selected slightly weaker prompts than the two-way split. When revisions primarily improved performance on inspected texts, ESE yielded accuracy gains of up to 2 percentage points, particularly when Select scores guided iterative development. Conversely, when revisions generalised well, ESE incurred accuracy losses of up to 3 percentage points at small sample sizes. Holding out 30-50% of labelled data for evaluation, achieving a mean 95% confidence interval half-width of at most 5 percentage points required approximately 350-900 labelled items, depending on underlying accuracy. Reducing the half-width to 3 percentage points required approximately 950-2,500 items.",
 "authors": [
@@ -205,6 +647,43 @@
 "id": "e8beb55eb45426cd",
 "pdf": "pdfs/e8beb55eb45426cd.pdf",
 "pdf_tries": 0
+},
+{
+"title": "Sentiment Analysis of User Reviews Using the Multinomial Naive Bayes Method on a Website-Based Platform",
+"abstract": "The rapid growth of e-commerce platforms and social media in Indonesia has generated an enormous and continuously expanding volume of user reviews. Manual review analysis is time-consuming and resource-intensive, necessitating an automated approach. This study develops a website-based sentiment analysis system using the Multinomial Naive Bayes (MNB) method to classify user reviews into three sentiment classes: Positive, Negative, and Neutral. The system is built on a fullstack architecture using Python-based FastAPI as the backend, React TypeScript as the frontend, and SQLite as the database. The Indonesian text preprocessing pipeline applies five sequential stages: case folding, character cleaning, tokenization, stopword removal, and stemming using the Nazief-Adriani algorithm via the Sastrawi library. Feature representation employs the Bag-of-Words (BoW) method with CountVectorizer. The dataset consists of 3,610 real user reviews collected from the Shopee platform, covering all three sentiment classes with a naturally imbalanced distribution rather than an artificially balanced one. Testing with an 80% training (2,888 samples) and 20% testing (722 samples) split yielded an accuracy of 57.62%, a weighted average precision of 57.80%, a weighted average recall of 57.62%, and a weighted average F1-Score of 0.5753. The system provides integrated features for dataset management, model training, single classification, batch classification via CSV file upload, and model evaluation visualization.",
+"authors": [
+"Devon Surya Pranata",
+"P Noviyanti"
+],
+"date": "2026-12-22",
+"url": "https://doi.org/10.64472/jciet.v2i2.31",
+"doi": "10.64472/jciet.v2i2.31",
+"kind": "published",
+"pdf_url": "",
+"license": "cc-by",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Journal of Computing Innovations and Emerging Technologies",
+"url": "https://doi.org/10.64472/jciet.v2i2.31"
+}
+],
+"score": 4.5,
+"methods": [
+"Sentiment and stance"
+],
+"fields": [
+"Media and platforms"
+],
+"hits": {
+"Sentiment and stance": [
+"Sentiment Analysis",
+"sentiment analysis"
+]
+},
+"first_seen": "2026-12-23",
+"id": "e2faf154be394908",
+"pdf": ""
 },
 {
 "title": "Making borders with words: Identity and intergroup threat in online H-1B debates",
@@ -283,6 +762,50 @@
 "pdf_tries": 0
 },
 {
+"title": "Discursive cartographies of urban sustainability: Text mining in PLOS ONE and Sustainability",
+"abstract": "Urban sustainability constitutes an interdisciplinary field in which environmental, territorial, social, cultural, and technological dimensions converge. This study aimed to identify and compare the discursive configurations of urban sustainability in scientific publications from PLOS ONE and Sustainability. A corpus of 248 scientific abstracts—98 articles from PLOS ONE and 150 from Sustainability—was analyzed using text mining, frequency and lexical co-occurrence analysis, and Latent Dirichlet Allocation (LDA) topic modeling, complemented by interpretive reading. The results revealed a shared core related to cities, development, the environment, and sustainability, although with different lexical hierarchies. PLOS ONE showed greater prominence of terms related to urban development, territory, and sustainability, whereas Sustainability foregrounded concepts associated with sustainability, development, systems, and management. Topic modeling also revealed environmental, territorial, economic, cultural, political, and design-related configurations that prevent either corpus from being reduced to a single orientation. The study concluded that text mining, when combined with critical interpretation, makes it possible to identify not only the dominant dimensions of scientific discourse on urban sustainability but also less visible dimensions related to culture, design, and everyday urban experience. The study thus proposed an understanding of urban sustainability that connects scientific representation, knowledge, and inhabiting the city.",
+"authors": [
+"Claudia Patricia Murcia-Zorrilla"
+],
+"date": "2026-12-21",
+"url": "https://doi.org/10.17151/kepes.2026.23.34.4",
+"doi": "10.17151/kepes.2026.23.34.4",
+"kind": "published",
+"pdf_url": "",
+"license": "cc-by",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Kepes",
+"url": "https://doi.org/10.17151/kepes.2026.23.34.4"
+}
+],
+"score": 9.0,
+"methods": [
+"Topic models",
+"Content and discourse"
+],
+"fields": [
+"Politics",
+"Society and culture"
+],
+"hits": {
+"Topic models": [
+"LDA",
+"Latent Dirichlet Allocation",
+"Topic modeling",
+"topic modeling"
+],
+"Content and discourse": [
+"Text mining",
+"text mining"
+]
+},
+"first_seen": "2026-12-23",
+"id": "d04300dac2190038",
+"pdf": ""
+},
+{
 "title": "A Study on the Cross-Cultural Communication Strategies in the Travel Vlogs by “Little Chinese Everywhere” on YouTube",
 "abstract": "In an era where self-media global communication is on the rise, many successful cases like “Li Ziqi” and “Dianxi Xiaoge” have captivated overseas audiences with stunning visuals and music. However, successful examples where Chinese creators appear on camera and directly deliver content in English remain quite rare. On YouTube, the channel “Little Chinese Everywhere” is one such success story. “Little Chinese Everywhere” has been chosen as the subject of this study to investigate intercultural communication strategies in the construction of self-image and rhetoric. Based on the three types of Aristotle's rhetoric (logos, pathos and ethos) and the theory of acculturation, qualitative content analysis is combined with computing. Analysis of the 20 top videos shows that among the top five English-language videos rich in Chinese culture, one has achieved 3.98 million views and an average view-to-like ratio of 2.12%. Python-crawled comments and LDA topic modeling will be used to study the rhetorical and cultural adaptation strategies in comments, and it will be determined whether they are supported by the audience. Based on the above results, most people are familiar with logos, and the cultural adaptation model used is to “attract attention through separation and retain the audience through integration”; connecting content production and consumption can also be achieved, and audience feedback has verified that it is effective. Based on the previous research of bilingual Chinese video bloggers, this paper aims to extract a good intercultural mode and an efficient communication method to provide some ideas for bilingual broadcasting and hosting.",
 "authors": [
@@ -323,6 +846,48 @@
 "id": "401ddf3384d5b2fb",
 "pdf": "pdfs/401ddf3384d5b2fb.pdf",
 "pdf_tries": 0
+},
+{
+"title": "From principles to practice: m apping the evolving AI ethics discourse on Twitter (2022–2025)",
+"abstract": "To examine the growing public articulation of ethical concerns surrounding AI technologies on social media, this study analysed 264,748 English-language tweets about AI ethics posted on Twitter (now X) between October 2022 and June 2025. Using BERTopic and sentiment analysis, we identified 88 distinct topics related to AI ethics and grouped them into seven broader themes. Based on these themes, we developed a four-layer framework (principles and challenges, governance debates, technological applications, and public engagement) for understanding how discourse on AI ethics is constituted. Overall sentiment was largely neutral, with negative sentiment concentrated in topics related to corporate accountability, censorship, and existential risk. Moreover, while baseline discourse volume remained stable, spikes in attention coincided with salient policy and industry events. Taken together, our findings offer a large-scale, bottom-up portrait of AI ethics discourse on Twitter and provide insights for policymakers.",
+"authors": [
+"Yanfei Wu",
+"Xingyue Dai",
+"Ki Joon Kim"
+],
+"date": "2026-12-21",
+"url": "https://doi.org/10.1080/0144929x.2026.2776481",
+"doi": "10.1080/0144929x.2026.2776481",
+"kind": "published",
+"pdf_url": "",
+"license": "",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Behaviour and Information Technology",
+"url": "https://doi.org/10.1080/0144929x.2026.2776481"
+}
+],
+"score": 8.0,
+"methods": [
+"Topic models",
+"Sentiment and stance"
+],
+"fields": [
+"Media and platforms",
+"Law and policy"
+],
+"hits": {
+"Topic models": [
+"BERTopic"
+],
+"Sentiment and stance": [
+"sentiment analysis"
+]
+},
+"first_seen": "2026-12-23",
+"id": "8830fd2b5f82eddb",
+"pdf": ""
 },
 {
 "title": "Beyond the price of sending money: redress failure, compliance burden and consumer detriment in digital remittance reviews",
@@ -618,6 +1183,45 @@
 "first_seen": "2026-12-23",
 "id": "2c39d9717fa3952e",
 "pdf": "pdfs/2c39d9717fa3952e.pdf",
+"pdf_tries": 0
+},
+{
+"title": "Understanding Thematic Clusters and the Evolution of Research Interests at a Library: A Reproducible Methodology",
+"abstract": "This study provides a detailed, reproducible latent Dirichlet allocation (LDA) topic modeling framework, with code openly available, for analyzing library textual data to understand how the research interests of patrons have evolved over time. To demonstrate practicability, circulation data at the University of South Dakota libraries were used. Bibliographic metadata (normalized title and subject area) for physical books borrowed between January 2010 and July 2025 were collected. R programming language and RStudio software were used for the analysis. The text was preprocessed through word tokenization, cleaned, and lemmatized, and a document term matrix was created. Topic coherence metrics and Gibbs sampling methods were applied to a sequence of 2 to 15 topics to determine the optimal number of topics for the LDA model. Beta (β), the probability of a term (word) to occur in a topic, was used in thematic interpretation of the topics. Gamma (γ), the probability of a topic to occur in a document (book), was calculated to evaluate the dominant topic in each document. The Gamma matrix was then summarized and grouped by year to analyze the yearly trend of the topic’s prevalence. To estimate the strength and direction of each topic’s trend and quantitatively verify the trends, a linear regression model was fitted. Results uncovered thematic clusters and emerging and declining topics over time, indicating patrons’ evolving research interests. These results offer valuable insights for collection development with print books, patron engagement, and strategic planning. This study also contributes to the application of LDA topic modeling in library information science and shows the potential of library analytics.",
+"authors": [
+"David Wachira",
+"Mark C. W. Schroeder"
+],
+"date": "2026-12-21",
+"url": "https://doi.org/10.5860/ital.v45i4.17570",
+"doi": "10.5860/ital.v45i4.17570",
+"kind": "published",
+"pdf_url": "https://ital.corejournals.org/index.php/ital/article/download/17570/11993",
+"license": "cc-by-nc",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Information Technology and Libraries",
+"url": "https://doi.org/10.5860/ital.v45i4.17570"
+}
+],
+"score": 4.5,
+"methods": [
+"Topic models"
+],
+"fields": [
+"Education"
+],
+"hits": {
+"Topic models": [
+"LDA",
+"latent Dirichlet allocation",
+"topic modeling"
+]
+},
+"first_seen": "2026-12-23",
+"id": "62f810ffa4067ca5",
+"pdf": "pdfs/62f810ffa4067ca5.pdf",
 "pdf_tries": 0
 },
 {
@@ -1165,6 +1769,11 @@
 "source": "arXiv",
 "venue": "arXiv",
 "url": "https://arxiv.org/abs/2612.33653"
+},
+{
+"source": "OpenAlex",
+"venue": "arXiv",
+"url": "https://doi.org/10.48550/arxiv.2612.33653"
 }
 ],
 "score": 4.5,
@@ -1306,6 +1915,46 @@
 "pdf": ""
 },
 {
+"title": "Examining Deep Learning's Potential in Sentiment Analysis: An Overview",
+"abstract": "Researchers are employing sentiment analysis to examine user comments and tweets to determine public opinion. The world is changing rapidly due to technological advancements. In today's world, having access to the Internet is essential. Social media apps are being used by more people to express their views on current affairs. Gathering and evaluating client input is crucial when attempting to market a product or enhance a government service. Sentiment analysis, another name for data mining, is frequently carried out before a conversation in order to identify the attitudes underlying various viewpoints. In recent years, the use of sentiment analysis to assess customer sentiment has skyrocketed. The most recent study uses neural networks to analyze Twitter users' tweets. In recent years, the use of Twitter data for survey research has increased, and academics are becoming more interested in \"tweets\" (comments) and their substance. Therefore, the purpose of this study is to assess the effectiveness of various sentiment analysis techniques used with Twitter data. The review concludes by outlining future directions, including reasoning-augmented sentiment analysis, causal and counterfactual modeling, federated and edge deployment, and the need for evaluation frameworks that move beyond aggregate accuracy toward robustness, fairness, and interpretability. Keywords: sentiment analysis, deep learning, transformers, large language models, aspect-based sentiment analysis, multimodal sentiment analysis, explainability. Title: Examining Deep Learning's Potential in Sentiment Analysis: An Overview Author: Kajal, Vishal Kohli International Journal of Computer Science and Information Technology Research ISSN 2348-1196 (print), ISSN 2348-120X (online) Vol. 14, Issue 4, October 2026 - December 2026 Page No: 78-86 Research Publish Journals Website: www.researchpublish.com Published Date: 19-December-2026 DOI: https://doi.org/10.5281/zenodo.25518121 Paper Download Link (Source) https://www.researchpublish.com/papers/examining-deep-learnings-potential-in-sentiment-analysis-an-overview",
+"authors": [
+"Kajal",
+"Vishal Kohli"
+],
+"date": "2026-12-19",
+"url": "https://doi.org/10.5281/zenodo.25518120",
+"doi": "10.5281/zenodo.25518120",
+"kind": "published",
+"pdf_url": "",
+"license": "cc-by",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25518120"
+}
+],
+"score": 7.0,
+"methods": [
+"Sentiment and stance"
+],
+"fields": [
+"Media and platforms",
+"Society and culture"
+],
+"hits": {
+"Sentiment and stance": [
+"Sentiment Analysis",
+"Sentiment analysis",
+"sentiment analysis",
+"sentiment-analysis"
+]
+},
+"first_seen": "2026-12-23",
+"id": "3dd9c3a745dc41ca",
+"pdf": ""
+},
+{
 "title": "NLP-Based Analysis of Student Daylight Simulation Reports: A Pilot Study in Architectural Education",
 "abstract": "Architectural education widely uses daylight simulation to help students examine how design decisions shape indoor environmental conditions. However, its numerical and visual outputs do not show how students interpret the results or connect them to design choices. Written reflections can provide insight into these interpretations, particularly when students are asked to explain what they tested and what they learned. This study examines how natural language processing (NLP) can be used to analyze such reflections in a simulation-based learning setting. The material consists of reports produced by undergraduate students in a Building Envelope Design course. Using Relux, students explored how selected variables affect indoor daylight conditions, including window dimensions, building orientation, glazing type, surface materials, room geometry, and geographic location. The reports were examined through NLP-supported text mining and thematic interpretation. Identified terms were organized into four themes: technical, design-related, conceptual, and cognitive. The analysis focuses on patterns in how students describe simulation results, discuss design decisions, and articulate their observations. Initial findings point to a stronger emphasis on measurable performance outcomes and design parameters than on conceptual explanations or students' learning processes. The reports prominently feature numerical results and differences between simulation scenarios and physical design variables, while references to daylighting principles and learning-related reflections are less common. These observations concern the reports' content rather than direct measures of learning achievement. The study shows how computational text analysis can complement qualitative interpretation and provide a structured way to examine student-generated material in building performance education. It also raises questions about how reflection tasks might be designed to encourage deeper connections between numerical findings and architectural reasoning.",
 "authors": [
@@ -1396,6 +2045,11 @@
 "source": "arXiv",
 "venue": "arXiv",
 "url": "https://arxiv.org/abs/2612.32270"
+},
+{
+"source": "OpenAlex",
+"venue": "arXiv",
+"url": "https://doi.org/10.48550/arxiv.2612.32270"
 }
 ],
 "score": 4.5,
@@ -2500,6 +3154,11 @@
 {
 "source": "OpenAlex",
 "venue": "OSF Preprints (OSF Preprints)",
+"url": "https://osf.io/9m57z"
+},
+{
+"source": "OpenAlex",
+"venue": "Open Science Framework",
 "url": "https://osf.io/9m57z"
 }
 ],
@@ -5190,6 +5849,11 @@
 "source": "OpenAlex",
 "venue": "OSF Preprints (OSF Preprints)",
 "url": "https://osf.io/zrta2"
+},
+{
+"source": "OpenAlex",
+"venue": "Open Science Framework",
+"url": "https://osf.io/zrta2"
 }
 ],
 "score": 6.5,
@@ -5958,6 +6622,47 @@
 "id": "110866030f8bedc0",
 "pdf": "pdfs/110866030f8bedc0.pdf",
 "pdf_tries": 0
+},
+{
+"title": "Identification of Learner Needs and Satisfaction Analysis for Online Programming Courses Based on Course Reviews",
+"abstract": "Based on the students' learning experience feedback on the platform MOOC courses \"C Language\", \"C++\", \"Java\" and \"Python\" of Chinese universities, this study conducted a comparative analysis of online programming courses. Relying on the BERTopic+c-TF-IDF modeling technology, this study extracts four dimensions of learners' needs; After comparing the emotion analysis methods, the dictionary based rule analysis method is further used to explore the differences in satisfaction of each dimension. The study found that learners' satisfaction with different courses and dimensions was different, and their demand structures had different priorities. The research provides empirical support and decision-making reference for the differentiated optimization of online programming courses.",
+"authors": [
+"Yuting Song",
+"Wei Pang",
+"Yunqing Lu"
+],
+"date": "2026-12-13",
+"url": "https://doi.org/10.71411/jassp.2026.1969",
+"doi": "10.71411/jassp.2026.1969",
+"kind": "published",
+"pdf_url": "",
+"license": "cc-by",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Journal of Asia Social Science Practice",
+"url": "https://doi.org/10.71411/jassp.2026.1969"
+}
+],
+"score": 5.5,
+"methods": [
+"Topic models",
+"Content and discourse"
+],
+"fields": [
+"Education"
+],
+"hits": {
+"Topic models": [
+"BERTopic"
+],
+"Content and discourse": [
+"dictionary based"
+]
+},
+"first_seen": "2026-12-23",
+"id": "0b12fbc93cda7f06",
+"pdf": ""
 },
 {
 "title": "The Evolving Global Landscape of Bullying and Related Victimization Research Among Children and Adolescents: A Bibliometric Study and Topic Modeling Analysis",
@@ -6842,7 +7547,7 @@
 "first_seen": "2026-12-23",
 "id": "401c84610cebac12",
 "pdf": "",
-"pdf_tries": 2
+"pdf_tries": 3
 },
 {
 "title": "Arabic Financial Sentiment Analysis of the Saudi Stock Market Using Machine Learning and Transformer Models",
@@ -8353,7 +9058,7 @@
 },
 "first_seen": "2026-12-23",
 "id": "ec558eca2d03779d",
-"pdf_tries": 2,
+"pdf_tries": 3,
 "pdf": ""
 },
 {
@@ -8511,6 +9216,43 @@
 "first_seen": "2026-12-23",
 "id": "93bbe88ca31f9c50",
 "pdf": ""
+},
+{
+"title": "Analisis Komparatif SVM Dan Indobert Untuk Analisis Sentimen Opini Publik",
+"abstract": "Sentiment analysis is an important instrument for identifying public responses on social media X, with Persatuan Sepak Bola Seluruh Indonesia (PSSI) as the main focus. The large volume of unstructured text data creates obstacles in measuring public responses to PSSI policies and performance quickly and objectively. This study compared the classification performance of two paradigms on 2,306 cleaned posts regarding PSSI collected on Platform X in May 2026: TF-IDF-based Support Vector Machine (SVM) and the pre-trained IndoBERT Transformer model. The methodology encompasses language and duplicate filtering, text cleansing, hybrid labeling combining a pre-trained model with a weighted phrase lexicon, stratified train-test splitting (80:20), and class imbalance handling using SMOTE. Experimental results demonstrate that IndoBERT outperformed SVM across all classification metrics, achieving a global accuracy of 91.13% and a Macro F1-Score of 88.38%, compared to SVM with 85.71% accuracy and 82.64% Macro F1-Score. IndoBERT excelled in capturing contextual nuances and minority positive sentiments (recall of 86.44% versus 71.19%). Conversely, SVM exhibited superior computational efficiency with an inference speed of 0.032 seconds per 100 posts (approximately 150 times faster than IndoBERT). These findings provide an empirical benchmark for selecting between deep semantic accuracy and low-latency deployment in web-based public sentiment monitoring systems",
+"authors": [
+"Adhitya Prima Bharata Putra",
+"Irma Handayani"
+],
+"date": "2026-12-09",
+"url": "https://doi.org/10.31331/joined.v9i2.800126",
+"doi": "10.31331/joined.v9i2.800126",
+"kind": "published",
+"pdf_url": "https://e-journal.ivet.ac.id/jiptika/article/download/800126/801022",
+"license": "cc-by-nc-nd",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Joined Journal (Journal of Informatics Education)",
+"url": "https://doi.org/10.31331/joined.v9i2.800126"
+}
+],
+"score": 4.5,
+"methods": [
+"Sentiment and stance"
+],
+"fields": [
+"Media and platforms"
+],
+"hits": {
+"Sentiment and stance": [
+"Sentiment analysis"
+]
+},
+"first_seen": "2026-12-23",
+"id": "b82f2770c110675b",
+"pdf": "pdfs/b82f2770c110675b.pdf",
+"pdf_tries": 0
 },
 {
 "title": "Justifying the unjustifiable: a structural topic model analysis of the Hungarian media representation of the Russo-Ukrainian war",
@@ -8728,7 +9470,7 @@
 "first_seen": "2026-12-23",
 "id": "ace67cd3c6c956b3",
 "pdf": "",
-"pdf_tries": 2
+"pdf_tries": 3
 },
 {
 "title": "(Re)Assessing Bias in Group Access to the News Media: From Appearances to Voice",
@@ -8853,7 +9595,7 @@
 "first_seen": "2026-12-23",
 "id": "a0b13c9a82990485",
 "pdf": "",
-"pdf_tries": 2
+"pdf_tries": 3
 },
 {
 "title": "Digital Health Analytics of Responses to a Public Health Malaysia Facebook Poll: Perceived Barriers to Weight Loss, Sentiment and Topics",
@@ -9214,7 +9956,7 @@
 "first_seen": "2026-12-23",
 "id": "084a1ed2bad9a3ea",
 "pdf": "",
-"pdf_tries": 2
+"pdf_tries": 3
 },
 {
 "title": "Citizen Compass: An AI-Powered Civic Feedback and Grievance Analysis System",
@@ -9463,7 +10205,7 @@
 "first_seen": "2026-12-23",
 "id": "a461402e9788879f",
 "pdf": "",
-"pdf_tries": 2
+"pdf_tries": 3
 },
 {
 "title": "Impact of Artificial Intelligence and Investor Sentiment Analysis on Stock Market Prediction: A Study of Indian Financial Markets",
@@ -9679,7 +10421,7 @@
 "first_seen": "2026-12-23",
 "id": "019ef731d352429f",
 "pdf": "",
-"pdf_tries": 2
+"pdf_tries": 3
 },
 {
 "title": "From Weather to Words: The Impact of Weather Extremes on Candidates' Climate Communication on Twitter",
@@ -9720,7 +10462,7 @@
 "first_seen": "2026-12-23",
 "id": "243acd5a58edcf32",
 "pdf": "",
-"pdf_tries": 2
+"pdf_tries": 3
 },
 {
 "title": "Artificial intelligence as a co-creator of science: From research support to shaping knowledge development",
@@ -9844,7 +10586,7 @@
 },
 "first_seen": "2026-12-23",
 "id": "56a697b9127d004a",
-"pdf": "pdfs/56a697b9127d004a.pdf",
+"pdf": "",
 "pdf_tries": 0
 },
 {
@@ -9884,7 +10626,7 @@
 },
 "first_seen": "2026-12-23",
 "id": "46afbcc2415457e4",
-"pdf": "pdfs/46afbcc2415457e4.pdf",
+"pdf": "",
 "pdf_tries": 0
 },
 {
@@ -9929,7 +10671,7 @@
 },
 "first_seen": "2026-12-23",
 "id": "9a92044f3f9f6b66",
-"pdf": "pdfs/9a92044f3f9f6b66.pdf",
+"pdf": "",
 "pdf_tries": 0
 },
 {
@@ -10010,7 +10752,7 @@
 },
 "first_seen": "2026-12-23",
 "id": "6dced11cef45d67f",
-"pdf": "pdfs/6dced11cef45d67f.pdf",
+"pdf": "",
 "pdf_tries": 0
 },
 {
@@ -10242,7 +10984,7 @@
 "doi": "10.1145/3873092",
 "kind": "published",
 "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3873092?download=true",
-"license": "",
+"license": "cc-by",
 "versions": [
 {
 "source": "OpenAlex",
@@ -10265,7 +11007,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "362fed36df748ec2",
-"pdf": ""
+"pdf": "",
+"pdf_tries": 0
 },
 {
 "title": "Mapping the evolution of artificial intelligence discourse in library contexts on YouTube: a topic modeling and sentiment analysis study",
@@ -11404,6 +12147,11 @@
 "source": "OpenAlex",
 "venue": "New University of Lisbon's Repository (New University of Lisbon)",
 "url": "https://doi.org/10.34619/ifnl-ojbw"
+},
+{
+"source": "OpenAlex",
+"venue": "Portuguese National Funding Agency for Science, Research and Technology (RCAAP Project by FCT)",
+"url": "https://doi.org/10.34619/ifnl-ojbw"
 }
 ],
 "score": 9.5,
@@ -11867,6 +12615,33 @@
 },
 "first_seen": "2026-12-23",
 "id": "76bd5840db34ebb8",
+"pdf": ""
+},
+{
+"title": "Stemmatics",
+"abstract": "Lecture 9 for the Text as Data course at UAntwerpen",
+"authors": [
+"Joey McCollum"
+],
+"date": "2026-12-03",
+"url": "https://lirias.kuleuven.be/handle/20.500.12942/798600",
+"doi": "",
+"kind": "published",
+"pdf_url": "https://lirias.kuleuven.be/retrieve/cb1f8184-f8b2-4045-8d53-aec14303217a",
+"license": "other-oa",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Lirias (KU Leuven)",
+"url": "https://lirias.kuleuven.be/handle/20.500.12942/798600"
+}
+],
+"score": 4.0,
+"methods": [],
+"fields": [],
+"hits": {},
+"first_seen": "2026-12-23",
+"id": "4292d3c822d08e38",
 "pdf": ""
 },
 {
@@ -14263,6 +15038,41 @@
 },
 "first_seen": "2026-12-23",
 "id": "9beb262119256e6b",
+"pdf": ""
+},
+{
+"title": "From anatomy to affection: the historical semantics of the Turkic lexeme baɣїr “liver”",
+"abstract": "This article examines the historical semantics of the Turkic lexical family represented by Old Turkic “baɣїr”, Kazakh “bawyr”, Tatar “bavır”, Tuvan “baar”, Khakas “paar”, and cognate forms. It explores how anatomical reference intersects with the linguistic conceptualisation of kinship, affection, compassion, and emotional distress across geographically dispersed Turkic speech communities. The central objective is to reconstruct the relationships among these meanings while distinguishing historically attested semantic developments from analytically plausible interpretations and later cultural reinterpretations. The study reanalyses a previously assembled comparative dataset comprising historical lexicographic attestations, literary passages, contemporary dictionary entries, phraseological units, and proverbs. Its sources encompass Old Uyghur materials, Dīwān Luġāt at-Turk, Kutadgu Bilig, Kipchak lexicography, Old Anatolian Turkish, and selected modern Turkic languages. The methodological framework integrates historical-comparative linguistics, contextual lexicalsemantic analysis, conceptual metaphor and metonymy theory, and a cultural-linguistic account of shared conceptualisations. Particular attention is paid to evidential status: dictionary definitions, contextual meanings, conventionalised figurative expressions, and interpretive reconstructions are evaluated separately. Correspondences between written forms support lexical comparison but are not presented as a comprehensive demonstration of regular phonological developments. The analysis identifies a recurrent polysemous network linking ‘liver’, ‘inner body’, ‘chest/bosom’, ‘emotional interiority’, ‘affection’ and ‘kinship’. Within this network, bodily interiority and physical proximityprovide recurrent motivations for expressions of attachment, protection, adoption, and familial belonging. Metonymic associations between an internal organ and emotional experience interact withmetaphorical mappings through which burning, hardness, and bodily pain articulate suffering and emotional disposition. Historical derivatives glossed as ‘compassionate’ establish that affective meanings are attested in earlier linguistic periods and cannot be treated as exclusively modern innovations. Nevertheless, the available evidence does not warrant arranging all meanings into a single, universallyapplicable sequence of semantic change. Cross-linguistic comparison also reveals substantial asymmetry in the distribution and conventionalisation of individual senses. In contemporary standard Turkish, “bağır” primarily denotes the chest, bosom, or figurative interior, whereas “ciğer” and “karaciğer” conventionally express the anatomical meaning ‘liver’. Such differences demonstrate that cognate vocabulary can preserve shared semantic associations while undergoing divergent lexical specialisation. The article argues that this lexical family constitutes a significant and internally differentiated component of shared Turkic linguistic and cultural heritage. Its contribution lies in connecting diachronic lexical evidence with embodied and culturally mediated meaning construction without conflating semantic recurrence with uninterrupted ritual transmission or exclusive ethnic ownership. By distinguishing lexical inheritance, documented semantic extension, and cultural reinterpretation, the study establishes a transparent analytical framework for future corpus-based investigation of semantic chronology, phraseological conventionalisation, and regional variation. It thereby clarifies both the explanatory value and the evidential limits of using organ vocabulary to investigate the historical articulation of emotion, intimacy, and social relatedness.",
+"authors": [
+"З. Отузбай"
+],
+"date": "2026-12-01",
+"url": "https://doaj.org/article/4f29f6ea56a1462d9d6f47d31b630e25",
+"doi": "",
+"kind": "published",
+"pdf_url": "",
+"license": "cc-by-nc",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Turkic Studies Journal",
+"url": "https://doaj.org/article/4f29f6ea56a1462d9d6f47d31b630e25"
+}
+],
+"score": 4.5,
+"methods": [
+"Embeddings and meaning"
+],
+"fields": [
+"Society and culture"
+],
+"hits": {
+"Embeddings and meaning": [
+"semantic change"
+]
+},
+"first_seen": "2026-12-23",
+"id": "af333b9b5826f9b1",
 "pdf": ""
 },
 {
@@ -20508,6 +21318,11 @@
 "source": "OpenAlex",
 "venue": "OSF Preprints (OSF Preprints)",
 "url": "https://osf.io/f4z5r"
+},
+{
+"source": "OpenAlex",
+"venue": "Open Science Framework",
+"url": "https://osf.io/f4z5r"
 }
 ],
 "score": 8.0,
@@ -20946,6 +21761,11 @@
 "source": "OpenAlex",
 "venue": "Qo‘qon DPI Ilmiy xabarlar jurnali",
 "url": "https://doi.org/10.70728/b.series.fil.v08.i10.159"
+},
+{
+"source": "OpenAlex",
+"venue": "Qo‘qon DPI. Ilmiy xabarlar jurnali",
+"url": "https://doi.org/10.70728/b.series.fil.v08.i10.159"
 }
 ],
 "score": 6.5,
@@ -20974,6 +21794,11 @@
 {
 "source": "OpenAlex",
 "venue": "Qo‘qon DPI Ilmiy xabarlar jurnali",
+"url": "https://doi.org/10.70728/b.series.fil.v08.i10.122"
+},
+{
+"source": "OpenAlex",
+"venue": "Qo‘qon DPI. Ilmiy xabarlar jurnali",
 "url": "https://doi.org/10.70728/b.series.fil.v08.i10.122"
 }
 ],
