@@ -62,7 +62,7 @@ const keep = () => { if (run) store.set("run:" + id, run); };
 
 /** Erase everything done on this test in this browser. The test itself stays. */
 function wipe() {
-  if (!confirm("Clear this test? Your answers, score, highlights and sticky notes for it will be erased. This cannot be undone.")) return;
+  if (!confirm("Clear this test? Your answers, score, highlights and sticky notes for it will be erased. Your progress history stays. This cannot be undone.")) return;
   run = null; view = null;
   store.drop("run:" + id); store.drop("result:" + id);
   if (store.get("kept:" + id, 0)) { store.drop("kept:" + id); db("readwrite", s => s.delete(id)).catch(() => {}); }
@@ -118,6 +118,7 @@ async function review() {
       right += ok; of++; t[0] += ok; t[1]++; g[0] += ok; g[1]++;
     });
     store.set("result:" + id, { right, of, types });
+    practice.add(id, run, { right, of, types }, paper, name);
     const line = (a, [r, o]) => el("tr", {}, el("td", {}, a), el("td", {}, `${r} of ${o}`));
     side.replaceChildren(
       el("p", { className: "score" }, `${right} of ${of}`),

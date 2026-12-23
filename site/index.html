@@ -64,6 +64,7 @@ footer{padding:36px 0 60px;color:var(--soft)}
  <p class="lede" id="lede">Loading papers.</p>
  <p class="weak" id="next"></p>
  <p class="weak" id="weak"></p>
+ <p class="own"><a href="progress.html">My progress</a></p>
  <p class="own"><a href="reader.html">Use your own PDF</a><span id="own"></span></p>
  <p class="own" id="wipe" hidden><button class="link" type="button">Clear all my practice</button></p>
  <div id="warn"></div>
@@ -83,6 +84,7 @@ footer{padding:36px 0 60px;color:var(--soft)}
 </div>
 <footer>Highlights show the terms that made each paper match. <a href="data/papers.csv">Download all as CSV</a> or <a href="data/feed.xml">follow by RSS</a>.</footer>
 </div>
+<script src="log.js"></script>
 <script>
 const $=id=>document.getElementById(id);
 const el=(t,p={},...k)=>{const e=Object.assign(document.createElement(t),p);e.append(...k);return e};
@@ -187,10 +189,10 @@ function bibtex(){
 }
 try{const own=Object.entries(JSON.parse(localStorage.getItem("own")||"{}"));own.forEach(([k,n],i)=>$("own").append(i?", ":". Your files: ",el("a",{href:"reader.html?id="+encodeURIComponent(k)},n)))}catch{}
 // Clears tests, marks and notes for every paper. Saved papers, PDFs, made tests and the Gemini key stay.
-const practice=()=>{try{return Object.keys(localStorage).filter(k=>/^(run|result|work):/.test(k))}catch{return []}};
-$("wipe").hidden=!practice().length;
-$("wipe").firstElementChild.onclick=()=>{const k=practice(),n=new Set(k.map(x=>x.slice(x.indexOf(":")+1))).size;
-  if(!confirm("Clear all your practice on "+n+(n==1?" paper":" papers")+"? Every test answer, score, highlight, sticky note and marked part will be erased. This cannot be undone."))return;
+const cleanable=()=>{try{return Object.keys(localStorage).filter(k=>/^(run|result|work):/.test(k))}catch{return []}};
+$("wipe").hidden=!cleanable().length;
+$("wipe").firstElementChild.onclick=()=>{const k=cleanable(),n=new Set(k.map(x=>x.slice(x.indexOf(":")+1))).size;
+  if(!confirm("Clear all your practice on "+n+(n==1?" paper":" papers")+"? Every test answer, score, highlight, sticky note and marked part will be erased. Your progress history stays. This cannot be undone."))return;
   k.forEach(x=>localStorage.removeItem(x));
   const kept=Object.keys(localStorage).filter(x=>x.startsWith("kept:"));kept.forEach(x=>localStorage.removeItem(x));
   if(!kept.length)return location.reload();
@@ -202,8 +204,8 @@ $("days").onchange=$("sort").onchange=()=>{limit=30;render()};
 $("more").onclick=()=>{limit+=30;render()};$("bib").onclick=bibtex;
 $("clear").onclick=()=>{$("q").value=$("days").value="";for(const s of Object.values(F))s.clear();render();$("q").focus()};
 $("show").onclick=()=>{const o=$("side").classList.toggle("open");$("show").textContent=o?"Hide filters":"Show filters";$("show").setAttribute("aria-expanded",o)};
-// Adds up every test taken in this browser to find the question type missed most.
-try{const n={};for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(!k.startsWith("result:"))continue;for(const [t,[r,o]] of Object.entries(JSON.parse(localStorage.getItem(k)).types)){n[t]=n[t]||[0,0];n[t][0]+=r;n[t][1]+=o}}
+// Finds the question type missed most, from the first attempt at each test.
+try{const n=practice.types();
 const w=Object.entries(n).filter(([,[r,o]])=>o>=3&&r<o).sort((a,b)=>a[1][0]/a[1][1]-b[1][0]/b[1][1])[0];
 if(w)$("weak").textContent="Practice next: "+w[0]+". You have "+w[1][0]+" of "+w[1][1]+" right so far."}catch{}
 Promise.all([fetch("data/papers.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw 0;return r.json()}),fetch("data/tests/index.json",{cache:"no-cache"}).then(r=>r.ok?r.json():{}).catch(()=>({}))]).then(([d,t])=>{
@@ -215,7 +217,7 @@ Promise.all([fetch("data/papers.json",{cache:"no-cache"}).then(r=>{if(!r.ok)thro
   $("lede").textContent="New computational social science research that treats text as data, gathered daily. Take a reading test on a paper, or mark its key parts yourself and check them."+(d.updated?" Last updated "+new Date(d.updated).toLocaleString(undefined,{dateStyle:"medium",timeStyle:"short"})+".":"");
   const bad=Object.entries(d.sources||{}).filter(([,s])=>s.error).map(([n])=>n);
   if(bad.length)$("warn").append(el("p",{className:"warn"},"The last update could not reach "+bad.join(" or ")+". Newer papers from there will appear after the next successful update."));
-  countdown();render();
+  practice.fill(d.papers);countdown();render();
 }).catch(()=>{$("lede").textContent="The paper list did not load. If you opened this file directly, start a local server first with: python -m http.server -d site"});
 </script>
 </body>
