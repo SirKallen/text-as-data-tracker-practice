@@ -1,0 +1,40 @@
+{
+  "site_title": "Text as Data Tracker",
+  "first_run_days": 90,
+  "min_score": 4,
+  "pdf_keep": 120,
+  "pdf_new_per_run": 40,
+  "pdf_max_mb": 6,
+  "contact_email": "",
+  "search_phrases": [
+    "text as data", "computational text analysis", "automated text analysis",
+    "automated content analysis", "computational content analysis", "structural topic model",
+    "topic modeling", "topic modelling", "BERTopic", "stance detection", "political text",
+    "computational social science", "semantic change", "word embeddings", "text annotation",
+    "sentiment analysis", "social media discourse", "computational grounded theory"
+  ],
+  "core": [
+    "text as data", "text-as-data", "computational text analysis", "automated text analysis",
+    "quantitative text analysis", "automated content analysis", "computational content analysis",
+    "structural topic model*", "computational grounded theory", "political text*"
+  ],
+  "methods": {
+    "Topic models": ["topic model*", "BERTopic", "latent dirichlet allocation", "LDA", "dynamic topic*", "text cluster*"],
+    "Sentiment and stance": ["sentiment analys*", "sentiment classif*", "stance detection", "stance classif*", "emotion detection", "emotion classif*", "opinion mining", "toxicity detection"],
+    "Embeddings and meaning": ["word embedding*", "sentence embedding*", "text embedding*", "contextual* embedding*", "semantic change", "semantic shift*", "word2vec", "semantic similarity"],
+    "LLM annotation": ["LLM annotat*", "LLM-based annotat*", "text annotat*", "LLM coding", "LLM-assisted cod*", "zero-shot classif*", "few-shot classif*", "annotation with large language model*", "large language models as annotators"],
+    "Classification": ["text classif*", "supervised classif*", "fine-tuned BERT", "RoBERTa", "claim detection", "frame detection", "hate speech detection", "named entity recognition"],
+    "Content and discourse": ["content analysis", "text analysis", "text mining", "discourse analysis", "text scaling", "LIWC", "dictionary-based", "natural language processing", "framing analysis"]
+  },
+  "fields": {
+    "Politics": ["politic*", "partisan*", "election*", "electoral", "parliament*", "congress*", "legislat*", "democra*", "populis*", "ideolog*", "geopolitic*"],
+    "Media and platforms": ["news coverage", "news media", "news articles", "newspaper*", "journalis*", "social media", "Twitter", "Reddit", "TikTok", "YouTube", "Telegram", "Bluesky", "misinformation", "disinformation", "propaganda"],
+    "Education": ["higher education", "universit*", "teacher*", "education policy", "educational", "college*"],
+    "Law and policy": ["policy documents", "public policy", "policymak*", "court*", "judicial", "regulat*", "governance"],
+    "Economy and work": ["labor market*", "labour market*", "job posting*", "job advert*", "central bank*", "economic policy", "earnings call*", "occupation*"],
+    "Society and culture": ["computational social science", "social science*", "sociolog*", "gender*", "racial", "racism", "migration", "immigra*", "public opinion", "social movement*", "protest*", "inequalit*", "stereotyp*", "cultural", "moral*", "public discourse"],
+    "Health and climate": ["public health", "vaccin*", "pandemic", "COVID-19", "mental health", "climate change", "climate policy"]
+  },
+  "text_signals": ["corpus", "corpora", "tweets", "posts", "speeches", "transcripts", "documents", "articles", "textual", "comments", "manifestos", "open-ended responses", "abstracts"],
+  "exclude": ["protein*", "genom*", "malware", "remote sensing", "radiolog*", "source code"]
+}
