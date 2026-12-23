@@ -1,7 +1,9 @@
 name: Update papers and publish site
 on:
   schedule:
-    - cron: "17 11 * * *"
+    - cron: "17 11 * * *"   # 5:17 AM Central (6:17 in summer)
+    - cron: "43 13 * * *"   # backup, 7:43 AM
+    - cron: "23 16 * * *"   # backup, 10:23 AM
   workflow_dispatch:
   push:
     branches: [main]
@@ -16,7 +18,25 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  check:
+    runs-on: ubuntu-latest
+    outputs:
+      go: ${{ steps.today.outputs.go }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - name: Skip if this morning's update is already done
+        id: today
+        run: |
+          last=$(python3 -c "import json; print(json.load(open('site/data/papers.json'))['updated'][:16])")
+          go=true
+          if [[ "$GITHUB_EVENT_NAME" == "schedule" && "$last" > "$(date -u +%F)T11:00" ]]; then go=false; fi
+          echo "Last update $last UTC. Run now: $go"
+          echo "go=$go" >> "$GITHUB_OUTPUT"
   update:
+    needs: check
+    if: needs.check.outputs.go == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 75
     environment:
