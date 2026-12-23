@@ -1,6 +1,6 @@
 {
 "title": "Text as Data Tracker",
-"updated": "2026-12-23T05:54:26+00:00",
+"updated": "2026-12-23T06:33:41+00:00",
 "methods": [
 "Topic models",
 "Sentiment and stance",
@@ -86,7 +86,7 @@
 "first_seen": "2026-12-23",
 "id": "7063f820e6af67d7",
 "pdf": "",
-"pdf_tries": 2
+"pdf_tries": 3
 },
 {
 "title": "Moral framing and narrative complexity predict differences in movie preferences",
@@ -4481,7 +4481,7 @@
 "first_seen": "2026-12-23",
 "id": "a8b108adecd9e057",
 "pdf": "",
-"pdf_tries": 2
+"pdf_tries": 3
 },
 {
 "title": "A Topic-Modelling-Based Mapping Review of AI and Machine Learning in Sustainable Supply Chains",
@@ -5517,7 +5517,7 @@
 "first_seen": "2026-12-23",
 "id": "f1351fc887b0650d",
 "pdf": "",
-"pdf_tries": 2
+"pdf_tries": 3
 },
 {
 "title": "Linking research outputs to key threats for sea turtles",
@@ -5635,7 +5635,7 @@
 "first_seen": "2026-12-23",
 "id": "9d13356de598ce70",
 "pdf": "",
-"pdf_tries": 2
+"pdf_tries": 3
 },
 {
 "title": "Russia’s Narrative Dominance beyond the West: Constructing an Alternative Information Order",
@@ -5912,7 +5912,7 @@
 "first_seen": "2026-12-23",
 "id": "ceaafb3b395346fc",
 "pdf": "",
-"pdf_tries": 2
+"pdf_tries": 3
 },
 {
 "title": "Proactive Health Care Support System Using Sentimental Analysis",
@@ -6156,7 +6156,7 @@
 "first_seen": "2026-12-23",
 "id": "46dee6162e3309bf",
 "pdf": "",
-"pdf_tries": 2
+"pdf_tries": 3
 },
 {
 "title": "DIGITAL LEXICOGRAPHY AND AUTOMATED TEXT ANALYSIS IN CONTRASTIVE PHRASEOLOGY: ENHANCING VOCABULARY ACQUISITION IN HIGHER EDUCATION",
@@ -6842,7 +6842,7 @@
 "first_seen": "2026-12-23",
 "id": "401c84610cebac12",
 "pdf": "",
-"pdf_tries": 1
+"pdf_tries": 2
 },
 {
 "title": "Arabic Financial Sentiment Analysis of the Saudi Stock Market Using Machine Learning and Transformer Models",
@@ -7009,8 +7009,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "be9e45abedb8577e",
-"pdf": "",
-"pdf_tries": 1
+"pdf": "pdfs/be9e45abedb8577e.pdf",
+"pdf_tries": 0
 },
 {
 "title": "Analytic Practices of Latent Dirichlet Allocation in Nursing Science: Scoping Review",
@@ -7275,8 +7275,8 @@
 },
 "first_seen": "2026-12-23",
 "id": "585f60090eb8121f",
-"pdf": "",
-"pdf_tries": 1
+"pdf": "pdfs/585f60090eb8121f.pdf",
+"pdf_tries": 0
 },
 {
 "title": "Measuring concepts with AI: an inductive approach to LLM-assisted text analysis and an illustrative example",
@@ -8353,7 +8353,7 @@
 },
 "first_seen": "2026-12-23",
 "id": "ec558eca2d03779d",
-"pdf_tries": 1,
+"pdf_tries": 2,
 "pdf": ""
 },
 {
@@ -8728,7 +8728,7 @@
 "first_seen": "2026-12-23",
 "id": "ace67cd3c6c956b3",
 "pdf": "",
-"pdf_tries": 1
+"pdf_tries": 2
 },
 {
 "title": "(Re)Assessing Bias in Group Access to the News Media: From Appearances to Voice",
@@ -8853,7 +8853,7 @@
 "first_seen": "2026-12-23",
 "id": "a0b13c9a82990485",
 "pdf": "",
-"pdf_tries": 1
+"pdf_tries": 2
 },
 {
 "title": "Digital Health Analytics of Responses to a Public Health Malaysia Facebook Poll: Perceived Barriers to Weight Loss, Sentiment and Topics",
@@ -9214,7 +9214,7 @@
 "first_seen": "2026-12-23",
 "id": "084a1ed2bad9a3ea",
 "pdf": "",
-"pdf_tries": 1
+"pdf_tries": 2
 },
 {
 "title": "Citizen Compass: An AI-Powered Civic Feedback and Grievance Analysis System",
@@ -9463,7 +9463,7 @@
 "first_seen": "2026-12-23",
 "id": "a461402e9788879f",
 "pdf": "",
-"pdf_tries": 1
+"pdf_tries": 2
 },
 {
 "title": "Impact of Artificial Intelligence and Investor Sentiment Analysis on Stock Market Prediction: A Study of Indian Financial Markets",
@@ -9679,7 +9679,7 @@
 "first_seen": "2026-12-23",
 "id": "019ef731d352429f",
 "pdf": "",
-"pdf_tries": 1
+"pdf_tries": 2
 },
 {
 "title": "From Weather to Words: The Impact of Weather Extremes on Candidates' Climate Communication on Twitter",
@@ -9720,7 +9720,7 @@
 "first_seen": "2026-12-23",
 "id": "243acd5a58edcf32",
 "pdf": "",
-"pdf_tries": 1
+"pdf_tries": 2
 },
 {
 "title": "Artificial intelligence as a co-creator of science: From research support to shaping knowledge development",
@@ -9968,7 +9968,7 @@
 "first_seen": "2026-12-23",
 "id": "3d835b664fe0984b",
 "pdf": "",
-"pdf_tries": 1
+"pdf_tries": 2
 },
 {
 "title": "Transformer-Based Sentiment Analysis in the Digital Age: Addressing Multilingual, Code Switching, and Low-Resource Challenges",
@@ -10040,7 +10040,7 @@
 "hits": {},
 "first_seen": "2026-12-23",
 "id": "2e2d4ea80d4ef8a0",
-"pdf": "pdfs/2e2d4ea80d4ef8a0.pdf",
+"pdf": "",
 "pdf_tries": 0
 },
 {
@@ -10081,7 +10081,7 @@
 },
 "first_seen": "2026-12-23",
 "id": "d1d7045451658c8c",
-"pdf": "pdfs/d1d7045451658c8c.pdf",
+"pdf": "",
 "pdf_tries": 0
 },
 {
@@ -11867,6 +11867,33 @@
 },
 "first_seen": "2026-12-23",
 "id": "76bd5840db34ebb8",
+"pdf": ""
+},
+{
+"title": "Stemmatics",
+"abstract": "Lecture 9 for the Text as Data course at UAntwerpen",
+"authors": [
+"Joey McCollum"
+],
+"date": "2026-12-03",
+"url": "https://lirias.kuleuven.be/handle/20.500.12942/798600",
+"doi": "",
+"kind": "published",
+"pdf_url": "https://lirias.kuleuven.be/retrieve/cb1f8184-f8b2-4045-8d53-aec14303217a",
+"license": "other-oa",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Lirias (KU Leuven)",
+"url": "https://lirias.kuleuven.be/handle/20.500.12942/798600"
+}
+],
+"score": 4.0,
+"methods": [],
+"fields": [],
+"hits": {},
+"first_seen": "2026-12-23",
+"id": "4292d3c822d08e38",
 "pdf": ""
 },
 {
@@ -14236,6 +14263,41 @@
 },
 "first_seen": "2026-12-23",
 "id": "9beb262119256e6b",
+"pdf": ""
+},
+{
+"title": "From anatomy to affection: the historical semantics of the Turkic lexeme baɣїr “liver”",
+"abstract": "This article examines the historical semantics of the Turkic lexical family represented by Old Turkic “baɣїr”, Kazakh “bawyr”, Tatar “bavır”, Tuvan “baar”, Khakas “paar”, and cognate forms. It explores how anatomical reference intersects with the linguistic conceptualisation of kinship, affection, compassion, and emotional distress across geographically dispersed Turkic speech communities. The central objective is to reconstruct the relationships among these meanings while distinguishing historically attested semantic developments from analytically plausible interpretations and later cultural reinterpretations. The study reanalyses a previously assembled comparative dataset comprising historical lexicographic attestations, literary passages, contemporary dictionary entries, phraseological units, and proverbs. Its sources encompass Old Uyghur materials, Dīwān Luġāt at-Turk, Kutadgu Bilig, Kipchak lexicography, Old Anatolian Turkish, and selected modern Turkic languages. The methodological framework integrates historical-comparative linguistics, contextual lexicalsemantic analysis, conceptual metaphor and metonymy theory, and a cultural-linguistic account of shared conceptualisations. Particular attention is paid to evidential status: dictionary definitions, contextual meanings, conventionalised figurative expressions, and interpretive reconstructions are evaluated separately. Correspondences between written forms support lexical comparison but are not presented as a comprehensive demonstration of regular phonological developments. The analysis identifies a recurrent polysemous network linking ‘liver’, ‘inner body’, ‘chest/bosom’, ‘emotional interiority’, ‘affection’ and ‘kinship’. Within this network, bodily interiority and physical proximityprovide recurrent motivations for expressions of attachment, protection, adoption, and familial belonging. Metonymic associations between an internal organ and emotional experience interact withmetaphorical mappings through which burning, hardness, and bodily pain articulate suffering and emotional disposition. Historical derivatives glossed as ‘compassionate’ establish that affective meanings are attested in earlier linguistic periods and cannot be treated as exclusively modern innovations. Nevertheless, the available evidence does not warrant arranging all meanings into a single, universallyapplicable sequence of semantic change. Cross-linguistic comparison also reveals substantial asymmetry in the distribution and conventionalisation of individual senses. In contemporary standard Turkish, “bağır” primarily denotes the chest, bosom, or figurative interior, whereas “ciğer” and “karaciğer” conventionally express the anatomical meaning ‘liver’. Such differences demonstrate that cognate vocabulary can preserve shared semantic associations while undergoing divergent lexical specialisation. The article argues that this lexical family constitutes a significant and internally differentiated component of shared Turkic linguistic and cultural heritage. Its contribution lies in connecting diachronic lexical evidence with embodied and culturally mediated meaning construction without conflating semantic recurrence with uninterrupted ritual transmission or exclusive ethnic ownership. By distinguishing lexical inheritance, documented semantic extension, and cultural reinterpretation, the study establishes a transparent analytical framework for future corpus-based investigation of semantic chronology, phraseological conventionalisation, and regional variation. It thereby clarifies both the explanatory value and the evidential limits of using organ vocabulary to investigate the historical articulation of emotion, intimacy, and social relatedness.",
+"authors": [
+"З. Отузбай"
+],
+"date": "2026-12-01",
+"url": "https://doaj.org/article/4f29f6ea56a1462d9d6f47d31b630e25",
+"doi": "",
+"kind": "published",
+"pdf_url": "",
+"license": "cc-by-nc",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Turkic Studies Journal",
+"url": "https://doaj.org/article/4f29f6ea56a1462d9d6f47d31b630e25"
+}
+],
+"score": 4.5,
+"methods": [
+"Embeddings and meaning"
+],
+"fields": [
+"Society and culture"
+],
+"hits": {
+"Embeddings and meaning": [
+"semantic change"
+]
+},
+"first_seen": "2026-12-23",
+"id": "af333b9b5826f9b1",
 "pdf": ""
 },
 {
