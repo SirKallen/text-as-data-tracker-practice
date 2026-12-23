@@ -342,7 +342,7 @@ def main():
     rows = sorted(papers["all"], key=lambda p: (p["date"], p["score"]), reverse=True)
     save_pdfs(rows)
     out = dict(title=CONFIG["site_title"], updated=datetime.now(timezone.utc).isoformat(timespec="seconds"),
-               methods=list(METHODS), fields=list(FIELDS), sources=status, papers=rows)
+               methods=list(METHODS), fields=list(FIELDS), sources=status, pdf_keep=CONFIG["pdf_keep"], papers=rows)
     tmp = path.with_suffix(".tmp")
     tmp.write_text(json.dumps(out, ensure_ascii=False, indent=0), encoding="utf-8")
     tmp.replace(path)

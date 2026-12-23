@@ -21,7 +21,7 @@ if (!key) { console.log("::notice::No GEMINI_API_KEY secret, so no new tests wer
 // Licenses marked ND do not allow changed versions, so those papers are left out.
 const wait = read("site/data/papers.json").papers
   .filter(p => p.pdf && !/-?nd\b/i.test(p.license) && !index.ready[p.id] && (index.tries[p.id] || 0) < 2 && existsSync(at("site/" + p.pdf)))
-  .sort((a, b) => b.score - a.score || b.date.localeCompare(a.date));
+  .sort((a, b) => b.date.localeCompare(a.date) || b.score - a.score);      // newest papers first
 const spent = new Set(), started = Date.now(); let made = 0, tried = 0, lastCall = 0;
 const ask = async prompt => {
   await new Promise(r => setTimeout(r, Math.max(0, lastCall + 13000 - Date.now())));      // stay under the per-minute limit

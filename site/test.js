@@ -1,12 +1,11 @@
 import { viewer } from "./viewer.js";
 import { openDoc, $, el, safe, store, db, findPaper } from "./common.js";
-import { paragraphs, makeTest, askGemini, TYPES, minutes } from "./maker.js";
+import { paragraphs, makeTest, askGemini, TYPES } from "./maker.js";
 
-const app = $("app"), clock = $("clock");
-let id = new URLSearchParams(location.search).get("id"), paper = null, name = "", test = null, run = null, tick = 0, hidden = false, view = null;
-const card = (...k) => { clearInterval(tick); clock.hidden = true; app.replaceChildren(el("div", { className: "card" }, ...k.filter(Boolean))); };
+const app = $("app");
+let id = new URLSearchParams(location.search).get("id"), paper = null, name = "", test = null, run = null, view = null, fromHere = false;
+const card = (...k) => { app.replaceChildren(el("div", { className: "card" }, ...k.filter(Boolean))); };
 const btn = (label, onclick, main) => el("button", { className: "btn" + (main ? " main" : ""), type: "button", onclick }, label);
-const time = s => `${Math.floor(s / 60)}:${String(Math.max(0, Math.floor(s % 60))).padStart(2, "0")}`;
 
 async function boot() {
   if (!id) { location.replace("reader.html"); return; }
@@ -29,7 +28,13 @@ async function ready() {
   card(el("p", { role: "status" }, "Opening the full paper."));
   const bytes = await getPdf();
   if (!bytes) { needPdf(); return false; }
-  try { view = await viewer(await openDoc(bytes)); return true; }
+  const copy = bytes.slice(0);
+  try {
+    view = await viewer(await openDoc(bytes));
+    // Keep a copy here, so a test you started still opens after the site drops its PDF.
+    if (!fromHere) db("readwrite", s => s.put(copy, id)).then(() => store.set("kept:" + id, 1)).catch(() => {});
+    return true;
+  }
   catch { await db("readwrite", s => s.delete(id)).catch(() => {}); needPdf("The PDF could not be opened. Try another copy."); return false; }
 }
 function split(side) {
@@ -43,14 +48,14 @@ function intro() {
   const n = test.questions.length, quick = test.questions.filter(q => TYPES[q.type].group == "quick").length;
   card(el("h2", {}, name), paper && el("p", {}, paper.authors.slice(0, 6).join(", ") + (paper.authors.length > 6 ? " and others" : "")),
     el("p", {}, `${n} questions on the full paper${test.words ? `, about ${(Math.round(test.words / 100) * 100).toLocaleString()} words` : ""}. ${quick} test quick, accurate reading. ${n - quick} ask you to identify parts of the research, such as the gap or the method.`),
-    el("p", {}, "The whole paper stays open beside the questions, with a highlighter and sticky notes. Every answer is stated in it, so look for it rather than guessing what the authors might think."),
-    el("div", { className: "row" }, btn(`Start timed test, ${minutes(test)} minutes`, () => begin(true), true), btn("Take it untimed", () => begin(false))),
+    el("p", {}, "The whole paper stays open beside the questions, with a highlighter and sticky notes. Every answer is stated in it, so look for it rather than guessing what the authors might think. Your answers save as you go, so you can stop and come back anytime."),
+    el("div", { className: "row" }, btn("Start test", begin, true)),
     el("p", {}, "The questions were written by AI and checked against the paper. One can still be wrong, and you can remove it from your score afterward."));
 }
-async function begin(timed) {
+async function begin() {
   if (!await ready()) return;
   const n = test.questions.length;
-  run = { made: test.made, first: test.questions[0].q, picks: Array(n).fill(null), flags: [], out: [], at: 0, began: Date.now(), ends: timed ? Date.now() + minutes(test) * 60000 : 0 };
+  run = { made: test.made, first: test.questions[0].q, picks: Array(n).fill(null), flags: [], out: [], at: 0, began: Date.now() };
   keep(); take();
 }
 const keep = () => { if (run) store.set("run:" + id, run); };
@@ -58,8 +63,9 @@ const keep = () => { if (run) store.set("run:" + id, run); };
 /** Erase everything done on this test in this browser. The test itself stays. */
 function wipe() {
   if (!confirm("Clear this test? Your answers, score, highlights and sticky notes for it will be erased. This cannot be undone.")) return;
-  clearInterval(tick); run = null;
+  run = null; view = null;
   store.drop("run:" + id); store.drop("result:" + id);
+  if (store.get("kept:" + id, 0)) { store.drop("kept:" + id); db("readwrite", s => s.delete(id)).catch(() => {}); }
   intro();
 }
 const wipeButton = () => el("button", { className: "link", type: "button", onclick: wipe }, "Clear this test");
@@ -85,28 +91,15 @@ async function take() {
     side.replaceChildren(nav, ask, opts, el("div", { className: "row" },
       el("button", { className: "btn", type: "button", disabled: i == 0, onclick: () => go(i - 1) }, "Previous"),
       i < n - 1 ? btn("Next", () => go(i + 1), true) : btn("Finish test", ask4Finish, true),
-      el("button", { className: "link", type: "button", onclick: () => { run.flags = flagged ? run.flags.filter(x => x != i) : [...run.flags, i]; keep(); draw(); } }, flagged ? "Remove flag" : "Flag for later")), el("div", { className: "row" }, wipeButton()));
+      el("button", { className: "link", type: "button", onclick: () => { run.flags = flagged ? run.flags.filter(x => x != i) : [...run.flags, i]; keep(); draw(); } }, flagged ? "Remove flag" : "Flag for later")), el("div", { className: "row" }, btn("Save and exit", () => { keep(); location.href = "index.html"; }), el("span", {}, "Answers save as you go."), wipeButton()));
     if (focus) { ask.focus({ preventScroll: true }); side.scrollTop = 0; }
   };
   const go = j => { run.at = j; keep(); draw(true); };
   const ask4Finish = () => { const left = run.picks.filter(p => p == null).length; if (!left || confirm(`You have ${left} unanswered ${left == 1 ? "question" : "questions"}. Finish anyway?`)) finish(); };
   draw();
-  clearInterval(tick);
-  clock.hidden = !run.ends;      // untimed tests show no clock
-  if (!run.ends) return;
-  clock.title = "Show or hide the time";
-  clock.onclick = () => { hidden = !hidden; beat(); };
-  const beat = () => {
-    const left = (run.ends - Date.now()) / 1000;
-    if (left <= 0) return finish(true);
-    clock.textContent = hidden ? "Show time" : time(Math.ceil(left));
-    clock.classList.toggle("low", left < 60);
-  };
-  beat(); if (!run.finished) tick = setInterval(beat, 500);
 }
-function finish(late) {
-  clearInterval(tick);
-  run.finished = Date.now(); run.late = !!late; run.took = Math.round((Math.min(run.finished, run.ends || Infinity) - run.began) / 1000);
+function finish() {
+  run.finished = Date.now();
   keep(); review();
 }
 
@@ -114,7 +107,6 @@ function finish(late) {
 
 async function review() {
   if (!await ready()) return;
-  clearInterval(tick); clock.hidden = true;
   const side = el("div", { className: "side" });
   split(side);
   const draw = () => {
@@ -125,11 +117,10 @@ async function review() {
       const ok = run.picks[i] == q.answer ? 1 : 0, t = types[TYPES[q.type].name] ||= [0, 0], g = groups[TYPES[q.type].group];
       right += ok; of++; t[0] += ok; t[1]++; g[0] += ok; g[1]++;
     });
-    store.set("result:" + id, { right, of, types, took: run.took });
+    store.set("result:" + id, { right, of, types });
     const line = (a, [r, o]) => el("tr", {}, el("td", {}, a), el("td", {}, `${r} of ${o}`));
     side.replaceChildren(
       el("p", { className: "score" }, `${right} of ${of}`),
-      ...(run.ends ? [el("p", {}, `${run.late ? "Time ran out. " : ""}You took ${time(run.took)}, about ${Math.round(run.took / test.questions.length)} seconds a question.`)] : []),
       el("table", {}, el("tbody", {}, line("Quick reading", groups.quick), line("Research reading", groups.research))),
       el("div", { className: "row" }, btn("Retake test", () => { store.drop("run:" + id); intro(); }), el("a", { href: "reader.html?id=" + encodeURIComponent(id) }, "Mark the parts"), wipeButton()),
       ...test.questions.map((q, i) => {
@@ -164,6 +155,7 @@ function offer(problem) {
 }
 async function getPdf() {
   const mine = await db("readonly", s => s.get(id)).catch(() => null);
+  fromHere = !!mine;
   if (mine) return mine;
   if (paper?.pdf) { const r = await fetch(paper.pdf).catch(() => null); if (r?.ok) return r.arrayBuffer(); }
   return null;

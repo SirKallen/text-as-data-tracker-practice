@@ -43,7 +43,8 @@ h2 a{color:inherit;text-decoration:none}h2 a:hover{text-decoration:underline;tex
 mark{color:inherit;padding:1px 3px;margin:0 -1px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .acts{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;margin-top:10px}
 .go{background:var(--ink);color:var(--paper);text-decoration:none;padding:7px 14px;font-weight:500}.go:hover{background:var(--act)}
-.own{margin:16px 0 0}.weak{margin:16px 0 0;font-weight:700}.weak:empty{display:none}
+.own{margin:16px 0 0}.weak{margin:16px 0 0;font-weight:700}.weak:empty{display:none}.weak a{overflow-wrap:anywhere}
+.left{margin:8px 0 0;width:fit-content;padding:2px 8px;background:var(--wash)}.left.doing{background:var(--m2);font-weight:700}.left.soon{background:var(--m1);font-weight:700}
 .empty{padding:40px 0;max-width:60ch}
 #more{margin:26px 0;border:1.5px solid var(--ink);background:var(--paper);padding:11px 20px;cursor:pointer}
 #more:hover{background:var(--wash)}
@@ -61,6 +62,7 @@ footer{padding:36px 0 60px;color:var(--soft)}
 <header>
  <h1 id="title">Text as Data Tracker</h1>
  <p class="lede" id="lede">Loading papers.</p>
+ <p class="weak" id="next"></p>
  <p class="weak" id="weak"></p>
  <p class="own"><a href="reader.html">Use your own PDF</a><span id="own"></span></p>
  <p class="own" id="wipe" hidden><button class="link" type="button">Clear all my practice</button></p>
@@ -72,7 +74,7 @@ footer{padding:36px 0 60px;color:var(--soft)}
   <div class="bar">
    <input id="q" type="search" placeholder="Search titles, abstracts, authors" aria-label="Search papers">
    <select id="days" aria-label="Date range"><option value="">Any date</option><option value="7">Past week</option><option value="30">Past month</option><option value="90">Past 3 months</option></select>
-   <select id="sort" aria-label="Sort order"><option value="new">Newest</option><option value="fit">Best match</option></select>
+   <select id="sort" aria-label="Sort order"><option value="new">Newest</option><option value="fit">Best match</option><option value="leave">Tests leaving soonest</option></select>
   </div>
   <div class="meta"><span id="count" role="status"></span><button class="link" id="show" aria-expanded="false">Show filters</button><button class="link" id="clear" hidden>Clear filters</button><button class="link" id="bib">Export BibTeX</button></div>
   <div id="list"></div>
@@ -88,6 +90,7 @@ const safe=u=>/^https?:\/\//i.test(u)?u:"#";
 const id=p=>p.id;
 const work=p=>{try{return JSON.parse(localStorage.getItem("work:"+id(p)))}catch{return null}};
 const progress=w=>{const g=Object.values(w?.parts||{}).map(x=>x.grade).filter(Boolean);return g.length?g.filter(x=>x=="match").length+" of "+g.length+" matched":w&&Object.values(w.parts).some(x=>x.marks.length||x.note||x.none)?"In progress":""};
+const SOON=3; // days left that count as "leaving soon"
 let tests={},D,limit=30,F={methods:new Set,fields:new Set,kind:new Set,saved:new Set,read:new Set},saved=new Set;
 try{saved=new Set(JSON.parse(localStorage.getItem("saved")||"[]"))}catch{}
 const fmt=d=>new Date(d+"T12:00:00Z").toLocaleDateString(undefined,{year:"numeric",month:"short",day:"numeric",timeZone:"UTC"});
@@ -106,12 +109,26 @@ function match(p,skip){
   if(skip!="fields"&&F.fields.size&&!p.fields.some(m=>F.fields.has(m)))return false;
   if(skip!="kind"&&F.kind.size&&!F.kind.has(p.kind))return false;
   if(skip!="saved"&&F.saved.size&&!saved.has(id(p)))return false;
-  if(skip!="read"&&F.read.size&&![...F.read].every(o=>o=="test"?tests[p.id]:o=="done"?p._r:o=="ready"?p.pdf:p._w))return false;
+  if(skip!="read"&&F.read.size&&![...F.read].every(o=>o=="doing"?p._run:o=="soon"?due(p)&&days(p)<=SOON:o=="test"?tests[p.id]:o=="done"?p._r:o=="ready"?p.pdf:p._w))return false;
   const n=$("days").value;if(n&&p.date<new Date(Date.now()-n*864e5).toISOString().slice(0,10))return false;
   return $("q").value.toLowerCase().split(/\s+/).filter(Boolean).every(w=>p._t.includes(w));
 }
+// A test leaves when its PDF makes room for newer ones. _left counts the newer PDFs that takes.
+const due=p=>tests[p.id]&&!p._r&&!p._run&&p._left!=null;
+const days=p=>Math.floor(p._left/rate);
+const leaving=p=>{const n=days(p);return n<1?"Leaves within a day":"About "+n+(n==1?" day":" days")+" left"};
+let rate=1;
+function countdown(){
+  const kept=D.papers.filter(p=>p.pdf),room=Math.max(0,(D.pdf_keep||120)-kept.length);
+  if(!kept.length)return;
+  rate=Math.max(1,kept.length/((new Date(kept[0].date)-new Date(kept.at(-1).date))/864e5+1));
+  kept.forEach((p,i)=>p._left=room+kept.length-i);
+  const next=D.papers.filter(due).sort((a,b)=>a._left-b._left)[0];
+  if(next)$("next").append("Take next: ",el("a",{href:"test.html?id="+encodeURIComponent(next.id)},next.title),". "+leaving(next)+".");
+}
 function results(){
   const r=D.papers.filter(p=>match(p));
+  if($("sort").value=="leave"){const k=p=>due(p)?p._left:1e9;return r.sort((a,b)=>k(a)-k(b))}
   return $("sort").value=="fit"?r.sort((a,b)=>b.score-a.score||b.date.localeCompare(a.date)):r;
 }
 function side(){
@@ -124,7 +141,7 @@ function side(){
       b.onclick=()=>{F[key].has(o)?F[key].delete(o):F[key].add(o);limit=30;render()};fs.append(b)});
     return fs};
   $("side").replaceChildren(
-    group("Reading practice","read",["test","done","ready","begun"],(p,o)=>!!(o=="test"?tests[p.id]:o=="done"?p._r:o=="ready"?p.pdf:p._w),o=>({test:"Test ready",done:"Test taken",ready:"PDF opens in one click",begun:"Parts marked"})[o]),
+    group("Reading practice","read",["doing","test","soon","done","ready","begun"],(p,o)=>!!(o=="doing"?p._run:o=="soon"?due(p)&&days(p)<=SOON:o=="test"?tests[p.id]:o=="done"?p._r:o=="ready"?p.pdf:p._w),o=>({doing:"Test in progress",test:"Test ready",soon:"Leaving soon",done:"Test taken",ready:"PDF opens in one click",begun:"Parts marked"})[o]),
     group("Method","methods",D.methods,(p,o)=>p.methods.includes(o)),
     group("Field","fields",D.fields,(p,o)=>p.fields.includes(o)),
     group("Status","kind",["preprint","published"],(p,o)=>p.kind==o,o=>kindName[o]),
@@ -140,11 +157,13 @@ function card(p){
     by.append(el("a",{href:safe(v.url),target:"_blank",rel:"noopener"},n))});
   const a=el("article",{},el("h2",{},el("a",{href:(tests[p.id]?"test":"reader")+".html?id="+encodeURIComponent(p.id)},...highlight(p.title,p.hits))),by);
   const acts=el("div",{className:"acts"});
-  acts.append(...(tests[p.id]?[el("a",{className:"go",href:"test.html?id="+encodeURIComponent(p.id)},p._r?"Review or retake test":"Take the test"),el("a",{href:"reader.html?id="+encodeURIComponent(p.id)},"Mark the parts")]:[el("a",{className:"go",href:"reader.html?id="+encodeURIComponent(p.id)},"Mark the parts"),el("a",{href:"test.html?id="+encodeURIComponent(p.id)},"Make a test")]));
+  acts.append(...(tests[p.id]||p._run?[el("a",{className:"go",href:"test.html?id="+encodeURIComponent(p.id)},p._run?"Continue test":p._r?"Review or retake test":"Take the test"),el("a",{href:"reader.html?id="+encodeURIComponent(p.id)},"Mark the parts")]:[el("a",{className:"go",href:"reader.html?id="+encodeURIComponent(p.id)},"Mark the parts"),el("a",{href:"test.html?id="+encodeURIComponent(p.id)},"Make a test")]));
   if(p.abstract){const first=blurb(p.abstract),abs=el("p",{className:"abs"},...highlight(first,p.hits));a.append(abs);
     if(first!=p.abstract){const t=el("button",{className:"link",type:"button",title:"The abstract usually gives away the findings"},"Show full abstract");t.setAttribute("aria-expanded","false");let open=false;
       t.onclick=()=>{open=!open;abs.replaceChildren(...highlight(open?p.abstract:first,p.hits));t.textContent=open?"Hide full abstract":"Show full abstract";t.setAttribute("aria-expanded",open)};acts.append(t)}}
-  if(p._w)by.append(". Parts: "+p._w);if(p._r)by.append(". Test: "+p._r);
+  if(p._w)by.append(". Parts: "+p._w);if(p._r)by.append(". "+(p._run?"Last score: ":"Test: ")+p._r);
+  if(p._run)a.append(el("p",{className:"left doing"},"In progress, "+p._run));
+  if(due(p))a.append(el("p",{className:"left"+(days(p)<=SOON?" soon":"")},leaving(p)));
   const s=el("button",{className:"link",type:"button"},saved.has(id(p))?"Remove from saved":"Save paper");
   s.onclick=()=>{const k=id(p);saved.has(k)?saved.delete(k):saved.add(k);try{localStorage.setItem("saved",JSON.stringify([...saved]))}catch{}
     s.textContent=saved.has(k)?"Remove from saved":"Save paper";F.saved.size?render():side()};
@@ -172,7 +191,11 @@ const practice=()=>{try{return Object.keys(localStorage).filter(k=>/^(run|result
 $("wipe").hidden=!practice().length;
 $("wipe").firstElementChild.onclick=()=>{const k=practice(),n=new Set(k.map(x=>x.slice(x.indexOf(":")+1))).size;
   if(!confirm("Clear all your practice on "+n+(n==1?" paper":" papers")+"? Every test answer, score, highlight, sticky note and marked part will be erased. This cannot be undone."))return;
-  k.forEach(x=>localStorage.removeItem(x));location.reload()};
+  k.forEach(x=>localStorage.removeItem(x));
+  const kept=Object.keys(localStorage).filter(x=>x.startsWith("kept:"));kept.forEach(x=>localStorage.removeItem(x));
+  if(!kept.length)return location.reload();
+  const o=indexedDB.open("reader",1);o.onupgradeneeded=()=>o.result.createObjectStore("pdf");o.onerror=()=>location.reload();
+  o.onsuccess=()=>{const t=o.result.transaction("pdf","readwrite");kept.forEach(x=>t.objectStore("pdf").delete(x.slice(5)));t.oncomplete=t.onerror=()=>location.reload()}};
 addEventListener("pageshow",e=>{if(e.persisted)location.reload()});
 let timer;$("q").oninput=()=>{clearTimeout(timer);timer=setTimeout(()=>{limit=30;render()},150)};
 $("days").onchange=$("sort").onchange=()=>{limit=30;render()};
@@ -185,12 +208,14 @@ const w=Object.entries(n).filter(([,[r,o]])=>o>=3&&r<o).sort((a,b)=>a[1][0]/a[1]
 if(w)$("weak").textContent="Practice next: "+w[0]+". You have "+w[1][0]+" of "+w[1][1]+" right so far."}catch{}
 Promise.all([fetch("data/papers.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw 0;return r.json()}),fetch("data/tests/index.json",{cache:"no-cache"}).then(r=>r.ok?r.json():{}).catch(()=>({}))]).then(([d,t])=>{
   tests=t.ready||{};
-  D=d;D.papers.forEach(p=>{p._w=progress(work(p));try{const r=JSON.parse(localStorage.getItem("result:"+p.id));p._r=r?r.right+" of "+r.of:""}catch{p._r=""}p._t=[p.title,p.abstract,...p.authors,...p.versions.map(v=>v.venue)].join(" ").toLowerCase()});
+  // A test drops off the ready list once its PDF makes room for newer ones, unless you already took it.
+  for(const p of d.papers)if(!p.pdf&&!localStorage.getItem("result:"+p.id)&&!localStorage.getItem("run:"+p.id))delete tests[p.id];
+  D=d;D.papers.forEach(p=>{p._w=progress(work(p));try{const r=JSON.parse(localStorage.getItem("result:"+p.id));p._r=r?r.right+" of "+r.of:""}catch{p._r=""}try{const r=JSON.parse(localStorage.getItem("run:"+p.id));p._run=r&&!r.finished?r.picks.filter(x=>x!=null).length+" of "+r.picks.length+" answered":""}catch{p._run=""}p._t=[p.title,p.abstract,...p.authors,...p.versions.map(v=>v.venue)].join(" ").toLowerCase()});
   document.title=$("title").textContent=d.title;
-  $("lede").textContent="New computational social science research that treats text as data, gathered daily. Take a timed reading test on a paper, or mark its key parts yourself and check them."+(d.updated?" Last updated "+new Date(d.updated).toLocaleString(undefined,{dateStyle:"medium",timeStyle:"short"})+".":"");
+  $("lede").textContent="New computational social science research that treats text as data, gathered daily. Take a reading test on a paper, or mark its key parts yourself and check them."+(d.updated?" Last updated "+new Date(d.updated).toLocaleString(undefined,{dateStyle:"medium",timeStyle:"short"})+".":"");
   const bad=Object.entries(d.sources||{}).filter(([,s])=>s.error).map(([n])=>n);
   if(bad.length)$("warn").append(el("p",{className:"warn"},"The last update could not reach "+bad.join(" or ")+". Newer papers from there will appear after the next successful update."));
-  render();
+  countdown();render();
 }).catch(()=>{$("lede").textContent="The paper list did not load. If you opened this file directly, start a local server first with: python -m http.server -d site"});
 </script>
 </body>

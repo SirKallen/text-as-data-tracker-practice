@@ -1,8 +1,6 @@
 // Builds a reading test from a PDF. The daily update and the browser both use this file.
 
 export const MODELS = ["gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite"];   // tried in order
-// Time allowed: a fast read of the whole paper at 400 words a minute, plus a minute per question.
-export const minutes = test => Math.min(50, Math.max(12, Math.round((test.words || 6000) / 400 + test.questions.length)));
 const KEEP_PER_GROUP = 7;
 
 export const TYPES = {
