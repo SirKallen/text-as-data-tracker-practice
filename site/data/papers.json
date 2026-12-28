@@ -1,6 +1,6 @@
 {
 "title": "Text as Data Tracker",
-"updated": "2026-12-27T17:26:48+00:00",
+"updated": "2026-12-28T21:36:09+00:00",
 "methods": [
 "Topic models",
 "Sentiment and stance",
@@ -20,24 +20,302 @@
 ],
 "sources": {
 "arXiv": {
-"last_ok": "2026-12-27",
+"last_ok": "2026-12-28",
 "error": ""
 },
 "SocArXiv": {
-"last_ok": "2026-12-27",
+"last_ok": "2026-12-28",
 "error": ""
 },
 "PsyArXiv": {
-"last_ok": "2026-12-27",
+"last_ok": "2026-12-28",
 "error": ""
 },
 "OpenAlex": {
-"last_ok": "2026-12-27",
+"last_ok": "2026-12-28",
 "error": ""
 }
 },
 "pdf_keep": 120,
 "papers": [
+{
+"title": "Analysis of the Characteristics of Domestic and International Compound Disasters Using LLM-Based Text Mining",
+"abstract": "As physical, social, and functional urban systems become increasingly interconnected and interdependent, the risk of compound disasters, in which one disaster triggers or spreads to another, is increasing. Because compound disasters amplify damage through interactions among disaster types, conventional disaster management systems, which focus on individual disasters, have limitations. Therefore, identifying the relationships among disaster types, as well as the major types and characteristics of compound disasters, is essential for proactive management. Accordingly, this study analyzes the types and characteristics of compound disasters using large language model (LLM)-based text mining to identify research trends and propose future directions for compound disaster management in Korea. To this end, domestic and international academic papers and domestic news articles published between 2015 and 2025 are collected and analyzed through disaster-type-specific keyword extraction, co-occurrence frequency analysis, and network analysis. In particular, to address the limitation of word co-occurrence analysis, which assumes that disaster types mentioned in the same document are related, an LLM is used to identify documents that discuss actual compound disasters and extract linked disaster combinations, along with information on whether the relationships are cascading or concurrent. These results are then integrated with network analysis and latent Dirichlet allocation (LDA) topic modeling to classify the major types and characteristics of compound disasters. In addition, comparative analyses by year and between academic papers and news articles are conducted to examine changes in major research topics and areas of interest, as well as the characteristics of the linkages among disaster types. This study contributes to a comprehensive understanding of the type-specific characteristics of compound disasters and the interrelationships among them through context-based analysis. Its findings can provide basic data for proactive risk management, the development of integrated response systems, and the identification of future research directions by highlighting potential risk factors and the possibility of cascading spread.",
+"authors": [
+"Heeseon Park",
+"Soyoon Kim",
+"Eunbi Park",
+"Jihyun Lee",
+"Dong Keun Yoon"
+],
+"date": "2026-12-28",
+"url": "https://doi.org/10.9798/kosham.2026.26.6.95",
+"doi": "10.9798/kosham.2026.26.6.95",
+"kind": "published",
+"pdf_url": "",
+"license": "",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Korean Society of Hazard Mitigation",
+"url": "https://doi.org/10.9798/kosham.2026.26.6.95"
+}
+],
+"score": 7.5,
+"methods": [
+"Topic models",
+"Content and discourse"
+],
+"fields": [
+"Media and platforms"
+],
+"hits": {
+"Topic models": [
+"LDA",
+"latent Dirichlet allocation",
+"topic modeling"
+],
+"Content and discourse": [
+"Text Mining",
+"text mining"
+]
+},
+"first_seen": "2026-12-28",
+"id": "b0998d6df1fdc498",
+"pdf": ""
+},
+{
+"title": "Mapping urban disaster resilience research (2002-2025): Bibliometric analysis and LDA topic modeling",
+"abstract": "This study maps urban disaster resilience scholarship by combining bibliometric analysis with Latent Dirichlet Allocation (LDA) topic modeling. The corpus includes 3,069 English-language articles and reviews indexed in the Web of Science Core Collection (2002-2025). Publication indicators, co-citation networks, and author keyword co-occurrence were examined alongside probabilistic document-level topic distributions. Models with K = 2-15 topics were assessed using Cv and UMass coherence and log-perplexity; K = 9 was selected primarily on Cv coherence. The analyses yielded three co-citation clusters, five keyword clusters, and nine LDA topics. Dominant-topic shares were highest for climate adaptation and governance (26.85%), disaster management and recovery (15.84%), and crisis management and COVID-19 (11.89%); social resilience and disadvantaged groups accounted for 10.04%. The combined approach distinguishes intellectual foundations, explicit conceptual links, and latent themes, without treating convergence between methods as independent validation. The study provides researchers and local decision-makers with a structured reference framework for future empirical and policy-oriented inquiries.",
+"authors": [
+"Fırat Harun YILMAZ"
+],
+"date": "2026-12-28",
+"url": "https://doi.org/10.30783/nevsosbilen.1927899",
+"doi": "10.30783/nevsosbilen.1927899",
+"kind": "published",
+"pdf_url": "",
+"license": "",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Nevşehir Hacı Bektaş Veli Üniversitesi SBE Dergisi",
+"url": "https://doi.org/10.30783/nevsosbilen.1927899"
+}
+],
+"score": 7.0,
+"methods": [
+"Topic models"
+],
+"fields": [
+"Law and policy",
+"Health and climate"
+],
+"hits": {
+"Topic models": [
+"LDA",
+"Latent Dirichlet Allocation",
+"topic modeling"
+]
+},
+"first_seen": "2026-12-28",
+"id": "a909e0749caf9436",
+"pdf": ""
+},
+{
+"title": "The Role of X (Twitter) Sentiment in the Analysis of Housing Prices in Turkey",
+"abstract": "The housing market is a key indicator of economic stability and individuals’ financial conditions. Understanding house price dynamics is essential for both individuals and policymakers. While traditional economic indicators are widely used, social media platforms provide emerging data sources. This study explores the relationship between social media sentiment on X (Twitter) and house prices. Sentiment analysis was conducted on 57,646 Turkish tweets, revealing 65.21% neutral, 27.07% negative, and 7.72% positive sentiments. Unlike many studies that overlook neutral sentiments, this research comprehensively incorporates them, offering a novel perspective. The findings indicate that sentiment analysis derived from social media contributes to understanding housing market dynamics and serves as a complementary tool to traditional economic analysis. However, the predominance of neutral sentiment suggests that despite rising house prices, individuals exhibit limited emotional reactions. This implies a lack of significant interaction between the Housing Price Index and user discussions on X, indicating that social media sentiment does not strongly reflect changes in the housing market. By integrating social media data with conventional economic methods, this study provides a new approach to assessing market trends.",
+"authors": [
+"Hidayet Duzcu",
+"Rüstem YANAR"
+],
+"date": "2026-12-28",
+"url": "https://doi.org/10.30711/utead.1914874",
+"doi": "10.30711/utead.1914874",
+"kind": "published",
+"pdf_url": "",
+"license": "",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Uluslararası Ticaret ve Ekonomi Araştırmaları Dergisi",
+"url": "https://doi.org/10.30711/utead.1914874"
+}
+],
+"score": 6.0,
+"methods": [
+"Sentiment and stance"
+],
+"fields": [
+"Media and platforms",
+"Law and policy"
+],
+"hits": {
+"Sentiment and stance": [
+"Sentiment analysis",
+"sentiment analysis"
+]
+},
+"first_seen": "2026-12-28",
+"id": "d2ac7295798f9790",
+"pdf": ""
+},
+{
+"title": "Altered States: Enhanced Potential? A Qualitative Content Analysis of Reddit Accounts of LSD and Psilocybin Mushroom Use During Sport and Exercise",
+"abstract": "The present study examined how Reddit users described their experiences with lysergic acid diethylamide (LSD) or psilocybin mushrooms during sport and exercise, whether they reported changes in performance and how they evaluated those changes. Searches of r/LSD and r/shrooms using four sport- and exercise-related terms yielded 504 thread records for screening. Of these, 91 contained 473 eligible first-person accounts. For the inductive content analysis, two researchers independently open-coded 21 accounts from ten threads, then met to revise their codes and develop six categories. Each of three researchers applied the categories to the accounts they extracted. Performance claims, their direction and their evidentiary basis were coded separately. Affective, social and spiritual experiences appeared in 288 of 473 accounts. Energy and exertion appeared in 86 of 149 accounts containing a performance claim and in 52 of 324 without one. Of the 149 accounts that addressed performance, 120 described improvement, 15 impairment, six mixed outcomes, five no change and three an unclear direction. Of the 120 accounts describing improvement, 95 relied on subjective perception alone and 25 included a self-reported performance metric. Fifteen of the 120 also described a risk, precaution or adverse experience. Most accounts did not evaluate performance. When users did evaluate performance, they usually reported improvement. Self-selection and the absence of independently verified outcomes limit conclusions to what users described in these two communities.",
+"authors": [
+"Zane Qarni",
+"Eden Lyons",
+"Elizaveta Zaslavskaya",
+"Jérémie Richard"
+],
+"date": "2026-12-28",
+"url": "https://doi.org/10.31234/osf.io/txgq2_v3",
+"doi": "10.31234/osf.io/txgq2",
+"kind": "preprint",
+"pdf_url": "https://osf.io/txgq2_v3/download",
+"license": "https://creativecommons.org/licenses/by/4.0/legalcode",
+"versions": [
+{
+"source": "PsyArXiv",
+"venue": "PsyArXiv",
+"url": "https://doi.org/10.31234/osf.io/txgq2_v3"
+}
+],
+"score": 4.5,
+"methods": [
+"Content and discourse"
+],
+"fields": [
+"Media and platforms"
+],
+"hits": {
+"Content and discourse": [
+"Content Analysis",
+"content analysis"
+]
+},
+"first_seen": "2026-12-28",
+"id": "20b356ebc3d02788",
+"pdf": "",
+"pdf_tries": 1
+},
+{
+"title": "IMPLICIT INFLUENCES OF EDUCATIONAL MARKETING IN TURKIYE",
+"abstract": "Purpose – The study investigates how educational marketing communications shape the decisions of students, families, and educators in Türkiye, where the number of universities grew from 76 in 2000 to over 200 by 2020. It asks to what extent marketing informs these stakeholders and to what extent it implicitly influences their preferences. Methodology – Drawing on the extended marketing mix (7Ps) and embodied cognition theory, the study combines a review of the educational marketing literature with online surveys of students (n = 412), families (n = 287), and educators (n = 198). The study used correlation analysis, multiple regression, and lexicon-based sentiment analysis of open-ended responses to assess how marketing channels, financial considerations, cultural values, and emotional appeals shape educational choices. Findings – Social media engagement, scholarship availability, and program reputation best predicted students' enrollment preferences (adjusted R² = .72). Families emphasized affordability and institutional reputation (adjusted R² = .65), and their trust in marketing materials was strongly associated with family involvement in decision-making (r = .73). Educators valued authentic student testimonials and consistency between marketing and institutional practice (adjusted R² = .61), yet only 35% believed that marketing materials reflect institutional realities. Positive sentiment toward marketing declined from students (65%) to families (55%) and educators (35%), revealing a gap between marketing promises and institutional experience that widens with proximity to the institution. Lower-income students responded more to digital advertising, and higher-income families to campus visits. Conclusion – Marketing in Turkish higher education operates at an explicit level (digital engagement, financial incentives, program reputation) and an implicit level (cultural values, emotional resonance, embodied experience, trust). The digital-physical divide in marketing reception carries equity implications, and the public-foundation asymmetry in marketing capacity raises policy questions. Institutions that align their messages with their actual offerings are more likely to build lasting stakeholder trust. Keywords: Educational marketing, higher education, decision-making, implicit influences, embodied cognition",
+"authors": [
+"Ali Levent Kurtoğlu"
+],
+"date": "2026-12-27",
+"url": "https://doi.org/10.17261/pressacademia.2026.2081",
+"doi": "10.17261/pressacademia.2026.2081",
+"kind": "published",
+"pdf_url": "",
+"license": "cc-by",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "",
+"url": "https://doi.org/10.17261/pressacademia.2026.2081"
+}
+],
+"score": 7.5,
+"methods": [
+"Sentiment and stance"
+],
+"fields": [
+"Media and platforms",
+"Education",
+"Society and culture"
+],
+"hits": {
+"Sentiment and stance": [
+"sentiment analysis"
+]
+},
+"first_seen": "2026-12-28",
+"id": "b71565977a9ac062",
+"pdf": ""
+},
+{
+"title": "Unveiling Pre-Release Audience Expectations: Sentiment Analysis of YouTube Comments on Kuasa Gelap: Perjanjian Darah Using IndoBERT",
+"abstract": "The adoption of Premium Large Format (PLF) technologies such as IMAX by Indonesian horror films has sparked polarized public discourse regarding whether box-office anticipation is driven by technological novelty or established narrative familiarity. This study investigates public sentiment toward the Indonesian Catholic-exorcism horror sequel Kuasa Gelap 2: Perjanjian Darah by examining the interplay between content familiarity (brand extension) and technological awareness of its IMAX release. A corpus of 922 audience comments was collected from four purposively selected YouTube promotional videos. Following text preprocessing—comprising case folding, noise removal, tokenization, stopword filtering, and stemming—and Class Weight Adjustment to mitigate class imbalance, the Indonesian Bidirectional Encoder Representations from Transformers (IndoBERT) model was fine-tuned across varying learning rates (2x10-5 and 5x10-5) and batch sizes (16 and 32) over 10 epochs. Thematic lexical mapping was further conducted via Word Cloud and term-frequency analysis. The fine-tuned IndoBERT model (learning rate 5x10-5, batch size 16) achieved superior classification performance with 96.7% accuracy, 1.000 precision, 0.952 recall, and an F1-score of 0.960, outperforming the baseline model (91.2% accuracy). Lexical analysis reveals that positive sentiment is primarily anchored in cast continuity, brand familiarity, and benchmarking against classic Western exorcism cinema rather than organic enthusiasm for IMAX technology. Conversely, neutral discourse centers on interfaith comparisons, while negative sentiment reflects concerns over visceral gore tropes, critiques of shallow depth-of-field cinematography (bokeh) unsuited for large-format screens, and automated spam interference. Conclusion: Pre-release audience enthusiasm for domestic IMAX releases relies predominantly on intellectual property familiarity and narrative differentiation rather than format branding alone, underscoring the need for demonstrable audiovisual quality in marketing local PLF films.",
+"authors": [
+"Panji Nandiasa Ananda Mukadis",
+"Bhustomy Hakim",
+"Munawaroh Zainal"
+],
+"date": "2026-12-27",
+"url": "https://doi.org/10.55681/jige.v7i4.7505",
+"doi": "10.55681/jige.v7i4.7505",
+"kind": "published",
+"pdf_url": "https://ejournal.nusantaraglobal.ac.id/index.php/jige/article/download/7505/5601",
+"license": "cc-by-sa",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Jurnal Ilmiah Global Education",
+"url": "https://doi.org/10.55681/jige.v7i4.7505"
+}
+],
+"score": 7.0,
+"methods": [
+"Sentiment and stance"
+],
+"fields": [
+"Media and platforms",
+"Society and culture"
+],
+"hits": {
+"Sentiment and stance": [
+"Sentiment Analysis"
+]
+},
+"first_seen": "2026-12-28",
+"id": "2bd1265223ba6b96",
+"pdf": "",
+"pdf_tries": 1
+},
+{
+"title": "Digital Innovation and the Circular Economy: Knowledge-Based Pathways and Macroeconomic Insights from a Systematic Review",
+"abstract": "Digital innovation has become a central driver of economic transformation in circular economy (CE) transitions, yet its macroeconomic consequences remain conceptually fragmented across existing studies. This study aims to synthesize how digital innovation operates as a knowledge-based pathway shaping macroeconomic dynamics within CE systems. Adopting the Reporting Standards for Systematic Evidence Syntheses (ROSES) protocol, a systematic literature review and bibliometric analysis were conducted on 138 peer-reviewed journal articles published between 2010 and 2024 and indexed in Scopus and Web of Science, supported by Latent Dirichlet Allocation (LDA) topic modeling and thematic synthesis. The findings reveal a sharp expansion in scholarly output between 2018 and 2022 and identify four dominant knowledge clusters: sustainable development and innovation, technological innovation and economic growth, green growth and public policy, and Industry 4.0–enabled circular economy models. Moreover, technologies such as artificial intelligence, the Internet of Things, and blockchain act not merely as efficiency tools, but as enablers of knowledge diffusion, institutional learning, and systemic economic reconfiguration, although macroeconomic impacts on employment structures, trade balances, and income distribution remain unevenly theorized. Theoretically, this review advances a knowledge-economy framework linking digital–circular synergies to structural economic transformation, while practically highlighting that policymakers must prioritize institutional learning, digital skill formation, and adaptive knowledge governance alongside technological incentives. The originality of this work lies in reframing fragmented technological-environmental literature into an integrated knowledge-driven macroeconomic synthesis.",
+"authors": [
+"Andi Jam’an",
+"Ismail Rasulong",
+"Asdar",
+"Andi Hakib"
+],
+"date": "2026-12-27",
+"url": "https://doi.org/10.65246/iecone.v41.880",
+"doi": "10.65246/iecone.v41.880",
+"kind": "published",
+"pdf_url": "",
+"license": "cc-by-nc-nd",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "IECON",
+"url": "https://doi.org/10.65246/iecone.v41.880"
+}
+],
+"score": 4.5,
+"methods": [
+"Topic models"
+],
+"fields": [
+"Law and policy"
+],
+"hits": {
+"Topic models": [
+"LDA",
+"Latent Dirichlet Allocation",
+"topic modeling"
+]
+},
+"first_seen": "2026-12-28",
+"id": "a0569809c8a5b607",
+"pdf": ""
+},
 {
 "title": "Frugal intelligence for industry 5.0: human-in-the-loop decision support for SME circular supply chains",
 "abstract": "The transition from Industry 4.0 to Industry 5.0 emphasizes human-centric, sustainable production, yet resource-constrained small and medium enterprises (SMEs) remain largely excluded from circular economy transitions, and whether the research intended to guide them is coherent or fragmented has not been established. This systematic literature review examines the intersection of Human-in-the-Loop intelligent decision support systems, frugal innovation, and circular supply chain optimization in SME contexts. Analyzing 170 peer-reviewed documents retrieved from Scopus on 14 January 2026 with Structural Topic Modeling and critical thematic analysis, the study identifies three dominant themes: Human-Centric Collaborative Intelligence (35.3%), Frugal Digitalization and Entrepreneurial Bricolage (49.4%), and Synergistic Digital-Circular Supply Chain Optimization (15.3%). The themes rarely co-occur only eight documents (4.7%) assign at least 0.2 of their topic weight to all three, and the thematic synthesis identified no study integrating all three domains, constituting a “triple integration gap.” Circular supply chain research is 3.2-fold underrepresented relative to frugal digitalization, while human-centric research remains disconnected from resource constraints and circular applications. In response, the study develops the Frugal Intelligence framework, built on four principles: Accessibility Superseding Sophistication, Verification Sufficiency Over Perfection, Integrated Affordability Analysis, and Human-Technology Collaboration as Design Foundation. Implemented through a four-stage capability pathway (Foundational Digitization, Guided Decision Support, Collaborative Optimization, Adaptive Integration), the framework offers actionable guidance for SMEs seeking affordable, human-centric circular supply chain implementation aligned with Industry 5.0. The review is bounded to Scopus-indexed, English-language, peer-reviewed publications.",
@@ -74,7 +352,7 @@
 "first_seen": "2026-12-27",
 "id": "f9c271b11eeb10b8",
 "pdf": "",
-"pdf_tries": 1
+"pdf_tries": 2
 },
 {
 "title": "Navigating Convolutions and Ethical Imperatives in AI-Driven Cross-Border Customer Communications",
@@ -339,6 +617,46 @@
 },
 "first_seen": "2026-12-27",
 "id": "72e17bb244a39ba0",
+"pdf": ""
+},
+{
+"title": "From Latent Topics to Territorial Priorities: Integrating Topic Modeling and Spatial Multi-Criteria Evidence in Energy Governance Research",
+"abstract": "Where renewable capacity is built is decided by spatial multi-criteria planning, yet planners cannot easily check whether the criteria they weight are supported by energy governance research. This article couples the two evidence systems and operates the coupling as a cycle that moves from a broad to a specific mapping without restarting. In the broad mapping, Latent Dirichlet Allocation on 372 Scopus and Web of Science articles (2014–2025) yields 30 topics. These are coded, through a versioned topic–criterion matrix and an operational codebook, against the criteria of a published geographic information system-based multi-criteria decision analysis (GIS-MCDA) framework for Colombian renewable siting, and a prevalence-weighted knowledge coverage index Kc is tested against null models. Institutional governance and technical viability are covered above chance. Armed conflict (Kc = 0.000) and collective territorial rights and prior consultation (Kc = 0.078, z = −2.18) fall below their nulls, under coding perturbation, a mechanical coder and re-estimation on an open corpus. These gaps then direct a small, artificial intelligence (AI)-assisted specific mapping on OpenAlex, restricted to high-rigour journals and recorded in a ledger: added documents raise coverage only marginally, and the literature on energy conflicts and consultation is found outside the energy-governance field. Returned to the territory, the gaps coincide with the conditions recorded around La Guajira’s stalled wind pipeline and the armed-conflict settings of hydrocarbon and geothermal departments, a contextual reading rather than a causal claim. The framework is designed for planning systems with an explicit criteria set.",
+"authors": [
+"Víctor Olivero-Ortíz",
+"Carlos Robles-Algarín",
+"John Alexander Taborda",
+"Javier de la Hoz-M",
+"Laura Chia Pinto"
+],
+"date": "2026-12-25",
+"url": "https://doi.org/10.3390/en0004658893",
+"doi": "10.3390/en0004658893",
+"kind": "published",
+"pdf_url": "",
+"license": "cc-by",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Energies",
+"url": "https://doi.org/10.3390/en0004658893"
+}
+],
+"score": 5.5,
+"methods": [
+"Topic models"
+],
+"fields": [
+"Law and policy"
+],
+"hits": {
+"Topic models": [
+"Latent Dirichlet Allocation",
+"Topic Modeling"
+]
+},
+"first_seen": "2026-12-28",
+"id": "f3bfe067b3e04305",
 "pdf": ""
 },
 {
@@ -2002,6 +2320,46 @@
 },
 "first_seen": "2026-12-23",
 "id": "f46d58b7aa1b91ca",
+"pdf": ""
+},
+{
+"title": "Lexical Innovation in the Age of Artificial Intelligence: How Technology Is Reshaping the English and German Lexicon",
+"abstract": "Artificial intelligence (AI) has become a significant force in contemporary language development, influencing not only the ways in which people communicate but also the vocabulary through which emerging technological, social, and cultural realities are conceptualized. This article examines the impact of artificial intelligence on the English lexicon, focusing on the emergence of AI-related neologisms, semantic change, word-formation processes, lexical borrowing, abbreviation, compounding, and the diffusion of technological vocabulary into general English and German. The study adopts a qualitative corpus-oriented approach combining lexical analysis, semantic analysis, and examination of contemporary digital and lexicographic evidence. Particular attention is given to terms such as generative AI, prompt engineering, prompt engineer, chatbot, large language model, deepfake, AI-generated, machine learning, and hallucination, as well as to older lexical items that have acquired new meanings in AI-related discourse. The analysis demonstrates that AI contributes to lexical innovation in two interconnected ways: it generates terminology for new technological concepts and simultaneously transforms existing vocabulary through semantic extension and metaphorical reinterpretation. The study further argues that social media, digital communication, and AI-generated content accelerate the circulation and normalization of emerging lexical items. Recent evidence from the Oxford English Dictionary demonstrates the growing importance of digital platforms as sources of lexical evidence, while contemporary research shows that generative AI is increasingly functioning as both an object of linguistic description and a participant in language practices. The findings suggest that AI is not merely expanding the English vocabulary but is transforming the mechanisms through which lexical innovation occurs, spreads, and becomes institutionalized.",
+"authors": [
+"Javid Babayev",
+"Nigar Bashirova",
+"Lala Asadova",
+"Mulayim Baghirova",
+"Ulduz Aslanova"
+],
+"date": "2026-12-22",
+"url": "https://doi.org/10.36719/2663-4619/132/65-84",
+"doi": "10.36719/2663-4619/132/65-84",
+"kind": "published",
+"pdf_url": "https://doi.org/10.36719/2663-4619/132/65-84",
+"license": "",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "SCIENTIFIC WORK",
+"url": "https://doi.org/10.36719/2663-4619/132/65-84"
+}
+],
+"score": 6.0,
+"methods": [
+"Embeddings and meaning"
+],
+"fields": [
+"Media and platforms",
+"Society and culture"
+],
+"hits": {
+"Embeddings and meaning": [
+"semantic change"
+]
+},
+"first_seen": "2026-12-28",
+"id": "d401af5597bdd493",
 "pdf": ""
 },
 {
@@ -14984,6 +15342,33 @@
 "pdf": ""
 },
 {
+"title": "Stemmatics",
+"abstract": "Lecture 9 for the Text as Data course at UAntwerpen",
+"authors": [
+"Joey McCollum"
+],
+"date": "2026-12-03",
+"url": "https://lirias.kuleuven.be/handle/20.500.12942/798600",
+"doi": "",
+"kind": "published",
+"pdf_url": "https://lirias.kuleuven.be/retrieve/cb1f8184-f8b2-4045-8d53-aec14303217a",
+"license": "other-oa",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Lirias (KU Leuven)",
+"url": "https://lirias.kuleuven.be/handle/20.500.12942/798600"
+}
+],
+"score": 4.0,
+"methods": [],
+"fields": [],
+"hits": {},
+"first_seen": "2026-12-28",
+"id": "4292d3c822d08e38",
+"pdf": ""
+},
+{
 "title": "Extracting Child Maltreatment Features from Australian Child Protection Intake Reports: A Computational Text Analysis Study (Preprint)",
 "abstract": "BACKGROUND Child protection intake reports document notifications containing details of notifier’s concerns, person(s) involved and other detailed relevant information. Although child protection intake reports contain valuable information, their use in statistical reporting is limited by the difficulty of extracting structured information from free-text unstructured data. OBJECTIVE This study aimed to evaluate the technical feasibility of employing a computational text-analysis framework for extracting child maltreatment information from these highly sensitive data sources. METHODS 10,100 South Australian Department for Child Protection (DCP) intake reports were used in this study: 100 redacted reports were manually annotated by domain experts for 13 out of 14 features (age, sex, gender, Aboriginal and Torres Strait Islander status, special health care needs or disabilities, mental, behavioural or neurodevelopmental (MBN) disorders, suicidality, substance use, physical, emotional and sexual abuse acts, and mentions of neglect and injuries), with family household composition being the only non-annotated feature. Aboriginal Torres Strait Islander status was examined solely to verify exclusion following ethics compliance. These annotations were used to develop an annotation guide to be used as a reference for an additional 300 (out of 10,000) randomly selected reports which were used as development (n=100), validation (n=100), and evaluation (n=100) sets for the text mining methods. Subsequently, 10,000 reports were text mined on-site. The text mining pipeline incorporated three rule-based approaches: regular expressions, rule-based with subject-feature linkage, and dictionary-based with regular expressions. RESULTS Our evaluation showed promising performance for all three approaches (F1-Score>0.87) across all features. ‘Physical abuse acts’ and ‘injury mentions’ had the best F1-Scores with 0.936 and 0.950. Text mining 10,000 reports identified 39.6% (n=3,961) of reports containing at least one MBN disorder mention, including 14.8% (n=1,480) linked to children and 13.1% (n=1,307) linked to alleged perpetrators. CONCLUSIONS The results demonstrate that it is feasible to use rule-based approaches to child protection intake reports to extract information previously not available in structured format for research and reporting purposes. To our knowledge, this is the first Australian study to demonstrate the technical feasibility of computational text analysis on sensitive child protection data. Further research is needed to refine the methods and assess their application in practice; findings should be interpreted with caution.",
 "authors": [
@@ -18209,6 +18594,41 @@
 ]
 },
 "first_seen": "2026-12-27",
+"id": "af333b9b5826f9b1",
+"pdf": ""
+},
+{
+"title": "From anatomy to affection: the historical semantics of the Turkic lexeme baɣїr “liver”",
+"abstract": "This article examines the historical semantics of the Turkic lexical family represented by Old Turkic “baɣїr”, Kazakh “bawyr”, Tatar “bavır”, Tuvan “baar”, Khakas “paar”, and cognate forms. It explores how anatomical reference intersects with the linguistic conceptualisation of kinship, affection, compassion, and emotional distress across geographically dispersed Turkic speech communities. The central objective is to reconstruct the relationships among these meanings while distinguishing historically attested semantic developments from analytically plausible interpretations and later cultural reinterpretations. The study reanalyses a previously assembled comparative dataset comprising historical lexicographic attestations, literary passages, contemporary dictionary entries, phraseological units, and proverbs. Its sources encompass Old Uyghur materials, Dīwān Luġāt at-Turk, Kutadgu Bilig, Kipchak lexicography, Old Anatolian Turkish, and selected modern Turkic languages. The methodological framework integrates historical-comparative linguistics, contextual lexicalsemantic analysis, conceptual metaphor and metonymy theory, and a cultural-linguistic account of shared conceptualisations. Particular attention is paid to evidential status: dictionary definitions, contextual meanings, conventionalised figurative expressions, and interpretive reconstructions are evaluated separately. Correspondences between written forms support lexical comparison but are not presented as a comprehensive demonstration of regular phonological developments. The analysis identifies a recurrent polysemous network linking ‘liver’, ‘inner body’, ‘chest/bosom’, ‘emotional interiority’, ‘affection’ and ‘kinship’. Within this network, bodily interiority and physical proximityprovide recurrent motivations for expressions of attachment, protection, adoption, and familial belonging. Metonymic associations between an internal organ and emotional experience interact withmetaphorical mappings through which burning, hardness, and bodily pain articulate suffering and emotional disposition. Historical derivatives glossed as ‘compassionate’ establish that affective meanings are attested in earlier linguistic periods and cannot be treated as exclusively modern innovations. Nevertheless, the available evidence does not warrant arranging all meanings into a single, universallyapplicable sequence of semantic change. Cross-linguistic comparison also reveals substantial asymmetry in the distribution and conventionalisation of individual senses. In contemporary standard Turkish, “bağır” primarily denotes the chest, bosom, or figurative interior, whereas “ciğer” and “karaciğer” conventionally express the anatomical meaning ‘liver’. Such differences demonstrate that cognate vocabulary can preserve shared semantic associations while undergoing divergent lexical specialisation. The article argues that this lexical family constitutes a significant and internally differentiated component of shared Turkic linguistic and cultural heritage. Its contribution lies in connecting diachronic lexical evidence with embodied and culturally mediated meaning construction without conflating semantic recurrence with uninterrupted ritual transmission or exclusive ethnic ownership. By distinguishing lexical inheritance, documented semantic extension, and cultural reinterpretation, the study establishes a transparent analytical framework for future corpus-based investigation of semantic chronology, phraseological conventionalisation, and regional variation. It thereby clarifies both the explanatory value and the evidential limits of using organ vocabulary to investigate the historical articulation of emotion, intimacy, and social relatedness.",
+"authors": [
+"З. Отузбай"
+],
+"date": "2026-12-01",
+"url": "https://doaj.org/article/4f29f6ea56a1462d9d6f47d31b630e25",
+"doi": "",
+"kind": "published",
+"pdf_url": "",
+"license": "cc-by-nc",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Turkic Studies Journal",
+"url": "https://doaj.org/article/4f29f6ea56a1462d9d6f47d31b630e25"
+}
+],
+"score": 4.5,
+"methods": [
+"Embeddings and meaning"
+],
+"fields": [
+"Society and culture"
+],
+"hits": {
+"Embeddings and meaning": [
+"semantic change"
+]
+},
+"first_seen": "2026-12-28",
 "id": "af333b9b5826f9b1",
 "pdf": ""
 },
