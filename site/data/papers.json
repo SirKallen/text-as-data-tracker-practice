@@ -1,6 +1,6 @@
 {
 "title": "Text as Data Tracker",
-"updated": "2026-12-29T18:56:11+00:00",
+"updated": "2026-12-30T18:33:07+00:00",
 "methods": [
 "Topic models",
 "Sentiment and stance",
@@ -20,24 +20,889 @@
 ],
 "sources": {
 "arXiv": {
-"last_ok": "2026-12-29",
+"last_ok": "2026-12-30",
 "error": ""
 },
 "SocArXiv": {
-"last_ok": "2026-12-29",
+"last_ok": "2026-12-30",
 "error": ""
 },
 "PsyArXiv": {
-"last_ok": "2026-12-29",
+"last_ok": "2026-12-30",
 "error": ""
 },
 "OpenAlex": {
-"last_ok": "2026-12-29",
+"last_ok": "2026-12-30",
 "error": ""
 }
 },
 "pdf_keep": 120,
 "papers": [
+{
+"title": "Large Language Model-Based Literary Analysis of Meena Kandasamy’s Fiction for Emotional Intelligence and Digital Learning Applications",
+"abstract": "LLMs have been shown to be very promising tools for computational text analysis but still lack the ability to perform such tasks for emotionally driven literary stories and especially to incorporate Emotional Intelligence (EI) to make the objective interpretation of literature. The present research is dedicated to the development of a computational framework based on LLMs to analyze Meena Kandasamy's When I Hit You and The Gypsy Goddess through transformer-based contextual embeddings, semantic representation learning, emotion-driven feature extraction, and EI classification. The literary corpus was prepared via text normalization, tokenization, and contextual embedding using BERT-base models, which enabled the capture of long-range semantic dependencies and implicitly expressed emotions in the text. The extracted contextual features were classified into five dimensions of EI, i.e., self-awareness, self-regulation, motivation, empathy, and social awareness, allowing for explainable literary interpretation. The experimental evaluation demonstrated that the accuracy of emotion classification was 96.8%, while precision, recall, and F1-score were 96.1%, 96.4%, and 96.2%, respectively, outperforming traditional TF-IDF, Word2Vec, and BiLSTM literary analysis techniques. The semantic similarity scores varied between 0.91 and 0.96, which indicates high contextual consistency in analyzing relationships between the plot elements and psychological aspects. Further, emotional distribution results indicated that trauma (34%), resilience (22%), anger (18%), empathy (15%), and hope (11%) were the top emotions that were identified by the model, indicating the emotional development sequence of the chosen books. Moreover, the ablation study showed that the proposed models contributed to self-attention, emotion-aware feature extraction, and EI classification. The novel approach has made a valuable contribution to digital humanities, intelligent literary education, and future applications in AI-based emotionally intelligent literary analysis.",
+"authors": [
+"Sabitha Kuriakose",
+"D. Lourdhu Mary"
+],
+"date": "2026-12-30",
+"url": "https://doi.org/10.58346/jowua.2026.i4.336",
+"doi": "10.58346/jowua.2026.i4.336",
+"kind": "published",
+"pdf_url": "https://doi.org/10.58346/jowua.2026.i4.336",
+"license": "",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
+"url": "https://doi.org/10.58346/jowua.2026.i4.336"
+}
+],
+"score": 12.5,
+"methods": [
+"Sentiment and stance",
+"Embeddings and meaning",
+"Content and discourse"
+],
+"fields": [
+"Law and policy"
+],
+"hits": {
+"Sentiment and stance": [
+"emotion classification"
+],
+"Embeddings and meaning": [
+"Word2Vec",
+"contextual embedding",
+"contextual embeddings",
+"semantic similarity"
+],
+"Content and discourse": [
+"text analysis"
+]
+},
+"first_seen": "2026-12-30",
+"id": "90087926cbacd5f7",
+"pdf": ""
+},
+{
+"title": "Analyzing the cultural landscape of Chinese art districts through online social media: a text mining and theoretical interpretation using user-generated content",
+"abstract": "The study examines three Chinese art districts, namely Beijing 798, Hangzhou Xiangshan Art Commune, and Jingdezhen Taoxichuan, using 28,661 social media posts. By integrating semantic networks, irony-aware sentiment analysis, and LDA (Latent Dirichlet Allocation) modeling. The results show that 40% of respondents were neutral about Hangzhou’s new spaces, 63.8% were supportive of Jingdezhen’s historical revitalization, and 31.2% were against Beijing 798’s over-commercialization. A dynamic equilibrium theory is proposed to balance growth and heritage by advancing Lefebvre’s spatial triad. In terms of methodology, combining cultural theory with digital humanities technologies is likely to provide insights into digital-era participatory placemaking and urban redevelopment.",
+"authors": [
+"Hao Dong"
+],
+"date": "2026-12-30",
+"url": "https://doi.org/10.1057/s41599-026-09316-z",
+"doi": "10.1057/s41599-026-09316-z",
+"kind": "published",
+"pdf_url": "https://www.nature.com/articles/s41599-026-09316-z_reference.pdf",
+"license": "cc-by-nc-nd",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Humanities and Social Sciences Communications",
+"url": "https://doi.org/10.1057/s41599-026-09316-z"
+}
+],
+"score": 11.0,
+"methods": [
+"Topic models",
+"Sentiment and stance",
+"Content and discourse"
+],
+"fields": [
+"Media and platforms",
+"Society and culture"
+],
+"hits": {
+"Topic models": [
+"LDA",
+"Latent Dirichlet Allocation"
+],
+"Sentiment and stance": [
+"sentiment analysis"
+],
+"Content and discourse": [
+"text mining"
+]
+},
+"first_seen": "2026-12-30",
+"id": "9f5e066a2000b7da",
+"pdf": "pdfs/9f5e066a2000b7da.pdf",
+"pdf_tries": 0
+},
+{
+"title": "Fintech and Financial Inclusion: An Integrated Machine Learning and Bibliometric Review and Future Research Agenda",
+"abstract": "This study presents a systematic review of fintech and financial inclusion for 2015–2025 using an integrated bibliometric–machine-learning framework. We compile a Scopus dataset of 971 documents and apply quantitative bibliometric mapping alongside Structural Topic Modeling (STM). The publication and citation activity exhibits exponential growth (~32% annually). The STM identifies five latent thematic clusters—Digital Finance & Inclusion, Mobile Money (Emerging Markets), P2P Lending & Alternative Credit, Blockchain/Crypto Finance, and Central Bank Digital Currencies—spanning established topics (digital payments, mobile banking, P2P lending) and newer areas (blockchain, CBDCs, pandemic-related fintech). The hybrid STM–bibliometric approach provides both a macroscopic map of the field and a nuanced reading of content dynamics. The evidence indicates a persistent emphasis on digital-inclusion themes alongside growing attention to crypto and CBDC innovation, mirroring technological and policy shifts. We conclude with a knowledge-based agenda for research and policy that prioritizes access quality, fairness, and systemic stability to support inclusive, responsible, and resilient financial innovation.",
+"authors": [
+"Sobia Arooj",
+"Faryal Fida"
+],
+"date": "2026-12-30",
+"url": "https://doi.org/10.65072/jeid.v1i1.5",
+"doi": "10.65072/jeid.v1i1.5",
+"kind": "published",
+"pdf_url": "https://globalscientifichub.com/index.php/JEID/article/download/65/26",
+"license": "cc-by",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "",
+"url": "https://doi.org/10.65072/jeid.v1i1.5"
+}
+],
+"score": 10.0,
+"methods": [
+"Topic models"
+],
+"fields": [
+"Economy and work",
+"Health and climate"
+],
+"hits": {
+"Topic models": [
+"Topic Modeling"
+]
+},
+"first_seen": "2026-12-30",
+"id": "02ef27a1117bfca7",
+"pdf": "",
+"pdf_tries": 1
+},
+{
+"title": "The Application of Fintech in Banking and Finance: An Integrated Machine Learning and Bibliometric Review and Future Research Agenda",
+"abstract": "This study presents an integrated machine learning and bibliometric review of the application of financial technology (Fintech) in the banking and finance sector, covering scholarly research from 2002 to 2025. The paper uses the latest machine learning technique, Structural Topic Modelling (STM), in combination with a bibliometric review. The corpus data is extracted from the Scopus database, and the paper analyzes 1859 relevant publications to map global research trends, influential authors and institutions, and the evolution of core themes. The findings indicate a sharp growth in academic interest, particularly after 2015, driven by the increasing adoption of Fintech tools such as blockchain, mobile banking, digital currencies, and algorithmic trading. China leads in both research output and citations, followed by India, the United States, and the United Kingdom, reflecting strong regional investments in digital financial infrastructure and innovation. Key thematic areas include financial inclusion, green finance, sustainability, and central bank digital currencies, with a noticeable concentration of work in motor and basic themes, indicating both maturity and opportunity for future exploration.",
+"authors": [
+"Muhammad Ali",
+"Syeda Atiya Zainab"
+],
+"date": "2026-12-30",
+"url": "https://doi.org/10.65072/jeid.v1i1.4",
+"doi": "10.65072/jeid.v1i1.4",
+"kind": "published",
+"pdf_url": "https://globalscientifichub.com/index.php/JEID/article/download/64/25",
+"license": "cc-by",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "",
+"url": "https://doi.org/10.65072/jeid.v1i1.4"
+}
+],
+"score": 8.5,
+"methods": [
+"Topic models"
+],
+"fields": [
+"Economy and work"
+],
+"hits": {
+"Topic models": [
+"Topic Modelling"
+]
+},
+"first_seen": "2026-12-30",
+"id": "fadcf5c5eeccb86d",
+"pdf": "pdfs/fadcf5c5eeccb86d.pdf",
+"pdf_tries": 0
+},
+{
+"title": "Gen Z’s digital activism: youth-led protests and political crises in Asia",
+"abstract": "This study examines the role of Generation Z (Gen Z) in shaping political crises and social protests across 20 Asian countries between 2019 and 2025, with a focus on the dynamics of digital activism. Through qualitative content and sentiment analysis using natural language processing (NLP) methods, this research uncovers how Gen Z mobilizes leaderless, digitally driven movements against corruption, economic inequality, and authoritarian governance. Findings reveal common cross-country patterns, including hybrid online–offline tactics, symbolic acts of resistance, and decentralized leadership structures. While social media amplifies youth voices and accelerates mobilization, it simultaneously increases vulnerability to state repression, producing divergent outcomes ranging from leadership change to reinforced authoritarian control. The discussion highlights critical implications for governance, digital rights, and youth political participation, underscoring the urgent need for inclusive policies that address both democratic engagement and socioeconomic grievances. This article contributes to the broader understanding of post-digital activism and its transformative potential in the Global South.",
+"authors": [
+"Phul Prasad Subedi",
+"Bhumiswor Sharma",
+"Abiral Sangroula"
+],
+"date": "2026-12-30",
+"url": "https://doi.org/10.1057/s41599-026-08897-z",
+"doi": "10.1057/s41599-026-08897-z",
+"kind": "published",
+"pdf_url": "https://www.nature.com/articles/s41599-026-08897-z_reference.pdf",
+"license": "cc-by-nc-nd",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Humanities and Social Sciences Communications",
+"url": "https://doi.org/10.1057/s41599-026-08897-z"
+}
+],
+"score": 8.5,
+"methods": [
+"Sentiment and stance",
+"Content and discourse"
+],
+"fields": [
+"Politics",
+"Media and platforms",
+"Law and policy",
+"Society and culture"
+],
+"hits": {
+"Sentiment and stance": [
+"sentiment analysis"
+],
+"Content and discourse": [
+"natural language processing"
+]
+},
+"first_seen": "2026-12-30",
+"id": "97f75aca1c50c64d",
+"pdf": "pdfs/97f75aca1c50c64d.pdf",
+"pdf_tries": 0
+},
+{
+"title": "Quantum-Inspired Arabic Sentiment and Text Classification Using Hybrid Classical-Quantum Models",
+"abstract": "The fast growth of Arabic digital content on social media platforms, review sites, and smart information systems calls for the development of more reliable Arabic sentiment analysis and Arabic text classification tools. Unfortunately, Arabic is still a hard low-resource language because of morphological complexity, dialect variation, lack of annotated training datasets, and contextual ambiguity. While current machine learning and transformer-based models show great results, they suffer from high resource requirements and low adaptiveness in constrained environments. This paper suggests a new hybrid classical and quantum Arabic NLP architecture combining AraBERT for Arabic contextual representation learning and quantum-inspired feature mapping with variational quantum classification. The proposed approach includes Arabic text preprocessing, quantum-inspired data augmentation, semantic feature extraction, feature optimization, quantum feature encoding, and hybrid quantum-classical decision-making. Evaluated the proposed approach on three benchmark Arabic datasets, ASTD, LABR, and ArSAS, and compare it with TF-IDF+SVM, Word2Vec+LSTM, CNN-LSTM, and AraBERT-based models. The experimental outcomes clearly illustrate that the suggested hybrid model outperforms in terms of classification with a remarkable 96.8% accuracy, 96.4% precision, 96.1% recall, 96.2% F1-score, and 0.98 AUC. When comparing the results of the suggested approach with AraBERT, the improvement in the accuracy is 2.7%. The ablation study proves the efficiency of quantum components in which quantum feature mapping leads to the accuracy increase of 94.1% to 95.7%, and the full hybrid model attains an accuracy of 96.8%. Also, the suggested framework helps to reduce the number of convergences to 22 epochs and loss to 0.043. The proposed hybrid classical-quantum framework helps to improve the performance of Arabic sentiment and text classification through a combination of transformer-based semantics understanding and quantum-enhanced features learning. It proves that there is a huge potential of quantum-inspired NLP models for Arabic intelligent information services.",
+"authors": [
+"Shatha Ali A. Hakami",
+"Hussain Otudi",
+"Abeer Ali A Hakami"
+],
+"date": "2026-12-30",
+"url": "https://doi.org/10.58346/jowua.2026.i4.326",
+"doi": "10.58346/jowua.2026.i4.326",
+"kind": "published",
+"pdf_url": "https://doi.org/10.58346/jowua.2026.i4.326",
+"license": "",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
+"url": "https://doi.org/10.58346/jowua.2026.i4.326"
+}
+],
+"score": 8.5,
+"methods": [
+"Sentiment and stance",
+"Embeddings and meaning",
+"Classification"
+],
+"fields": [
+"Media and platforms"
+],
+"hits": {
+"Sentiment and stance": [
+"sentiment analysis"
+],
+"Embeddings and meaning": [
+"Word2Vec"
+],
+"Classification": [
+"Text Classification",
+"text classification"
+]
+},
+"first_seen": "2026-12-30",
+"id": "505f9c6e9c7a8c9b",
+"pdf": ""
+},
+{
+"title": "A study of the “Breakthrough of Localized Influence” in regional sports events: agenda, emotion, and cultural identity",
+"abstract": "The rapid development of social media has profoundly transformed how cultural and sports events are disseminated, enabling regional sports events to overcome geographical constraints and attract nationwide attention--a phenomenon referred to as “breakout” (chū quān). Such events, rich in local cultural symbols, have become important vehicles for spreading regional culture and fostering local identity. This study explores the dynamics and differentiated pathways underlying this phenomenon. We collected comprehensive data on the “Jiangsu City Football League” (“Su Chao”), a phenomenal regional sports event in China, including 222,027 posts and comments from Weibo and 743,794 video titles and comments from TikTok. Using a mixed-method framework that integrates LDA (Latent Dirichlet Allocation) topic modelling, social network analysis, and sentiment analysis, we examined the agenda networks (i.e., cognitive associative structures formed by co-occurring issue attributes) constructed by official media, opinion leaders, and the public, as well as the structural associations among them. We further propose a triple linkage pathway of “agenda network construction - emotional resonance stimulation - cultural identity reinforcement”: agenda network construction provides the cognitive framework, emotional resonance injects affective energy, and cultural identity reflects deeper social outcomes; the three dimensions co-evolve. The results suggest that: (1) the agenda networks of Weibo and TikTok are oriented around different cores--Weibo focuses on “cultural honour,” while TikTok emphasizes “commercial confrontation-fusion”; (2) transmission pathways diverge across platforms--Weibo exhibits hierarchical collaboration (a top-down, orderly flow pattern from official media to opinion leaders to the public), whereas TikTok suggests competitive public reconstruction (the public’s active deconstruction and re-creation of established agenda frameworks); (3) breakout depends on the triple linkage pathway, manifesting as a gradual pathway on Weibo and a carnival-like pathway on TikTok. This study offers a new theoretical framework for understanding complex communication of regional sports events in social media ecosystems and provides practical guidance for coordinating cross-platform strategies.",
+"authors": [
+"Hanxiao Shi",
+"程秋玲",
+"Jiali Gao",
+"Huilan Jin"
+],
+"date": "2026-12-30",
+"url": "https://doi.org/10.1057/s41599-026-09256-8",
+"doi": "10.1057/s41599-026-09256-8",
+"kind": "published",
+"pdf_url": "https://www.nature.com/articles/s41599-026-09256-8_reference.pdf",
+"license": "cc-by-nc-nd",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Humanities and Social Sciences Communications",
+"url": "https://doi.org/10.1057/s41599-026-09256-8"
+}
+],
+"score": 8.0,
+"methods": [
+"Topic models",
+"Sentiment and stance"
+],
+"fields": [
+"Media and platforms",
+"Society and culture"
+],
+"hits": {
+"Topic models": [
+"LDA",
+"Latent Dirichlet Allocation",
+"topic modelling"
+],
+"Sentiment and stance": [
+"sentiment analysis"
+]
+},
+"first_seen": "2026-12-30",
+"id": "fac80549bbf8100a",
+"pdf": "pdfs/fac80549bbf8100a.pdf",
+"pdf_tries": 0
+},
+{
+"title": "Integrated Analysis of Visitors’ Behavioral Patterns and Perceptions in Wolaksan National Park: A Geotag-and YouTube-Based Study",
+"abstract": "This study comprehensively analyzes the behavioral patterns and perceptual structure of visitors to Wolaksan National Park by integrating geotagged location data and YouTube user-generated content (UGC). As a representative urban national park in Chungju, Wolaksan features a unique composite landscape combining granite formations of the Sobaek Mountains, the lakeside scenery of Chungju Lake (Cheongpung Lake), and Buddhist cultural heritage such as Deokjusa Temple and Mireukdaewonji. Despite its significance, prior research has primarily focused on ecological, geological, and cultural heritage aspects, leaving the empirical examination of visitors’ spatial behaviors and online sentiment largely unexplored. This study therefore empirically explores the digital transformation of regional studies and proposes a sustainable visitor management model aligned with Chungju City’s vision of “the era of 10 million tourists.” Data were collected from the Ramblr platform (7,472 hiking logs and 78,916 geotagged photos recorded since January 2023) and 6,652 valid YouTube comments on “Wolaksan.” K-means cluster analysis (variables: distance, duration, average speed, maximum altitude, difficulty) classified visitors into four types— long-distance, efficient, slow-paced, and high-difficulty—while kernel density estimation (KDE) in QGIS visualized spatial hotspots. YouTube comments were analyzed using TF-IDF, N-gram, LDA topic modeling, and KNU sentiment dictionary. Results show average hiking distance of 7.92 km, duration of 319.32 minutes, and speed of 1.85 km/h, with peak visitation in autumn (2,710 records). The long-distance cluster was dominant, and activity concentrated along the Deokjusa–Yeongbong–Bodeokam axis, highlighting the combined influence of cultural and natural resources. Online discourse revealed prominent keywords such as “Wolaksan,” “Park Seo-jin,” “singer,” “song,” “best,” “hiking,” “scenery,” and “healing,” forming strong thematic clusters of practical hiking, scenic appreciation, mutual encouragement among viewers, and trot-fandom performance discourse. These findings indicate that Wolaksan is perceived as a multi-layered experiential space integrating nature, culture, healing, and entertainment. By fusing geotagged behavioral data with YouTube sentiment and discourse analysis, this study demonstrates the potential of digital regional studies in Chungju and provides scientific evidence for visitor dispersion, safety measures, and cultural resource linkage policies. It further offers a sustainable management model for urban national parks and establishes a new methodological framework for big data-driven regional research.",
+"authors": [
+"Geun Hyeon Kim",
+"Seong Hoon Jeong"
+],
+"date": "2026-12-30",
+"url": "https://doi.org/10.64419/rcjs.2026.7.213",
+"doi": "10.64419/rcjs.2026.7.213",
+"kind": "published",
+"pdf_url": "",
+"license": "",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "",
+"url": "https://doi.org/10.64419/rcjs.2026.7.213"
+}
+],
+"score": 8.0,
+"methods": [
+"Topic models",
+"Content and discourse"
+],
+"fields": [
+"Media and platforms",
+"Society and culture"
+],
+"hits": {
+"Topic models": [
+"LDA",
+"topic modeling"
+],
+"Content and discourse": [
+"discourse analysis"
+]
+},
+"first_seen": "2026-12-30",
+"id": "d1668f073a7c04fc",
+"pdf": ""
+},
+{
+"title": "Does the rich man’s club employ social media to advance digital public diplomacy? Mapping the interactional network dynamics and influence hierarchies of OECD leaders’ cross-border communication on X",
+"abstract": "This study investigates how OECD leaders utilize X (formerly Twitter) for digital public diplomacy, treating leader-to-leader interactions as a site where symbolic power through platform-specific practices and diplomatic hierarchy are negotiated. Employing directed network analysis, RoBERTa-based sentiment analysis, and TF-IDF profiling across 21,716 tweets from 38 OECD leaders during the 2023–2024 OECD Ministerial Council Meeting cycle, the study develops a tripartite typology of diplomatic engagement strategies—Proactive (PDES), Reserved (RDES), and Strategic (SDES)—operationalized through engagement rate, breadth, focus ratio, and mentions per diplomatic post. Findings indicate hierarchically patterned, uneven engagement despite broad platform connectivity. Network centrality correlates with crisis salience and alliance structures, with Zelenskyy and #Ukraine being the most mentioned figure and hashtag. Sentiment analysis indicates predominantly positive and neutral tones (78.82% combined), suggesting X primarily facilitates coalition maintenance and reputational governance rather than confrontation, with neutrality functioning as a strategic diplomatic stance rather than an absence of meaning. Integrating Castells’ network power theory, Bourdieu’s symbolic capital and framing-based meaning construction, the study conceptualizes digital diplomacy as a field of networked recognition where network position, framing capacity, and engagement strategy collectively produce visibility, making hierarchy more observable yet contingent on private platform infrastructures. Diplomatic recognition thus operates as the mechanism through which network position and symbolic capital become mutually constitutive.",
+"authors": [
+"Md Saidur Rahman Khan",
+"Han Woo Park"
+],
+"date": "2026-12-30",
+"url": "https://doi.org/10.1057/s41599-026-09220-6",
+"doi": "10.1057/s41599-026-09220-6",
+"kind": "published",
+"pdf_url": "https://www.nature.com/articles/s41599-026-09220-6_reference.pdf",
+"license": "cc-by-nc-nd",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Humanities and Social Sciences Communications",
+"url": "https://doi.org/10.1057/s41599-026-09220-6"
+}
+],
+"score": 8.0,
+"methods": [
+"Sentiment and stance",
+"Classification"
+],
+"fields": [
+"Media and platforms",
+"Law and policy"
+],
+"hits": {
+"Sentiment and stance": [
+"Sentiment analysis",
+"sentiment analysis"
+],
+"Classification": [
+"RoBERTa"
+]
+},
+"first_seen": "2026-12-30",
+"id": "d5f9b1e800cf39df",
+"pdf": "pdfs/d5f9b1e800cf39df.pdf",
+"pdf_tries": 0
+},
+{
+"title": "A Human-Centric Artificial Intelligence Framework for Understanding Emotional Resilience Through Literary Text Analysis of “Wake Up, Life Is Calling”",
+"abstract": "Emotional resilience is a multifaceted process of emotional recognition, coping skills, self-awareness, social support, adaptive agency, and recovery-oriented reflection. These processes are conveyed in literary narratives in dialogue, reflection, and character change, but traditional sentiment analysis transforms them into polarity scores, and it is not enough to differentiate between distress and coping. The paper provides a human-centric framework of Artificial Intelligence for analyzing emotional resilience in Preeti Shenoy's Wake Up, Life is Calling. It embeds context-sensitive segmentation, a codebook of 6 resilience types, human-adjudicated annotations, a multi-task contextual transformer, confidence calibration, ambiguity routing, and token-level evidence for reader review. The lexicon baseline, contextual transformer classifier, and proposed resilience-aware classifier are compared on a corpus comprising 1,200 passage segments, split into 840 training, 180 validation, and 180 test segments. In the worked evaluation, the proposed model achieves an accuracy of 87.2%, a macro-F1 of 85.6 points, and a macro AUROC of 0.932, outperforming the lexicon baseline by 16.1 points and 4.8 points for the macro AUROC and F1, respectively. An ablation study indicates that ablating the context window results in the greatest decrease (3.7 points). The Cohen's kappa coefficient for the agreement on annotations is 0.82, the mean score for the relevance of the explanation is 4.2 out of five possible points, and the mean expected calibration error is 0.06. Mobile-friendly INT8 delivers 83.9% macro-F1 with 120ms mean latency. The framework is limited to literary and educational analysis due to ethical concerns, and some passages are sent to human reviewers for uncertainty. Cloud, edge, and mobile deployment dependability indicators are reported. Results demonstrate the human ability to organize literary analysis and maintain computational patterns separate from clinical evaluation by means of uncertainty handling.",
+"authors": [
+"M. Sangeetha",
+"Shobha Ramaswamy",
+"Aarti Varshney",
+"Karthiyayini Murugesan",
+"U. Premkumar",
+"P. Nirmala"
+],
+"date": "2026-12-30",
+"url": "https://doi.org/10.58346/jowua.2026.i4.018",
+"doi": "10.58346/jowua.2026.i4.018",
+"kind": "published",
+"pdf_url": "https://doi.org/10.58346/jowua.2026.i4.018",
+"license": "",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
+"url": "https://doi.org/10.58346/jowua.2026.i4.018"
+}
+],
+"score": 7.5,
+"methods": [
+"Sentiment and stance",
+"Content and discourse"
+],
+"fields": [
+"Education"
+],
+"hits": {
+"Sentiment and stance": [
+"sentiment analysis"
+],
+"Content and discourse": [
+"Text Analysis"
+]
+},
+"first_seen": "2026-12-30",
+"id": "6ac9bce6e5ccb322",
+"pdf": ""
+},
+{
+"title": "Ingliz va o'zbek siyosiy diskursida ritorik kanonlarning qo'llanishi: qiyosiy-etnolingvistik tahlil",
+"abstract": "Annotatsiya: Maqolada ingliz va o'zbek siyosiy diskursida klassik ritorik kanonlarning qo'llanishi qiyosiy-etnolingvistik jihatdan tadqiq etilgan. Yetti siyosiy matn asosida inventio, dispositio va elocutio kanonlarining lisoniy ifodasi tahlil qilingan. Natijalar kanonlarning umumiy tuzilmaviy asosga ega ekanini, ammo tayanch konseptlar, stilistik vositalar va murojaat shakllari milliy-madaniy qadriyatlar bilan belgilanishini ko'rsatdi. Ingliz materialida fuqaroning faolligi va shaxsiy iroda, o'zbek materialida ma'naviy meros, adolat va umummillat manfaati yetakchilik qiladi. Аннотация: В статье в сопоставительно-этнолингвистическом аспекте исследуется реализация классических риторических канонов в английском и узбекском политическом дискурсе. На материале семи политических текстов проанализировано языковое воплощение инвенции, диспозиции и элокуции. Установлено, что каноны имеют общую структурную основу, однако ключевые концепты, стилистические средства и формы обращения определяются национально-культурными ценностями. В английском материале преобладают гражданская активность и личная воля, в узбекском – духовное наследие, справедливость и общенациональные интересы. Abstract: This article examines the use of the classical rhetorical canons in English and Uzbek political discourse from a comparative ethnolinguistic perspective. Drawing on seven political texts, it analyses the linguistic realisation of inventio, dispositio and elocutio. The canons are found to share a common structural basis, while key concepts, stylistic devices and forms of address are shaped by national and cultural values. Civic agency and personal resolve prevail in the English material; spiritual heritage, justice and the national interest prevail in the Uzbek material.",
+"authors": [
+"Feruza Shamsiddin qizi Isoqova"
+],
+"date": "2026-12-30",
+"url": "https://doi.org/10.5281/zenodo.25708973",
+"doi": "10.5281/zenodo.25708973",
+"kind": "published",
+"pdf_url": "https://zenodo.org/records/25708974/files/Isoqova_F_2026_12.pdf",
+"license": "cc-by",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Oʻzbekiston olimlarining ilmiy-amaliy tadqiqotlari",
+"url": "https://doi.org/10.5281/zenodo.25708973"
+}
+],
+"score": 7.0,
+"methods": [],
+"fields": [
+"Politics",
+"Society and culture"
+],
+"hits": {},
+"first_seen": "2026-12-30",
+"id": "9050e99e42858087",
+"pdf": "pdfs/9050e99e42858087.pdf",
+"pdf_tries": 0
+},
+{
+"title": "An overseas reader reception study of the English translation of Red Sorghum based on sentiment analysis",
+"abstract": "In recent decades, the international dissemination of contemporary Chinese literature has gained increasing prominence within broader cultural exchange initiatives aimed at enhancing cross-cultural dialog and global cultural presence. As translated literary works circulate more widely in international markets, understanding their reception by overseas readers has become crucial for assessing their cross-cultural impact and literary value construction. Using Python-based sentiment analysis and Latent Dirichlet Allocation (LDA) topic modeling, this study examined Anglophone reader reviews of Red Sorghum posted on Amazon and Goodreads and mapped readers’ emotional orientations and thematic concerns. Together, these methods enabled a structured analysis of how affective responses are distributed across recurrent topics. The findings reveal that overseas readers displayed a generally positive attitude toward Red Sorghum. Positive evaluative attention primarily centered on narration, historical representation, and character portrayal. Negative responses, by contrast, were more issue-specific, focusing on explicit violence descriptions, unmet expectations generated by the Nobel Prize in Literature, and perceived readability challenges. This study contributes to an understanding of how Red Sorghum is received by its international readers, demonstrating the value of sentiment analysis and LDA topic modeling as interpretive tools for examining affective responses and evaluative tendencies in the overseas reception of Chinese literature.",
+"authors": [
+"Yang Liu",
+"Chili Li",
+"Guiling Jia"
+],
+"date": "2026-12-30",
+"url": "https://doi.org/10.1057/s41599-026-09536-3",
+"doi": "10.1057/s41599-026-09536-3",
+"kind": "published",
+"pdf_url": "https://www.nature.com/articles/s41599-026-09536-3_reference.pdf",
+"license": "cc-by-nc-nd",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Humanities and Social Sciences Communications",
+"url": "https://doi.org/10.1057/s41599-026-09536-3"
+}
+],
+"score": 6.5,
+"methods": [
+"Topic models",
+"Sentiment and stance"
+],
+"fields": [
+"Society and culture"
+],
+"hits": {
+"Topic models": [
+"LDA",
+"Latent Dirichlet Allocation",
+"topic modeling"
+],
+"Sentiment and stance": [
+"sentiment analysis"
+]
+},
+"first_seen": "2026-12-30",
+"id": "28cb5a604c3a55d5",
+"pdf": "",
+"pdf_tries": 1
+},
+{
+"title": "Entrepreneurship Research in Korea (2015-2024): Intellectual Evolution and Topic Shifts Before and After COVID-19",
+"abstract": "Despite the growing interest in how the COVID-19 pandemic reshaped entrepreneurship, systematic comparisons of research structures before and after the pandemic remain limited. This study examines changes in the intellectual structure and research topics of entrepreneurship research in Korea from 2015 to 2024, comparing the pre-COVID-19 (2015-2019) and post-COVID-19 (2020-2024) periods. Bibliometric analysis and BERTopic modeling were applied to 768 papers from the Korea Citation Index (KCI) database. The results show that while annual publication volume stagnated after 2017, qualitative structural changes occurred after COVID-19: Journal concentration declined as research expanded from specialized entrepreneurship journals to general management and interdisciplinary outlets, the number of participating institutions increased from 185 to 205, and collaboration networks expanded to include research institutes and industry actors beyond the previously university-centered structure. BERTopic analysis identified 28 topics in seven groups, with entrepreneurship education and intra-organizational entrepreneurship as the two largest groups. After COVID-19, digital transformation and artificial intelligence-based entrepreneurship research grew substantially, while studies on startup support policies, entrepreneurship education, and environmental, social, and governance issues also increased notably. These findings show that, after the pandemic, entrepreneurship research in Korea has expanded toward a more interdisciplinary direction with greater participation from diverse actors. Based on these results, practical implications for revitalizing entrepreneurship research in Korea are presented.",
+"authors": [
+"Eun-Jin Lee",
+"Moon-Koo Kim",
+"Seo Young-Wook"
+],
+"date": "2026-12-30",
+"url": "https://doi.org/10.1633/jistap.2026.14.4.1",
+"doi": "10.1633/jistap.2026.14.4.1",
+"kind": "published",
+"pdf_url": "",
+"license": "cc-by",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Journal of Information Science Theory and Practice",
+"url": "https://doi.org/10.1633/jistap.2026.14.4.1"
+}
+],
+"score": 6.5,
+"methods": [
+"Topic models"
+],
+"fields": [
+"Education",
+"Law and policy",
+"Health and climate"
+],
+"hits": {
+"Topic models": [
+"BERTopic"
+]
+},
+"first_seen": "2026-12-30",
+"id": "ffa5de1c0f50411f",
+"pdf": ""
+},
+{
+"title": "How Do Service Quality Experiences Shape Subsequent eWOM in Mobile Financial Apps? A Comparison of FinTech and Traditional Banking Apps",
+"abstract": "This study examines the drivers of online review generation in mobile financial services and compares FinTech apps with traditional banking apps. Using 173,745 consumer reviews collected from eight mobile financial apps on Google Play between 2022 and 2023, we employ Structural Topic Modeling and hierarchical clustering to identify five dimensions of service experience: practicality, perceived risk, interactivity, design, and enjoyment. The results show that perceived risk and design are positively associated with subsequent review generation in both FinTech and traditional banking apps. Moreover, the relationships of practicality, perceived risk, interactivity, and design with subsequent review generation are stronger for FinTech apps than for traditional banking apps. By extracting service experiences from naturally occurring consumer reviews, interpreting them through the SERVQUAL framework, and linking them to subsequent eWOM behavior, this study extends service quality research and provides practical implications for review-based customer management in mobile financial services.",
+"authors": [
+"Sunnyoung Lee",
+"Youseok Lee"
+],
+"date": "2026-12-30",
+"url": "https://doi.org/10.29143/kuifg.2026.12.2.71",
+"doi": "10.29143/kuifg.2026.12.2.71",
+"kind": "published",
+"pdf_url": "",
+"license": "",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Institute for Future Growth",
+"url": "https://doi.org/10.29143/kuifg.2026.12.2.71"
+}
+],
+"score": 6.0,
+"methods": [
+"Topic models"
+],
+"fields": [],
+"hits": {
+"Topic models": [
+"Topic Modeling"
+]
+},
+"first_seen": "2026-12-30",
+"id": "6acbfd5d33578586",
+"pdf": ""
+},
+{
+"title": "Repository Research Trends in Korea and International LIS Literature: A Comparative Study Using LDA Topic Modeling",
+"abstract": "This study aims to compare the thematic structure of repository research in Korean and international library and information science literature and to identify shared and context-specific research emphases. The analysis covered 299 articles indexed in the Korean Citation Index (KCI; 2002-2024) and 6,258 articles indexed in Scopus (1985-2024). First, annual publication counts were summarized in four five-year periods. Second, latent Dirichlet allocation (LDA) topic modeling was applied to each dataset using the same English-language preprocessing pipeline. Screening against explicit criteria retained 3 of the 5 KCI topics (167 articles) and 4 of the 7 Scopus topics (3,854 articles), and a second-round LDA divided the 3 retained KCI topics into 7 subtopics. Finally, the robustness of the results was assessed with seed-stability tests, size-matched Scopus subsamples, bootstrapped termprevalence comparisons, and an overlap sensitivity check. The Scopus-indexed literature treats repositories as part of a networked research infrastructure that connects open-access policy, information-system and data-model design, digital preservation, and open science and data reuse. In comparison, the KCI-indexed literature places greater weight on institutional and policy themes, including cooperation among public and regional libraries, preservation, open-access policy, and the operation of university and records repositories. Size-matched comparisons indicate that Korean articles address policy, open access, preservation, research data, and regional or public libraries more often than expected from sampling variation, whereas differences in interoperability and data-reuse vocabulary fall within that variation. Within these two indexes, the differences point to distinct institutional environments rather than a developmental lag.",
+"authors": [
+"Eun Jeong Jo",
+"Hyekyung Lee",
+"Joung Hwa Koo"
+],
+"date": "2026-12-30",
+"url": "https://doi.org/10.1633/jistap.2026.14.4.3",
+"doi": "10.1633/jistap.2026.14.4.3",
+"kind": "published",
+"pdf_url": "",
+"license": "cc-by",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Journal of Information Science Theory and Practice",
+"url": "https://doi.org/10.1633/jistap.2026.14.4.3"
+}
+],
+"score": 5.5,
+"methods": [
+"Topic models"
+],
+"fields": [
+"Education"
+],
+"hits": {
+"Topic models": [
+"LDA",
+"Topic Modeling",
+"latent Dirichlet allocation",
+"topic modeling"
+]
+},
+"first_seen": "2026-12-30",
+"id": "6fa8b557f6929cc5",
+"pdf": ""
+},
+{
+"title": "Integrating Large Language Models into Philological Education and Digital Language Research",
+"abstract": "LLMs offer immense possibilities for philological education and digital language research; however, hallucinations, incorrect source citations, bias in linguistic interpretation, and a lack of historical context limit their use. To address these issues, the Corpus-Grounded Philological Education and Research Large Language Model (CIPHER-LLM) methodology was created to generate linguistic interpretations that would be correct, verified, and contextually appropriate. It involved verified historical and contemporary English corpora, semantic retrieval, contextual prompting, reliability evaluation, source verification, and validation by a human expert. The corpus included 600 historical documents, 600 contemporary documents, 3,000 pages of manuscripts in digital format, 150,000 sentences, 2.5 million tokens, and 12,000 linguistically verified annotations. Computational validation was performed through 1,000 queries concerning morphological interpretation, historical interpretation, semantic change, and cross-lingual comparison. Another educational experiment was carried out among 120 students, split equally between the control and experimental groups. CIPHER-LLM showed accuracy of 94.7%, F1-score of 94.1%, source attribution accuracy of 96.3%, and an expert score agreement of 0.93. Hallucination in this language model did not exceed 2.4%, which is an 83.8% reduction compared to the general LLM and a 61.3% reduction compared to the conventional retrieval-based model. Scores in the experimental group improved from 62.1 to 86.7 with a statistically significant improvement in learning (p<0.001p<0.001, Cohen's d=1.18d=1.18). These results show the possibility of using CIPHER-LLM for boosting philological learning, increasing the efficiency.",
+"authors": [
+"Dilnoza Radjabova",
+"Jasurbek Murodullayev",
+"Gulshan Khamdamova",
+"Gʻayrat Murodov",
+"Makhamatjon Abduvaliyev",
+"Farangiz Kosimjonova",
+"Kamola Saidova",
+"Mavlonova Saidabonu Anvarovna"
+],
+"date": "2026-12-30",
+"url": "https://doi.org/10.58346/jowua.2026.i4.131",
+"doi": "10.58346/jowua.2026.i4.131",
+"kind": "published",
+"pdf_url": "https://doi.org/10.58346/jowua.2026.i4.131",
+"license": "",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
+"url": "https://doi.org/10.58346/jowua.2026.i4.131"
+}
+],
+"score": 4.5,
+"methods": [
+"Embeddings and meaning"
+],
+"fields": [
+"Education"
+],
+"hits": {
+"Embeddings and meaning": [
+"semantic change"
+]
+},
+"first_seen": "2026-12-30",
+"id": "128c9d55a4e1f828",
+"pdf": ""
+},
+{
+"title": "Enhancing Text-Image Multimodal Sentiment Analysis with BERT, ViT, Cross-Modal Attention, and Contrastive Learning",
+"abstract": "Multimodal sentiment classification requires models that can extract target-relevant information across text and images while keeping their representations semantically consistent. This study proposes a framework combining BERT-based target-conditioned text encoding, Vision Transformer-based image representation, text-guided cross-modal attention, and bidirectional contrastive learning. We tested it on the Twitter-2017 dataset against four baselines: BERT-only, BERT+ViT, CLIP, and an adapted CLMLF implementation. Beyond the single-run evaluation, the proposed model, BERT-only, and adapted CLMLF each ran independently across five random seeds. Over those repeated runs, the proposed model averaged the highest accuracy, 0.6924 ± 0.0080, and Macro-F1, 0.6801 ± 0.0119. Its Macro-F1 gain over BERT-only remained statistically significant after Holm correction (adjusted p-value = 0.0262; paired effect size d_z = 2.32). However, the accuracy differences and the Macro-F1 gap against adapted CLMLF were not statistically significant. Ablation results also showed that cross-modal attention and contrastive learning work complementarily to improve classification performance. Target-conditioned cross-modal interaction and representation alignment can improve balanced sentiment classification, though broader validation across more datasets and vision-language baselines is still needed. Future work should evaluate additional multimodal sentiment datasets, run more repeated experiments, compare results across a broader range of pretrained vision-language architectures, improve handling of class imbalance, and develop more robust interpretability methods to distinguish target-relevant visual evidence from visually salient but misleading content.",
+"authors": [
+"Yoannes Romando Sipayung",
+"Mochamad Agung Wibowo",
+"Ridwan Sanjaya"
+],
+"date": "2026-12-30",
+"url": "https://doi.org/10.62527/joiv.10.6-2.5479",
+"doi": "10.62527/joiv.10.6-2.5479",
+"kind": "published",
+"pdf_url": "",
+"license": "cc-by-sa",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "JOIV: International Journal on Informatics Visualization",
+"url": "https://doi.org/10.62527/joiv.10.6-2.5479"
+}
+],
+"score": 4.5,
+"methods": [
+"Sentiment and stance"
+],
+"fields": [
+"Media and platforms"
+],
+"hits": {
+"Sentiment and stance": [
+"Sentiment Analysis",
+"sentiment classification"
+]
+},
+"first_seen": "2026-12-30",
+"id": "27fc2cfe1462cdd7",
+"pdf": ""
+},
+{
+"title": "Mining Sticky Crises in the Digital Public Square: Investigating Public Discourse Through Structural Topic Model and fastText‐Enhanced Concreteness Analysis",
+"abstract": "This study applies a computational approach to advance our understanding of public discourse surrounding sticky crises. Focusing on the 2022 infant formula crisis in the United States, we analyzed a large dataset of social media posts on X collected over an extended period to investigate how social media discourse unfolds in the case of complex and long‐lasting sticky crises through a text mining approach. We employed a structural topic model (STM) to examine the topics and concreteness of the language used over time. The existing human‐rated concreteness dictionary was expanded by leveraging pretrained fastText word embeddings and assigning scores to previously unrated words based on cosine similarity, thereby enhancing the measurement of lexical concreteness. Topic modeling results showed the presence of diverse topics surrounding the crisis and revealed how the prevalence of each topic changed over time, and concreteness analysis elucidated the nature of these crisis‐relevant topics in public discourse. To conclude, we discuss theoretical and practical implications.",
+"authors": [
+"Sungsu Kim",
+"Minho Kwak"
+],
+"date": "2026-12-29",
+"url": "https://doi.org/10.1111/1468-5973.70278",
+"doi": "10.1111/1468-5973.70278",
+"kind": "published",
+"pdf_url": "",
+"license": "",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Journal of Contingencies and Crisis Management",
+"url": "https://doi.org/10.1111/1468-5973.70278"
+}
+],
+"score": 16.0,
+"methods": [
+"Topic models",
+"Embeddings and meaning",
+"Content and discourse"
+],
+"fields": [
+"Media and platforms",
+"Society and culture"
+],
+"hits": {
+"Topic models": [
+"Topic Model",
+"Topic modeling",
+"topic model"
+],
+"Embeddings and meaning": [
+"word embeddings"
+],
+"Content and discourse": [
+"text mining"
+]
+},
+"first_seen": "2026-12-30",
+"id": "61f73fb9e4ae93d5",
+"pdf": ""
+},
+{
+"title": "Mapping the intellectual structure of evidence-based human resource management: a comparative topic modeling and knowledge discovery approach",
+"abstract": "Evidence-based human resource management (EBHRM) integrates empirical evidence, professional expertise, and workforce analytics to support informed organisational decision-making. With the advancement of HR analytics and digital technologies, scholarly literature has expanded across interconnected themes. This study maps the intellectual structure of EBHRM research using computational text analysis and Latent Dirichlet Allocation (LDA). Approximately 378 Scopus-indexed publications relating to HR analytics, people analytics, and evidence-based HR practices were analysed through text preprocessing and topic modelling using Orange Data Mining. The analysis identified five broad thematic areas: workforce wellbeing, strategic HR practices, data-driven decision-making, leadership and HR systems, and digital transformation of HR. These themes were interpreted using model-generated topic–keyword distributions and visual exploration of the textual corpus. The findings provide an exploratory overview of major thematic patterns and highlight the interconnected roles of workforce management, analytics, leadership, and digital technologies in EBHRM research. The study demonstrates the usefulness of computational text analysis in organising management literature while recognising the interpretive nature of topic labelling and the potential variation across modelling approaches.",
+"authors": [
+"Nitish Kumar Minz",
+"Aritra Biswas",
+"Atri Rishi",
+"Mary Cherian"
+],
+"date": "2026-12-29",
+"url": "https://doi.org/10.1080/23311975.2026.2766713",
+"doi": "10.1080/23311975.2026.2766713",
+"kind": "published",
+"pdf_url": "",
+"license": "cc-by",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Cogent Business & Management",
+"url": "https://doi.org/10.1080/23311975.2026.2766713"
+}
+],
+"score": 10.0,
+"methods": [
+"Topic models",
+"Content and discourse"
+],
+"fields": [],
+"hits": {
+"Topic models": [
+"LDA",
+"Latent Dirichlet Allocation",
+"topic modeling",
+"topic modelling"
+],
+"Content and discourse": [
+"text analysis"
+]
+},
+"first_seen": "2026-12-30",
+"id": "dfbc470bf3f1efdd",
+"pdf": ""
+},
+{
+"title": "How Has the Welfare Discourse on Multicultural Families Been Constructed? A Comparative Text-Mining Analysis of Multicultural Family Policy and News Big Data",
+"abstract": "This study compares the policy agendas of Korea's First to Fourth Basic Plans for Multicultural Family Policy, formulated after the enactment of the Multicultural Families Support Act in 2008, with the discourse on multicultural families constructed by the news media, from the perspective of the social construction of target populations. Of 10,242 articles from national daily newspapers and broadcasters collected through BIG KINDS for 2008–2025, 9,902 remained after cleaning, and 4,863 core articles were analyzed with weighted log-odds ratios and a Dirichlet-multinomial regression topic model. The Basic Plans were projected into the same topic space to measure the alignment between policy and media, and semantic networks of both corpora and ego networks of policy target subgroups were examined. First, the policy network shifted from a single hub, “marriage migrants,” in the First Plan to a polycentric structure centered on family centers, children, and youth in the Fourth Plan. Second, the focus of media discourse moved from the life stories of marriage migrant women and their families toward local government support and survey statistics, with coverage of discrimination and violence incidents increasing in the Third Plan period. Third, media agendas moved closer to the Basic Plans from the Third Plan period onward, mainly in administrative content such as program notices and statistics, but no period-specific correspondence with each plan was found. Fourth, in the media network, children of multicultural families and migrant women remained clustered with persons with disabilities, low-income households, and welfare recipients across all periods, while late adolescents and long-settled families, newly targeted by the Fourth Plan, rarely appeared. These results suggest that although policy sought to redefine multicultural families as agents of “participation and coexistence” and of “growing together”, the media mainly reflected the administrative side of policy and may have continued to portray them as a group in need of help. The study proposes extending the media tasks of the Fifth Basic Plan from regulating discriminatory expression to bringing participation and the transition to adulthood onto the news agenda, together with regular welfare-oriented monitoring of the gap between policy and media.",
+"authors": [
+"Soomin Shin"
+],
+"date": "2026-12-29",
+"url": "https://doi.org/10.46415/jss.2026.06.33.4.101",
+"doi": "10.46415/jss.2026.06.33.4.101",
+"kind": "published",
+"pdf_url": "",
+"license": "",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "THE JOURNAL OF SOCIAL SCIENCE",
+"url": "https://doi.org/10.46415/jss.2026.06.33.4.101"
+}
+],
+"score": 9.0,
+"methods": [
+"Topic models",
+"Content and discourse"
+],
+"fields": [
+"Media and platforms",
+"Law and policy"
+],
+"hits": {
+"Topic models": [
+"topic model"
+],
+"Content and discourse": [
+"Text-Mining"
+]
+},
+"first_seen": "2026-12-30",
+"id": "ed4db6b877d0cc47",
+"pdf": ""
+},
+{
+"title": "Methods for ensuring the completeness and consistency of requirements in an SRS",
+"abstract": "This research aimed to systematise approaches to detecting content gaps and conflicts in software product requirements according to the objects examined, the results obtained, their limitations, and their potential for combined application. The methodology employed theoretical generalisation, classification, cause-and-effect analysis, comparative analysis, systematisation, structural and functional analysis, and analytical comparison. The completeness of a software requirements specification was shown to depend on its coverage of functions, roles, scenarios, data, interfaces, constraints, quality attributes, and links between requirements, implementation, and verification. Requirements consistency implies the absence of logical, terminological, quantitative, structural, behavioural, external, and version-related conflicts. The main causes of requirements defects include incomplete stakeholder involvement, unclear system objectives, linguistic ambiguity, insufficiently detailed scenarios, lack of traceability, decomposition errors, duplication, and unsynchronised changes. Completeness assessment should combine standardised templates, checklists, scenario analysis, domain modelling, prototyping, a requirements traceability matrix, and automated analysis. Ensuring consistency was found to require expert review, terminology standardisation, duplication detection, comparison of requirements with other documents, formal methods, automated text analysis, and traceability control. Artificial intelligence tools can structure and classify requirements, identify potential omissions and wording defects, detect redundancy, suggest revisions, and reconstruct links between requirements and other project elements. No single approach can simultaneously assess structural and content completeness, logical and terminological consistency, and coherence across related documents. Ensuring the completeness and consistency of a software requirements specification requires a systematic combination of structural, terminological, scenario-based, model-based, traceability, and automated analyses, followed by expert validation of the results. The practical value of the findings lies in their potential use by business analysts, developers, testers, and project managers to identify gaps and inconsistencies in software requirements",
+"authors": [
+"Dmytro Lutsak"
+],
+"date": "2026-12-29",
+"url": "https://doi.org/10.62660/bcstu/4.2026.170",
+"doi": "10.62660/bcstu/4.2026.170",
+"kind": "published",
+"pdf_url": "",
+"license": "cc-by",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Вісник Черкаського державного технологічного університету",
+"url": "https://doi.org/10.62660/bcstu/4.2026.170"
+}
+],
+"score": 7.0,
+"methods": [
+"Content and discourse"
+],
+"fields": [],
+"hits": {
+"Content and discourse": [
+"text analysis"
+]
+},
+"first_seen": "2026-12-30",
+"id": "b4cbccc7791bce3b",
+"pdf": ""
+},
 {
 "title": "A TRIZ management strategy based on sentiment analysis of users' reviews to improve library service satisfaction",
 "abstract": "Purpose This study examines how user-generated online reviews can be converted into decision-support evidence for library service management and proposes a transparent review-to-strategy approach for three national libraries in Taiwan. Design/methodology/approach This study analyzed 3,669 Google Maps reviews using sentiment analysis and topic modeling. To move beyond largely descriptive review-mining results, recurring cross-library service frictions identified in negative reviews were reformulated as managerial contradictions and mapped to the Theory of Inventive Problem Solving (TRIZ) Business Management Contradiction Matrix to identify inventive principles that guided strategy development under explicit operational trade-offs. Findings Reviews were predominantly positive (72.7%), followed by neutral (14.3%) and negative (13.0%) reviews. Themes in the combined positive/neutral review group centered on environmental comfort, collection adequacy, and facility convenience. Negative reviews converged on two recurring service frictions: seating pressure and noise disturbance. TRIZ contradiction mapping guided the development of strategy directions addressing these frictions, including flexible seating and space-use governance, adaptive zoning, and practical noise-management measures. Originality/value The study contributes a traceable review-to-strategy workflow in which recurrent service frictions are reformulated as TRIZ contradictions and linked to principle-guided, trade-off-aware strategy development.",
@@ -76,6 +941,277 @@
 },
 "first_seen": "2026-12-29",
 "id": "dc5cf535079f8942",
+"pdf": ""
+},
+{
+"title": "Crowned and Haunted: Power Negotiation, Gender Construction, and Gothic Discourse in Nollywood’s King of Boys",
+"abstract": "This study examines the negotiation of power and the discursive construction of gender in Kemi Adetiba’s Nigerian political-crime thriller King of Boys (2018), the first installment of Nollywood’s flagship Netflix franchise. Employing Fairclough’s Critical Discourse Analysis (CDA) and Kress and van Leeuwen’s Multimodal Discourse Analysis (MCDA), the study analyses a purposively sampled set of thirty-eight scenes featuring the film’s central character, Eniola Salami, to explore how language, gesture, costuming, and visual composition construct and contest gendered authority within a patriarchal sociopolitical order. Beyond its discourse-analytic contribution, the study argues that King of Boys deploys a recognizably Gothic mode: haunting memory, moral ambiguity, psychological fragmentation, and power framed as a corrupting, monstrous force, relocated from the genre’s conventional European settings (castles, ruins, supernatural monsters) into a Nigerian political underworld. This “African Gothic” register is arguably not incidental to the film’s gender politics but constitutive of it: Eniola’s authority is legitimized and destabilized through the same devices, trauma, spectral memory, and moral duality that Gothic fiction has long used to interrogate power and transgression. The study offers a case-based, film-specific analysis of Nollywood’s first Netflix original rather than a claim about digital or social media discourse more broadly, and its findings are presented as an interpretive contribution to media, gender, and genre scholarship rather than a generalizable claim about Nigerian society.",
+"authors": [
+"Tolulope Deborah Iredele"
+],
+"date": "2026-12-29",
+"url": "https://doi.org/10.14746/jpg.2026.26.2.10",
+"doi": "10.14746/jpg.2026.26.2.10",
+"kind": "published",
+"pdf_url": "https://pressto.amu.edu.pl/index.php/jgp/article/download/59962/47880",
+"license": "cc-by-sa",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Journal of Gender and Power",
+"url": "https://doi.org/10.14746/jpg.2026.26.2.10"
+}
+],
+"score": 6.5,
+"methods": [
+"Content and discourse"
+],
+"fields": [
+"Politics",
+"Media and platforms",
+"Society and culture"
+],
+"hits": {
+"Content and discourse": [
+"Discourse Analysis"
+]
+},
+"first_seen": "2026-12-30",
+"id": "87d3bb739b780c60",
+"pdf": "pdfs/87d3bb739b780c60.pdf",
+"pdf_tries": 0
+},
+{
+"title": "Populism, planning legitimacy, and discursive coalitions in urban development conflicts: the case of Hamadan, Iran",
+"abstract": "Urban planning conflicts increasingly involve struggles over development, expertise, public representation, and planning legitimacy. Drawing on discourse theory and agonistic planning theory, this study examines how competing discursive formations surrounding the Sky Mall project in Hamadan, Iran constructed and contested the meaning of legitimate urban development. Methodologically, the study combines Latent Dirichlet Allocation (LDA) topic modelling with qualitative discourse analysis to examine 159 media texts and 394 coded discursive practices related to the planning conflict. The findings identify three partially overlapping discursive formations: economic-developmental, populist, and scientific-technocratic. The analysis shows how populist articulations linked signifiers such as ‘the people’, employment, investment, and development within broader equivalential chains, while scientific-technocratic discourse emphasized alternative planning rationalities through spatial and technical signifiers. The study further demonstrates how discursive coalitions between populist and neoliberal-developmental narratives contributed to shaping planning legitimacy around growth-oriented and public-centred narratives. Rather than presenting Hamadan as representative of all Asian cities, the article uses the case to illustrate how competing articulations of development, expertise, and public interest shape planning legitimacy under conditions of political contestation and institutional fragility.",
+"authors": [
+"Yaser Hatami"
+],
+"date": "2026-12-29",
+"url": "https://doi.org/10.1080/12265934.2026.2777554",
+"doi": "10.1080/12265934.2026.2777554",
+"kind": "published",
+"pdf_url": "",
+"license": "",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "International Journal of Urban Sciences",
+"url": "https://doi.org/10.1080/12265934.2026.2777554"
+}
+],
+"score": 5.5,
+"methods": [
+"Topic models",
+"Content and discourse"
+],
+"fields": [
+"Politics"
+],
+"hits": {
+"Topic models": [
+"LDA",
+"Latent Dirichlet Allocation",
+"topic modelling"
+],
+"Content and discourse": [
+"discourse analysis"
+]
+},
+"first_seen": "2026-12-30",
+"id": "3ad56ad25657100b",
+"pdf": ""
+},
+{
+"title": "Applications of sustainable development goals in libraries: unveiling research themes and trends using LDA topic modelling",
+"abstract": "Purpose The study aimed to assess the thematic landscape of sustainable development goals (SDG)-related Library and Information Science (LIS) research. It identified latent research topics, their evolution, relatedness and scholarly impact and mapped them to the most relevant SDGs. Design/methodology/approach The study exported 471 Scopus-indexed articles from core LIS that explored SDGs. It employed standard preprocessing steps and calculated the C_V coherence score before training the final Latent Dirichlet Allocation model. Various Python libraries, including spaCy, Gensim, Matplotlib and WordCloud, were used. Findings It identified ten research topics, out of which “Academic Libraries” (41.6%) and “Digital Libraries” (39.9%) dominated the literature. Most of the topics were related to SDG 4 and SDG 9. “Green Libraries” and “Smart Libraries” emerged significantly in recent years. “Digital Libraries” remained the most consistent topic. Some niche topics with fewer publications exhibited high academic impact. Originality/value Overall, the study presented a comprehensive mapping of research topics related to SDGs in libraries. Thus, it assists libraries, researchers and policymakers in identifying research priorities and strengthening sustainability-oriented library initiatives.",
+"authors": [
+"Subhayan Chakraborty",
+"Manoj Kumar Verma"
+],
+"date": "2026-12-29",
+"url": "https://doi.org/10.1108/lm-10-2026-0145",
+"doi": "10.1108/lm-10-2026-0145",
+"kind": "published",
+"pdf_url": "",
+"license": "",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Library Management",
+"url": "https://doi.org/10.1108/lm-10-2026-0145"
+}
+],
+"score": 5.5,
+"methods": [
+"Topic models"
+],
+"fields": [
+"Law and policy"
+],
+"hits": {
+"Topic models": [
+"LDA",
+"Latent Dirichlet Allocation",
+"topic modelling"
+]
+},
+"first_seen": "2026-12-30",
+"id": "e7e8b2b84ecb40a6",
+"pdf": ""
+},
+{
+"title": "Sentiment Analysis of Twitter Discourse on the 2023 Barbie Film: A Comparative Evaluation of Three Commercial Tools",
+"abstract": "This study compares the outputs of three commercial sentiment analysis platforms, Umigon, Sentigem and Speak AI, when applied to a small, manually collected dataset of 50 Twitter posts discussing the 2023 live-action Barbie film. The study examines whether accessible, largely no-code tools provide useful outputs for exploratory academic analysis of social media discourse. Posts were collected manually using Barbie-related search terms and hashtags, entered into a spreadsheet, cleaned to remove features considered irrelevant, and manually organised into positive, negative and neutral groups. The platforms were compared in terms of recognition of sentiment-bearing expressions, polarity differentiation, treatment of individual posts, visualisation, accessibility and usability. Their observed outputs differed substantially. Umigon returned neutral classifications for the submitted material, including posts with explicitly positive or negative wording. Sentigem showed partial recognition of sentiment-bearing keywords but also produced inconsistent classifications. The original study reported an estimate of nearly 40% keyword recognition, but did not document the counts or calculation procedure; this figure is therefore not treated as a reproducible performance measure. Speak AI provided the most informative visual summaries in this experiment, including highlighted terms and graded polarity categories, although commercial access was a practical limitation. The study is exploratory: its dataset is small, its initial labels were assigned manually, and it does not use an independently annotated gold standard or formal statistical evaluation. The findings describe task-specific tool behaviour rather than establishing a general ranking of platform accuracy. The comparison focuses on observable outputs rather than the platforms’ underlying algorithms, which were not available for independent inspection.",
+"authors": [
+"Nella Sowmya",
+"Atreyee Sharma"
+],
+"date": "2026-12-29",
+"url": "https://doi.org/10.51583/ijltemas.2026.151100325",
+"doi": "10.51583/ijltemas.2026.151100325",
+"kind": "published",
+"pdf_url": "https://www.ijltemas.in/articles/download_ojs_pdf.php?id=1000",
+"license": "cc-by",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "International Journal of Latest Technology in Engineering Management & Applied Science",
+"url": "https://doi.org/10.51583/ijltemas.2026.151100325"
+}
+],
+"score": 5.5,
+"methods": [
+"Sentiment and stance"
+],
+"fields": [
+"Media and platforms"
+],
+"hits": {
+"Sentiment and stance": [
+"Sentiment Analysis",
+"sentiment analysis"
+]
+},
+"first_seen": "2026-12-30",
+"id": "443c7fcbb04127ef",
+"pdf": "pdfs/443c7fcbb04127ef.pdf",
+"pdf_tries": 0
+},
+{
+"title": "Generative AI, Sentiment Analytics, and Digital Transformation: An Integrated Framework for Intelligent Language Pedagogy and Organizational Innovation",
+"abstract": "The convergence of Generative Artificial Intelligence (GenAI), Machine Learning (ML), and digital ecosystem analytics is reshaping both higher education pedagogy and enterprise management. While contemporary AI research often treats educational technology and organizational digital transformation as separate domains, both rely on shared computational pillars: adaptive content generation, automated feedback loops, and data-driven decision support. Drawing on recent advances in AI-mediated language instruction and technology management, this study proposes a unified socio-technical framework that bridges classroom innovation with institutional and commercial scalability. Specifically, the paper examines how multilingual conversational agents, generative content pipelines, and machine-learning sentiment analysis enhance learner outcomes in low-resource languages such as Hindi and Urdu, while parallel AI-driven workflows optimize talent acquisition and digital market strategy. By synthesizing pedagogical efficacy with organizational governance, this paper provides educators, EdTech developers, and institutional leaders with an actionable blueprint for sustainable AI adoption",
+"authors": [
+"Aamir Junaid Ahmad"
+],
+"date": "2026-12-29",
+"url": "https://doi.org/10.5281/zenodo.25748622",
+"doi": "10.5281/zenodo.25748622",
+"kind": "published",
+"pdf_url": "",
+"license": "cc-by",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25748622"
+}
+],
+"score": 5.0,
+"methods": [
+"Sentiment and stance"
+],
+"fields": [
+"Education",
+"Law and policy"
+],
+"hits": {
+"Sentiment and stance": [
+"sentiment analysis"
+]
+},
+"first_seen": "2026-12-30",
+"id": "a498ff5f8c123bc5",
+"pdf": ""
+},
+{
+"title": "Graph-Reinforced Curriculum Learning for Sarcasm and Implicit Stance Detection in Multi-Dialect Arabic Social Media",
+"abstract": "",
+"authors": [
+"S Zaky Mohamed",
+"Ramy Yasser",
+"Reem Mohamed"
+],
+"date": "2026-12-29",
+"url": "https://doi.org/10.5281/zenodo.25760851",
+"doi": "10.5281/zenodo.25760851",
+"kind": "published",
+"pdf_url": "",
+"license": "cc-by",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Zenodo (CERN European Organization for Nuclear Research)",
+"url": "https://doi.org/10.5281/zenodo.25760851"
+}
+],
+"score": 4.5,
+"methods": [
+"Sentiment and stance"
+],
+"fields": [
+"Media and platforms"
+],
+"hits": {
+"Sentiment and stance": [
+"Stance Detection"
+]
+},
+"first_seen": "2026-12-30",
+"id": "4e89fa6ffda9088e",
+"pdf": ""
+},
+{
+"title": "Decoding ESG discourse in the Chinese port sector: topic modeling and semantic network analysis",
+"abstract": "Ports are critical infrastructure nodes in global supply chains yet face mounting pressure to address Environmental, Social, and Governance (ESG) imperatives. Current research offers limited visibility into the content, emphasis, and framing choices embedded within port companies’ ESG disclosures. To address this gap, this study conducts a comprehensive textual analysis of ESG reports from ten listed Chinese port companies spanning 2018–2022. Using structural topic modeling with firm identity as a covariate and semantic network analysis with Jaccard‑normalized co‑occurrence, the results reveal a pronounced asymmetry that governance and social dimensions receive extensive discursive treatment, while environmental themes remain structurally peripheral. Considerable across firm heterogeneity is also evident, with most topics dominated by one or two firms rather than constituting an industry wide focus. This fragmentation suggests that ESG reporting in this context operates as a firm level strategic practice rather than a standardized routine, shaped by institutional pressures and diverse legitimacy strategies. Our findings contribute to the ESG communication and port governance literature by demonstrating how computational text mining can uncover the discursive construction of sustainability in settings where political and market logics are deeply intertwined.",
+"authors": [
+"Qiang Zhang",
+"庞明珠",
+"Louise Lu Li",
+"Zheng Wan"
+],
+"date": "2026-12-28",
+"url": "https://doi.org/10.1080/03088839.2026.2779643",
+"doi": "10.1080/03088839.2026.2779643",
+"kind": "published",
+"pdf_url": "",
+"license": "",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Maritime Policy & Management",
+"url": "https://doi.org/10.1080/03088839.2026.2779643"
+}
+],
+"score": 13.0,
+"methods": [
+"Topic models",
+"Content and discourse"
+],
+"fields": [
+"Politics",
+"Law and policy"
+],
+"hits": {
+"Topic models": [
+"topic modeling"
+],
+"Content and discourse": [
+"text mining"
+]
+},
+"first_seen": "2026-12-30",
+"id": "d2fe08139868846a",
 "pdf": ""
 },
 {
@@ -245,6 +1381,47 @@
 },
 "first_seen": "2026-12-29",
 "id": "c850e207dcd315e5",
+"pdf": ""
+},
+{
+"title": "Prompt Semantics",
+"abstract": "Background: The growing use of Large Language Models (LLMs) has transformed natural language into an operational interface through which users can request, regulate, and revise machine-generated content. At the centre of this interaction is the prompt, identified not merely as a technical input but as a communicative and metalinguistic act that connects human intention with probabilistic text generation. This study examines prompt semantics from the combined perspectives of computational linguistics, pragmatics, Natural Language Processing, and Human-Computer Interaction. Methods: The theoretical analysis was integrated with a case study based on the workshop Language and Artificial Intelligence: Exploring Natural Language Processing Technologies, conducted within the international project Artificial Intelligence: Multidisciplinary Reflections at the Department of Political and Legal Sciences of the University of Messina. The workshop addressed prompt formulation, text generation, automatic summarisation, sentiment analysis, intent detection, figurative language, and machine translation. A mixed-methods approach was applied to a corpus of 58 anonymised student reflections. Results: The corpus showed substantial variations concerning prompt precision and contextualization as well as critical awareness and human control as the main themes. While translation and language learning appeared in approximately 57% to 59% of the texts, support for study and textual summarisation was identified in 56.9%. While creativity and idea generation were mentioned less frequent, 32 out of 58 reflections highlighted both the importance of prompt precision and the need to verify machine-generated responses. Students consistently associated effective interaction with clear instructions, contextual information, appropriate linguistic register, and human post-editing. Conclusion: The findings indicate that prompt competence is primarily a linguistic, pragmatic, and critical literacy rather than a merely technical skill. LLMs can support writing, learning, and multilingual communication, but their outputs require contextual interpretation, source verification, and human supervision. Prompt education should therefore integrate linguistic analysis, intercultural awareness, ethical responsibility, and critical evaluation.",
+"authors": [
+"Paola La Badessa"
+],
+"date": "2026-12-28",
+"url": "https://doi.org/10.13129/3035-062x/prnr-5915",
+"doi": "10.13129/3035-062x/prnr-5915",
+"kind": "published",
+"pdf_url": "",
+"license": "cc-by",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Preliminary Reports and Negative Results in Life Science and Humanities",
+"url": "https://doi.org/10.13129/3035-062x/prnr-5915"
+}
+],
+"score": 9.5,
+"methods": [
+"Sentiment and stance",
+"Content and discourse"
+],
+"fields": [
+"Politics",
+"Education",
+"Law and policy"
+],
+"hits": {
+"Sentiment and stance": [
+"sentiment analysis"
+],
+"Content and discourse": [
+"Natural Language Processing"
+]
+},
+"first_seen": "2026-12-30",
+"id": "238138f7770530c6",
 "pdf": ""
 },
 {
@@ -418,6 +1595,47 @@
 "pdf_tries": 0
 },
 {
+"title": "Digital diplomatic fallout: A mixed-methods analysis of social media discourse on Trump's Jerusalem declaration",
+"abstract": "This study investigates how social media users constructed meaning in response to the United States’ recognition of Jerusalem as Israel’s capital, a highly controversial geopolitical decision that triggered widespread online reactions. Situated within the field of digital diplomacy, the research adopts a mixed-methods analytical approach that combines quantitative framing analysis with qualitative thematic interpretation. A dataset of 60 publicly available Facebook posts and Twitter tweets was collected during the peak period of online engagement following the announcement in December 2017. The study identifies dominant patterns in user-generated discourse, particularly the prevalence of conflict and attribution of responsibility frames. These frames reflect polarized interpretations and active attempts to assign accountability to political actors. In addition, morality and human interest frames contribute ethical reasoning and emotionally grounded narratives, enriching the interpretive landscape of online discussions. Beyond the predefined frames, the study employs an inductive approach to uncover emergent themes embedded in the data. These include references to historical grievances, perceptions of injustice, representations of peaceful protest, diplomatic contestation, and concerns regarding future escalation. The findings demonstrate that social media platforms function not merely as spaces for reactive commentary, but as dynamic arenas where users actively negotiate meaning by integrating political, historical, and emotional dimensions. By bridging deductive and inductive analytical strategies, this research contributes to ongoing debates in digital diplomacy and political communication. It highlights the role of social media in shaping public interpretations of foreign policy decisions in real time and underscores the importance of understanding user-generated framing processes in contemporary geopolitical crises.",
+"authors": [
+"Akram Alloh",
+"Bahbibi Rahmatullah",
+"Mohd Ekram Al Hafis Bin Hashim",
+"Ronaldi Saleh Bin Umar",
+"Mohanad S. S. Abumandil"
+],
+"date": "2026-12-28",
+"url": "https://doi.org/10.31893/humanitj.2026043",
+"doi": "10.31893/humanitj.2026043",
+"kind": "published",
+"pdf_url": "",
+"license": "cc-by-nc-nd",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Humanities Journal.",
+"url": "https://doi.org/10.31893/humanitj.2026043"
+}
+],
+"score": 7.5,
+"methods": [
+"Content and discourse"
+],
+"fields": [
+"Politics",
+"Media and platforms",
+"Society and culture"
+],
+"hits": {
+"Content and discourse": [
+"framing analysis"
+]
+},
+"first_seen": "2026-12-30",
+"id": "f0015ebacca0087b",
+"pdf": ""
+},
+{
 "title": "Mapping urban disaster resilience research (2002-2025): Bibliometric analysis and LDA topic modeling",
 "abstract": "This study maps urban disaster resilience scholarship by combining bibliometric analysis with Latent Dirichlet Allocation (LDA) topic modeling. The corpus includes 3,069 English-language articles and reviews indexed in the Web of Science Core Collection (2002-2025). Publication indicators, co-citation networks, and author keyword co-occurrence were examined alongside probabilistic document-level topic distributions. Models with K = 2-15 topics were assessed using Cv and UMass coherence and log-perplexity; K = 9 was selected primarily on Cv coherence. The analyses yielded three co-citation clusters, five keyword clusters, and nine LDA topics. Dominant-topic shares were highest for climate adaptation and governance (26.85%), disaster management and recovery (15.84%), and crisis management and COVID-19 (11.89%); social resilience and disadvantaged groups accounted for 10.04%. The combined approach distinguishes intellectual foundations, explicit conceptual links, and latent themes, without treating convergence between methods as independent validation. The study provides researchers and local decision-makers with a structured reference framework for future empirical and policy-oriented inquiries.",
 "authors": [
@@ -569,6 +1787,48 @@
 },
 "first_seen": "2026-12-29",
 "id": "e0fb20bec5f6f795",
+"pdf": ""
+},
+{
+"title": "ANALISIS PERBANDINGAN SENTIMEN PENGGUNA TERHADAP CHATGPT DAN GOOGLE GEMINI BERDASARKAN KOMENTAR YOUTUBE MENGGUNAKAN METODE INDOBERT",
+"abstract": "The development of Artificial Intelligence (AI), particularly Generative Artificial Intelligence, has increased the use of conversational platforms such as ChatGPT and Google Gemini. These platforms provide various capabilities to support information retrieval, learning activities, and daily tasks. However, differences in features and user experiences may generate diverse public perceptions. This study aims to analyze and compare user sentiment toward ChatGPT and Google Gemini based on YouTube comments using the Indonesian Bidirectional Encoder Representations from Transformers (IndoBERT) method. The dataset consists of 1,200 simulated comment records, comprising 600 records for ChatGPT and 600 records for Google Gemini. Sentiment categories are divided into positive, negative, and neutral, with 200 records for each category on both platforms. The research stages include data collection, preprocessing, variable selection, tokenization, IndoBERT implementation, model training, classification, and performance evaluation. The dataset shows a balanced sentiment distribution across both platforms. However, the model performance evaluation has not yet been conducted, and the dataset still requires duplicate removal and validation using actual YouTube comments. This study is expected to provide an initial framework for applying IndoBERT to Indonesian-language sentiment analysis and comparing public perceptions of Generative AI platforms. Keyword: Sentiment Analysis; IndoBERT; ChatGPT; Google Gemini; YouTube; Natural Language Processing. Abstrak: Perkembangan teknologi Artificial Intelligence (AI), khususnya Generative Artificial Intelligence, telah meningkatkan penggunaan platform percakapan berbasis kecerdasan buatan seperti ChatGPT dan Google Gemini. Kedua platform tersebut memiliki berbagai kemampuan untuk mendukung pencarian informasi, kegiatan pembelajaran, serta penyelesaian pekerjaan sehari-hari. Namun, perbedaan fitur dan pengalaman penggunaan dapat menghasilkan beragam persepsi dari masyarakat. Penelitian ini bertujuan untuk menganalisis dan membandingkan sentimen pengguna terhadap ChatGPT dan Google Gemini berdasarkan komentar YouTube menggunakan metode Indonesian Bidirectional Encoder Representations from Transformers (IndoBERT). Dataset yang digunakan terdiri atas 1.200 baris data komentar simulasi, dengan pembagian 600 data ChatGPT dan 600 data Google Gemini. Kategori sentimen dibagi menjadi tiga kelas, yaitu positif, negatif, dan netral, dengan masing-masing 200 data pada setiap kategori untuk kedua platform. Tahapan penelitian meliputi pengumpulan data, preprocessing, seleksi variabel, tokenisasi, penerapan IndoBERT, pelatihan model, klasifikasi, dan evaluasi kinerja. Hasil analisis dataset menunjukkan bahwa distribusi sentimen pada kedua platform memiliki komposisi yang seimbang. Namun, evaluasi kinerja model belum dilakukan dan dataset masih memerlukan penghapusan data duplikat serta validasi menggunakan komentar YouTube asli. Penelitian ini diharapkan dapat menjadi kerangka awal penerapan IndoBERT dalam analisis sentimen bahasa Indonesia serta perbandingan persepsi masyarakat terhadap platform Generative AI. Kata kunci: Analisis Sentimen; IndoBERT; ChatGPT; Google Gemini; YouTube; Natural Language Processing",
+"authors": [
+"Eva Siahaan",
+"Emia Kristiana Br Sitepu",
+"Siska Sinuhaji"
+],
+"date": "2026-12-28",
+"url": "https://doi.org/10.54314/rfat3n23",
+"doi": "10.54314/rfat3n23",
+"kind": "published",
+"pdf_url": "",
+"license": "cc-by-sa",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "JOURNAL OF SCIENCE AND SOCIAL RESEARCH",
+"url": "https://doi.org/10.54314/rfat3n23"
+}
+],
+"score": 6.5,
+"methods": [
+"Sentiment and stance",
+"Content and discourse"
+],
+"fields": [
+"Media and platforms"
+],
+"hits": {
+"Sentiment and stance": [
+"Sentiment Analysis",
+"sentiment analysis"
+],
+"Content and discourse": [
+"Natural Language Processing"
+]
+},
+"first_seen": "2026-12-30",
+"id": "b51092f042ddf076",
 "pdf": ""
 },
 {
@@ -806,6 +2066,42 @@
 "pdf_tries": 0
 },
 {
+"title": "From the Computational Turn to Curricular Innovation: Implications of Computational Communication Research for Communication Education in Thailand",
+"abstract": "This paper delineates the emergence and development of Computational Communication Research (CCR) as a significant subfield within computational social science, emphasizing its epistemological foundations, methodological approaches, and pedagogical practices. It traces CCR's historical evolution, highlighting a paradigm shift among communication scholars from passive academic consumers to active research innovators in the digital realm. The paper compares computational techniques such as content mining, user analytics, and experimental methods with traditional communication research methodologies, including surveys and content analysis. It advocates incorporating cultural and critical perspectives, emphasizing interpretive scholarship and hermeneutic frameworks to mitigate naive computational empiricism and algorithmic bias. The paper reviews current university curricula, emphasizing programming, algorithmic literacy, and open science. Finally, it proposes recommendations for media education in Thailand to cultivate culturally grounded computational research for curriculum development.",
+"authors": [
+"Suwichit Sean Chaidaroon"
+],
+"date": "2026-12-28",
+"url": "https://so01.tci-thaijo.org/index.php/CMAP/article/view/291597",
+"doi": "",
+"kind": "published",
+"pdf_url": "https://so01.tci-thaijo.org/index.php/CMAP/article/download/291597/184966",
+"license": "",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Communication and Media in Asia Pacific (CMAP)",
+"url": "https://so01.tci-thaijo.org/index.php/CMAP/article/view/291597"
+}
+],
+"score": 5.0,
+"methods": [
+"Content and discourse"
+],
+"fields": [
+"Education",
+"Society and culture"
+],
+"hits": {
+"Content and discourse": [
+"content analysis"
+]
+},
+"first_seen": "2026-12-30",
+"id": "f437e0761fbc5eaf",
+"pdf": ""
+},
+{
 "title": "Altered States: Enhanced Potential? A Qualitative Content Analysis of Reddit Accounts of LSD and Psilocybin Mushroom Use During Sport and Exercise",
 "abstract": "The present study examined how Reddit users described their experiences with lysergic acid diethylamide (LSD) or psilocybin mushrooms during sport and exercise, whether they reported changes in performance and how they evaluated those changes. Searches of r/LSD and r/shrooms using four sport- and exercise-related terms yielded 504 thread records for screening. Of these, 91 contained 473 eligible first-person accounts. For the inductive content analysis, two researchers independently open-coded 21 accounts from ten threads, then met to revise their codes and develop six categories. Each of three researchers applied the categories to the accounts they extracted. Performance claims, their direction and their evidentiary basis were coded separately. Affective, social and spiritual experiences appeared in 288 of 473 accounts. Energy and exertion appeared in 86 of 149 accounts containing a performance claim and in 52 of 324 without one. Of the 149 accounts that addressed performance, 120 described improvement, 15 impairment, six mixed outcomes, five no change and three an unclear direction. Of the 120 accounts describing improvement, 95 relied on subjective perception alone and 25 included a self-reported performance metric. Fifteen of the 120 also described a risk, precaution or adverse experience. Most accounts did not evaluate performance. When users did evaluate performance, they usually reported improvement. Self-selection and the absence of independently verified outcomes limit conclusions to what users described in these two communities.",
 "authors": [
@@ -885,6 +2181,44 @@
 "pdf": ""
 },
 {
+"title": "The Semantic Change in Arabic Loanwords in the Mandailing Language: A Semantic Analytical Study",
+"abstract": "This study examines the semantic changes affecting words borrowed from Arabic into the Mandailing language, a local language of North Sumatra, Indonesia, from the perspective of semantics. It starts from the strong influence of Arabic on the vocabulary of this language, which results from long historical and religious interaction. The study aims to identify the Arabic loanwords found in Mandailing and to describe the changes in their meanings. It adopts a descriptive qualitative approach based on library research; data were collected from dictionaries and interviews with native speakers, and analyzed at the phonological, morphological, and semantic levels. One hundred words were analyzed. Seven words (7%) underwent narrowing of meaning, among them kitop, from Kitab, which denotes books of all kinds in Arabic but only religious books in Mandailing, while ninety-three words (93%) retained their original meaning, such as adat, from adat. No case of broadening, deterioration, amelioration, or complete shift was found. Narrowing was associated with differences in cultural context, specialization of the domain of use, the social function of the words, and communicative needs, and stability prevailed in religious, temporal, and material vocabulary. The phenomenon confirms the close relationship between language, culture, and communal identity.",
+"authors": [
+"Khoirotun Nisa Lubis",
+"Rani Ismil Hakim",
+"Rahmat Linur"
+],
+"date": "2026-12-28",
+"url": "https://doi.org/10.56806/jh.v7i4.517",
+"doi": "10.56806/jh.v7i4.517",
+"kind": "published",
+"pdf_url": "https://academicareview.com/index.php/jh/article/download/517/328",
+"license": "cc-by",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "JURNAL HURRIAH: Jurnal Evaluasi Pendidikan dan Penelitian",
+"url": "https://doi.org/10.56806/jh.v7i4.517"
+}
+],
+"score": 4.5,
+"methods": [
+"Embeddings and meaning"
+],
+"fields": [
+"Society and culture"
+],
+"hits": {
+"Embeddings and meaning": [
+"Semantic Change"
+]
+},
+"first_seen": "2026-12-30",
+"id": "b3b77270b2b227d9",
+"pdf": "pdfs/b3b77270b2b227d9.pdf",
+"pdf_tries": 0
+},
+{
 "title": "IMPLICIT INFLUENCES OF EDUCATIONAL MARKETING IN TURKIYE",
 "abstract": "Purpose – The study investigates how educational marketing communications shape the decisions of students, families, and educators in Türkiye, where the number of universities grew from 76 in 2000 to over 200 by 2020. It asks to what extent marketing informs these stakeholders and to what extent it implicitly influences their preferences. Methodology – Drawing on the extended marketing mix (7Ps) and embodied cognition theory, the study combines a review of the educational marketing literature with online surveys of students (n = 412), families (n = 287), and educators (n = 198). The study used correlation analysis, multiple regression, and lexicon-based sentiment analysis of open-ended responses to assess how marketing channels, financial considerations, cultural values, and emotional appeals shape educational choices. Findings – Social media engagement, scholarship availability, and program reputation best predicted students' enrollment preferences (adjusted R² = .72). Families emphasized affordability and institutional reputation (adjusted R² = .65), and their trust in marketing materials was strongly associated with family involvement in decision-making (r = .73). Educators valued authentic student testimonials and consistency between marketing and institutional practice (adjusted R² = .61), yet only 35% believed that marketing materials reflect institutional realities. Positive sentiment toward marketing declined from students (65%) to families (55%) and educators (35%), revealing a gap between marketing promises and institutional experience that widens with proximity to the institution. Lower-income students responded more to digital advertising, and higher-income families to campus visits. Conclusion – Marketing in Turkish higher education operates at an explicit level (digital engagement, financial incentives, program reputation) and an implicit level (cultural values, emotional resonance, embodied experience, trust). The digital-physical divide in marketing reception carries equity implications, and the public-foundation asymmetry in marketing capacity raises policy questions. Institutions that align their messages with their actual offerings are more likely to build lasting stakeholder trust. Keywords: Educational marketing, higher education, decision-making, implicit influences, embodied cognition",
 "authors": [
@@ -900,6 +2234,11 @@
 {
 "source": "OpenAlex",
 "venue": "",
+"url": "https://doi.org/10.17261/pressacademia.2026.2081"
+},
+{
+"source": "OpenAlex",
+"venue": "Journal of Management Marketing and Logistics (JMML)",
 "url": "https://doi.org/10.17261/pressacademia.2026.2081"
 }
 ],
@@ -974,7 +2313,7 @@
 "url": "https://jurnalmahasiswa.com/index.php/teknobis/article/view/4763",
 "doi": "",
 "kind": "published",
-"pdf_url": "",
+"pdf_url": "https://jurnalmahasiswa.com/index.php/teknobis/article/download/4763/3250",
 "license": "",
 "versions": [
 {
@@ -1002,7 +2341,8 @@
 },
 "first_seen": "2026-12-29",
 "id": "4c9ee40add6d6ca0",
-"pdf": ""
+"pdf": "",
+"pdf_tries": 0
 },
 {
 "title": "Digital Innovation and the Circular Economy: Knowledge-Based Pathways and Macroeconomic Insights from a Systematic Review",
@@ -1117,6 +2457,36 @@
 "id": "f9c271b11eeb10b8",
 "pdf": "",
 "pdf_tries": 3
+},
+{
+"title": "Representation and tuning controls for quantum kernels in political veracity classification",
+"abstract": "Quantum classifiers for political text should be evaluated against classical models that account for input representation and model selection. We estimate the predictive gain of simulated quantum kernels on 981 PolitiFact news titles and 22,926 LIAR2 statements after duplicate and label-conflict removal. Full-dimensional and matched-input models are compared across three training sample sizes per dataset and ten random seeds, with model selection based on validation data and uncertainty estimated from paired test predictions. Mean quantum-minus-classical macro-F1 differences range from -0.0309 to +0.0008; all six multiplicity-adjusted intervals include zero. On LIAR2, adjusted upper bounds on quantum gain remain below 0.015 under both observation-based and speaker-based resampling. At the largest PolitiFact training size, quantum macro-F1 is 0.8206 versus 0.8200 for the initial matched classical kernel and 0.8569 for the full-dimensional classical model. Alternative classical tuning changes the matched-input difference from +0.0006 to +0.0157, although the direct tuning-change interval includes zero. These findings quantify the predictive contribution of quantum kernels and demonstrate why comparisons should include both full-dimensional and matched classical references with explicit tuning conditions.",
+"authors": [
+"Takahiro Tsuchiya"
+],
+"date": "2026-12-26",
+"url": "https://doi.org/10.48550/arxiv.2612.42542",
+"doi": "10.48550/arxiv.2612.42542",
+"kind": "preprint",
+"pdf_url": "https://arxiv.org/pdf/2612.42542",
+"license": "cc-by",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "arXiv",
+"url": "https://doi.org/10.48550/arxiv.2612.42542"
+}
+],
+"score": 5.5,
+"methods": [],
+"fields": [
+"Politics"
+],
+"hits": {},
+"first_seen": "2026-12-30",
+"id": "3cb696107558bef5",
+"pdf": "pdfs/3cb696107558bef5.pdf",
+"pdf_tries": 0
 },
 {
 "title": "Navigating Convolutions and Ethical Imperatives in AI-Driven Cross-Border Customer Communications",
@@ -3750,6 +5120,48 @@
 "first_seen": "2026-12-23",
 "id": "014bf898f8ab6156",
 "pdf": ""
+},
+{
+"title": "Context-Aware Weak Supervision for Low-Resource Hate Discourse Detection: A Transformer-Based Framework Applied to Islamophobia",
+"abstract": "The growing prevalence of Islamophobia-related discourse on social media has heightened concerns about online hate, discrimination, and anti-Muslim narratives, yet such discourse is often expressed implicitly and depends on context, intent, and target rather than explicit slurs. Weak-supervision approaches have reduced annotation cost on general hate-speech tasks, but prior Islamophobia-specific studies have relied on fully supervised learning and have not modeled the ambiguity between Islamophobia-related, non-Islamophobic, and neutral discourse. This study proposes a two-stage weak-supervision-to-fine-tuning transformer framework for contextual Islamophobia discourse detection in an annotation-scarce setting, using 28,884 Twitter posts collected through Islamophobia-related keywords and hashtags. We used the remaining 27,712 tweets for weak labeling and reserved 1,172 tweets for manual annotation, supervised refinement, validation, and out-of-fold evaluation. Topic and conflict keywords were identified from the corpus, sentiment analysis was used to guide conflict-term discovery, and pseudo-labels were generated for three classes. HateBERT, RoBERTa, BERTweet, CNN, and BiLSTM were compared under repeated stratified five-fold cross-validation with three random seeds. Transformer-based models outperformed the neural baselines by approximately 10 to 13 percentage points in macro-F1. BERTweet achieved the highest overall performance (92.30% macro-F1), followed by RoBERTa (91.47%) and HateBERT (90.87%), although its advantage over RoBERTa was not statistically significant. These results demonstrate the potential of weak supervision to support the detection of Islamophobia-related discourse while reducing reliance on manual annotation. The framework addresses an underexplored problem in prior Islamophobia-specific research: distinguishing hostile discourse from non-hostile discussions of Islam and unrelated content.",
+"authors": [
+"Abdessamade El Ghandour",
+"Yacine Labrik",
+"Ismail Akharraz"
+],
+"date": "2026-12-21",
+"url": "https://doi.org/10.21015/vtse.v14i4.2585",
+"doi": "10.21015/vtse.v14i4.2585",
+"kind": "published",
+"pdf_url": "https://vfast.org/journals/index.php/VTSE/article/download/2585/1992",
+"license": "cc-by",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "VFAST Transactions on Software Engineering",
+"url": "https://doi.org/10.21015/vtse.v14i4.2585"
+}
+],
+"score": 6.5,
+"methods": [
+"Sentiment and stance",
+"Classification"
+],
+"fields": [
+"Media and platforms"
+],
+"hits": {
+"Sentiment and stance": [
+"sentiment analysis"
+],
+"Classification": [
+"RoBERTa"
+]
+},
+"first_seen": "2026-12-30",
+"id": "c3313cb2feb31b60",
+"pdf": "pdfs/c3313cb2feb31b60.pdf",
+"pdf_tries": 0
 },
 {
 "title": "Memory and affective engagement characterise older adults’ music choices to alleviate feelings of loneliness",
@@ -6913,6 +8325,47 @@
 "pdf_tries": 0
 },
 {
+"title": "Analyzing Tourist Satisfaction Factors Using Artificial Intelligence and Natural Language Processing: A Case Study of Online Reviews in Luang Prabang Province, Lao PDR",
+"abstract": "This research aims to analyze the factors affecting tourist satisfaction in Luang Prabang, Lao PDR, by utilizing Artificial Intelligence (AI) and Natural Language Processing (NLP) to analyze tourist opinions. The study employs Aspect-Based Sentiment Analysis (ABSA) to extract and analyze tourist opinions from online reviews on the TripAdvisor platform over a 4-year period (2022–2025). The data was extracted in January 2026. After applying strict inclusion and exclusion criteria, the final dataset comprised 3,753 valid and complete reviews. Data analysis was performed using a Meta-Ensemble approach, integrating rule-based aspect extraction with multiple sentiment analysis models, including TextBlob, VADER, Stanza, and a Pre-trained Multilingual BERT. Model performance was evaluated against a human-annotated gold-standard dataset (n = 300). The analysis results indicate that tourists exhibit a high level of overall satisfaction, with an average score of 4.22 out of 5 and a high positive sentiment rate of 85.50% (arithmetic mean of continuous polarity scores). The most frequently mentioned factors driving satisfaction are Culture (mentioned in 47.72% of reviews, with 87.61% positive aspect-level sentiment), Service (40.15%, 90.84% positive), Value for Money (31.23%, 84.03% positive), Food (28.94%, 92.73% positive), and Atmosphere (33.84%, 82.20% positive). Conversely, Accessibility/Transport was mentioned in 26.94% of reviews, exhibiting the lowest positive sentiment rate (20.63%). The Meta-Ensemble model, utilizing a majority voting mechanism, demonstrated a balanced classification of 85.50% Positive, 8.40% Neutral, and 6.10% Negative. This research highlights the potential of utilizing AI ensemble techniques to analyze tourism data and serves as a vital foundation for entrepreneurs and policymakers in formulating strategies for sustainable tourism development.",
+"authors": [
+"phoneouthai THIPPHAVANH",
+"Watis Leelapatra"
+],
+"date": "2026-12-16",
+"url": "https://doi.org/10.69692/sujmrd1204f212",
+"doi": "10.69692/sujmrd1204f212",
+"kind": "published",
+"pdf_url": "https://su-journal.edu.la/index.php/su/article/download/1860/916",
+"license": "",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Vālasān vithanyāsāt mahāvithanyālai Suphānuvong",
+"url": "https://doi.org/10.69692/sujmrd1204f212"
+}
+],
+"score": 6.5,
+"methods": [
+"Sentiment and stance",
+"Content and discourse"
+],
+"fields": [
+"Law and policy"
+],
+"hits": {
+"Sentiment and stance": [
+"Sentiment Analysis",
+"sentiment analysis"
+],
+"Content and discourse": [
+"Natural Language Processing"
+]
+},
+"first_seen": "2026-12-30",
+"id": "a12ba2329dcd1652",
+"pdf": ""
+},
+{
 "title": "FROM SAHIB TO JUGAAD: HINDI AND HINDUSTANI LEXICAL BORROWINGS IN ENGLISH – SEMANTIC CHANGE AND CULTURAL ADAPTATION FROM THE COLONIAL PERIOD TO THE DIGITAL AGE",
 "abstract": "Languages do not develop in isolation. They grow through contact with other languages, cultures and communities. English, in particular, has absorbed words from many linguistic traditions, and its interaction with the Indian subcontinent has contributed significantly to its vocabulary. Words such as sahib, pukka, chai and jugaad reflect different aspects of this historical and cultural relationship. This paper examines the presence and changing use of Hindi- and Hindustani-associated words in English, focusing on the relationship between language, cultural identity and social experience. It considers how selected words travelled across linguistic boundaries, acquired new meanings and became part of different forms of English usage. The discussion moves from the colonial period, when many Indian words entered the English vocabulary through administration, domestic life and everyday interaction, to contemporary English, where expressions associated with Indian culture appear in newspapers, popular writing and digital communication. The paper adopts a qualitative and exploratory approach, drawing on historical lexicography and existing scholarship on Indian English, lexical borrowing and cultural keywords. Particular attention is given to the distinction between borrowing, semantic change and code-mixing. The study argues that these words are not merely additions to English vocabulary; they also carry traces of cultural memory, social relationships and changing identities. It concludes that the movement of words between Hindi, Hindustani and English offers a valuable way of understanding the continuing evolution of Indian English.",
 "authors": [
@@ -9115,6 +10568,47 @@
 "pdf_tries": 0
 },
 {
+"title": "ANALISIS SENTIMEN BERBASIS ASPEK-TEMPORAL KOMENTAR YOUTUBE MBG: EVALUASI PELABELAN LEKSIKON, MANUAL, DAN INDOBERT",
+"abstract": "Abstrak Program Makan Bergizi Gratis (MBG) menuai aneka respons publik di media sosial, salah satunya platform YouTube. Adanya ketidaksamaan hasil studi sebelumnya ihwal sentimen MBG mengindikasikan urgensi untuk mengevaluasi teknik pelabelan dalam memetakan pandangan masyarakat. Penelitian ini berfokus mengkaji sentimen berbasis aspek dan temporal pada komentar YouTube mengenai MBG, sekaligus membandingkan penggunaan pelabelan berbasis leksikon, manual, serta IndoBERT. Pengkajian melingkupi enam dimensi, yakni mutu dan nutrisi makanan, penyaluran dan realisasi, anggaran serta potensi korupsi, target dan objektivitas penerima, pengaruh kesehatan dan anak, serta sikap mendukung atau kontra terhadap program. Sejumlah 500 komentar dianotasi secara mandiri oleh tiga individu guna menyusun Gold Standard, di mana tingkat kecocokan antar-anotator dihitung melalui Fleiss’ Kappa. Pendekatan yang dikomparasikan mencakup InSet, SentiStrength-ID, anotasi manual, serta fine-tuning IndoBERT lewat model indobenchmark/indobert-base-p1. Penilaian memakai metrik akurasi, presisi, recall, skor F1, dan matriks konfusi. Terakhir, 12.085 komentar yang telah dibersihkan dianalisis berdasarkan aspek serta rentang waktu bulanan guna memantau pergeseran opini publik atas program MBG. Kata Kunci: Analisis Sentimen, MBG, ABSA, IndoBERT, Analisis Temporal Abstract The Free Nutritious Meal (MBG) program has elicited diverse public responses on social media, including the YouTube platform. Discrepancies in previous studies regarding sentiment toward the MBG program highlight the urgent need to evaluate labeling techniques used to map public opinion. This study focuses on analyzing aspect-based and temporal sentiment in YouTube comments concerning the MBG program, while comparing three labeling approaches: lexicon-based, manual, and IndoBERT-based. The analysis covers six dimensions: food quality and nutrition; distribution and implementation; budget and potential for corruption; target beneficiaries and the objectivity of their selection; health and child-related impacts; and overall support for or opposition to the program. A total of 500 comments were independently annotated by three individuals to establish a \"Gold Standard,\" with inter-annotator agreement assessed using Fleiss’ Kappa. The approaches compared include InSet, SentiStrength-ID, manual annotation, and fine-tuning of the IndoBERT model (specifically `indobenchmark/indobert-base-p1`). Performance was evaluated using metrics such as accuracy, precision, recall, F1-score, and confusion matrices. Finally, 12,085 cleaned comments were analyzed based on specific aspects and monthly timeframes to track shifts in public opinion regarding the MBG program. Keywords: Sentiment Analysis, MBG, ABSA, IndoBERT, Temporal Analysis",
+"authors": [
+"Latifatur Rokhimah",
+"Muhammad Dzikrulah Hiakbar",
+"Sahrul Rizal",
+"Waeisul Bismi",
+"Riza Fahlapi",
+"Harsih Rianto"
+],
+"date": "2026-12-14",
+"url": "https://doi.org/10.46576/djtechno.v7i3.10523",
+"doi": "10.46576/djtechno.v7i3.10523",
+"kind": "published",
+"pdf_url": "",
+"license": "cc-by-sa",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Djtechno: Jurnal Teknologi Informasi",
+"url": "https://doi.org/10.46576/djtechno.v7i3.10523"
+}
+],
+"score": 6.0,
+"methods": [
+"Sentiment and stance"
+],
+"fields": [
+"Media and platforms",
+"Society and culture"
+],
+"hits": {
+"Sentiment and stance": [
+"Sentiment Analysis"
+]
+},
+"first_seen": "2026-12-30",
+"id": "269696e9cad8b3a6",
+"pdf": ""
+},
+{
 "title": "ИНСТРУМЕНТЫ DIGITAL HUMANITIES В УСТНОЙ ИСТОРИИ: ИНТЕРВЬЮ С ПРЕПОДАВАТЕЛЯМИ ПЕРМСКОГО ГОСУДАРСТВЕННОГО УНИВЕРСИТЕТА",
 "abstract": "С распадом Советского Союза в исторической науке произошел отказ от методологического монизма, начался глубокий пересмотр ключевых тем отечественной и мировой истории. Несмотря на то, что многие преподаватели истории КПСС сохраняют связи с университетом, а часть из них и спустя более чем 30 лет является штатными сотрудниками вузов, интерес к их жизненному пути находится на периферии исторического знания. В статье рассматриваются три интервью с бывшими преподавателями кафедры истории КПСС Пермского государственного университета как небольшой, но показательный корпус для апробации методов компьютерной лингвистики и машинного обучения. Анализ интервью представляет собой попытку сопоставить результаты «дальнего» и «ближнего» чтения: методы тематического моделирования и статистического анализа лексики задают макрооптику, в то время как нарративный разбор отдельных интервью обеспечивает микрооптику. Сравнение этих уровней позволяет уточнить интерпретацию биографических нарративов, показать, где цифровые методы подтверждают, а где проблематизируют выводы традиционной устной истории. Методы цифровых гуманитарных наук используются для извлечения ключевых слов при помощи tf-idf, анализа тональности текста, автоматического извлечения тем при помощи topic modeling. Работа предлагает пример организации исследования с цифровыми технологиями – от дизайна корпуса до набора методов и демонстрации их аналитических возможностей. With the collapse of the Soviet Union there was a rejection of methodological monism in historical science; a revision of themes and plots of Russian and world history began in Russian historiography. Even though many teachers of Party history retain ties with the university, and some are still full-time faculty members more than 30 years later, interest in their life path is on the periphery of historical knowledge. The paper contains three interviews with former faculty members of the CPSU History Department at Perm State University, serving as a small but representative sample for testing computational linguistics and machine learning methods. The analysis of the interviews compares the results of \"distant\" and \"close\" readings: thematic research, statistical analysis, and vocabulary provide a macro-view, while narrative analysis requires a micro-view. Comparing these levels allows for a more refined interpretation of biographical narratives, demonstrating where digital methods confirm and where they challenge traditionally tired histories. Digital humanities methods are used for tf-idf keyword extraction, sentiment analysis of text and voice, and automatic topic extraction using topic modeling. This work does not claim to be a guidebook but rather offers an example of research into an organization with digital technologies – from the design of the framework to a set of methods and the promotion of their analytical capabilities.",
 "authors": [
@@ -10136,6 +11630,48 @@
 "pdf_tries": 0
 },
 {
+"title": "Resolving the Satisfaction–Attrition Paradox in National Open Education: A Cost-Sensitive Aspect-Based Sentiment Analysis Framework for SWAYAM MOOCs",
+"abstract": "Massive Open Online Courses (MOOCs) promise equitable access to higher education, yet persistent attrition remains an unresolved structural barrier. In India’s national SWAYAM platform, enrollment exceeds 18 million learners, while proctored certification rates across national coordinators remain between 0.99% and 7.42% (Ahmad, 2023). Paradoxically, computational sentiment analyses of public learner reviews report overwhelmingly positive polarity—exhibiting a mean compound score of 0.760 ± 0.289 and deep-learning classification accuracy exceeding 94%—even as over nine-tenths of enrolled learners fail to complete their courses (Ahmad, 2023). This study examines this satisfaction–attrition paradox through a critical methodological re-evaluation of existing SWAYAM review analytics and proposes a cost-sensitive Aspect-Based Sentiment Analysis (ABSA) framework. Diagnostic re-examination of confusion matrices from prior convolutional sentiment modeling (Ahmad, 2023) demonstrates that high aggregate accuracy masks severe minority-class collapse, wherein 94.4% of negative reviews and 96.4% of neutral reviews are misclassified as positive due to extreme class skew (94.3% positive test instances). Furthermore, coarse document-level polarity obscures actionable pedagogical friction embedded within otherwise favorable reviews. To address these limitations, this paper integrates Self-Determination Theory and the Community of Inquiry framework with an imbalance-aware transformer pipeline utilizing focal loss and multi-label aspect extraction. The resulting methodological blueprint establishes macro-F1 and minority-recall benchmarks alongside a structured data-collection protocol pairing public Class Central reviews with internal SWAYAM post-course feedback, enabling instructional designers to isolate latent attrition triggers prior to learner disengagement.",
+"authors": [
+"Shruti Kolte",
+"Ruchi Mishra",
+"Kalpesh Anand Gaikwad",
+"Firozkhan Khurshit Khan",
+"Pranjali Rajeshwar Andhale",
+"Deepika Saravagi"
+],
+"date": "2026-12-12",
+"url": "https://doi.org/10.1922/comdem.v4i1.1.19787",
+"doi": "10.1922/comdem.v4i1.1.19787",
+"kind": "published",
+"pdf_url": "https://comdem.org/index.php/comdem/article/download/19787/13170",
+"license": "cc-by",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Computer and Decision Making: An International Journal",
+"url": "https://doi.org/10.1922/comdem.v4i1.1.19787"
+}
+],
+"score": 4.5,
+"methods": [
+"Sentiment and stance"
+],
+"fields": [
+"Education"
+],
+"hits": {
+"Sentiment and stance": [
+"Sentiment Analysis",
+"sentiment analyses"
+]
+},
+"first_seen": "2026-12-30",
+"id": "c4efdccd02775bac",
+"pdf": "pdfs/c4efdccd02775bac.pdf",
+"pdf_tries": 0
+},
+{
 "title": "Descriptive Quality in the Second Half of Surah Al-Baqarah (Verses 142–286): A Comparative Content-Analysis Architecture and Curricular Implications for Quality 5.0–Grounded Smart Education (Q5-GSE)",
 "abstract": "Solo-authored conceptual working paper (Paper 15 of the Q5-GSE Higher Education Governance & University 5.0 Series), grounded in 29 verified APA 7th peer-reviewed references and paired with an open-access 163-formula diagnostic workbook (Dataset15_Q5GSE_Quranic_Descriptive_Quality_Audit_Matrix_2026.xlsx, CC-BY 4.0) covering 24 auditable ISO 21001:2025 indicators (QDP-01–QDP-24). Purpose: Scholarly and curricular engagement with Surah Al-Baqarah frequently fragments verses atomistically, lacks reproducible coding protocols or inter-rater reliability checks, and increasingly relies on unverified machine translation or large language models (LLMs) that distort Qur’anic cognitive synonyms and ethical nuances. This working paper develops a transparent comparative content-analysis architecture for the second half of Surah Al-Baqarah (verses 2:142–286) and translates its ethical, legislative, and pedagogical structures into Quality 5.0–Grounded Smart Education (Q5-GSE) curricular governance. Design/Methodology/Approach: Integrating literary and text-linguistic coherence scholarship on Surah Al-Baqarah, computational Qur’anic clustering and ontology research, Arabic–English translation mediation studies, and AI-ethics literature in religious education, the study constructs a three-layer analytical and curricular architecture mapped to 24 auditable ISO 21001:2025 indicators (QDP-01 to QDP-24) in Companion Dataset 15. Findings/Architectural Synthesis: The architecture defines 'descriptive quality' strictly as the methodological transparency, contextual adequacy, lexical fidelity, and pedagogical usefulness of scholarly analysis—never as a theological appraisal of the revealed text. It operationalizes Pan-Quranic Codebook v1.0 (QD-01–QD-10), six rhetorical mechanisms (RM-01–RM-06), dual-coder verification (Cohen’s kappa >= 0.85), normalized comparative density testing (verses 1–141 vs. 142–286), ring-composition mapping, and constructive alignment of anchor passages—including Wasatiyyah (2:143), Ayat al-Afaq (2:164), Ayat al-Birr (2:177), Ayat al-Kursi (2:255), sensory parables (2:261–265), and Ayat al-Dayn (2:282)—into values-based curricula governed by human-in-the-loop AI safeguards. Five testable propositions (P1–P5) are formulated. Practical Implications: Faculties of Education, Islamic Studies departments, curriculum developers, and computational humanities teams can deploy the domain-authentic 0–4 maturity codebook, four-stage implementation roadmap, and unpopulated Dataset 15 workbook (163 live formulas) to build open, reproducible Qur’anic corpora and values-based instructional modules. Originality/Value: This paper bridges classical text-linguistic Qur’anic studies, auditable computational content analysis, and ISO 21001:2025 values-based curricular quality assurance within an open-access framework scalable across all 114 surahs.",
 "authors": [
@@ -10478,7 +12014,7 @@
 },
 {
 "title": "Cross-tier configuration of sports–health integration policy instruments in China: a full-text analysis of national, provincial and municipal documents",
-"abstract": "Background Sports–health integration (SHI) is a core component of China’s Healthy China strategy. Accounts of how SHI policy instruments differ across tiers rest largely on comparisons between documents sampled at different administrative levels, and whether these can be read as evidence of hierarchical policy weakening is contested. We describe the instrument configuration of SHI documents at national, provincial and municipal tiers. Methods We assembled a purposeful sample of 31 SHI policy documents issued between 2016 and 2026 (14 national, 5 Zhejiang provincial, 3 Taizhou municipal, 8 other provincial, 1 other municipal). Full texts were coded with a four-category, 21-sub-category adaptation of the Rothwell–Zegveld framework; coding was performed by a large language model with 20% of clauses verified by two human coders. Coordination clauses and integration domains (F1–F5) were coded independently from the same texts. Exploratory fuzzy-set QCA (fsQCA) used four text-measurable conditions. Multi-platform social media discourse (95 items, 156 codings) provided triangulation. Results Demand-side instruments declined monotonically across the Zhejiang–Taizhou sequence (12.6%, 9.0%, 5.5%), whereas supply-side instruments increased (31.5%, 35.4%, 38.7%) and environmental and system-side shares stayed close to national values. Sub-category composition shifted away from capacity-building and rule-setting (talent cultivation −70%, monitoring and evaluation −71%, information services −64%, regulatory instruments −59%) toward facility construction (+172%), target planning (+120%) and organizational build-up (+322%). Sports–rehabilitation integration was the densest domain at every tier; raw domain counts were length-confounded and are also reported as density per 1,000 characters. Eight other-provincial documents did not reproduce the decline (12.2%), indicating a property of the studied provincial–municipal pair rather than a general gradient. The exploratory fsQCA yielded no robust sufficiency solution (consistency 0.502) and no condition approached the necessity threshold. Conclusion What differs across tiers is not the overall instrument mix but its composition. Within the demand category the contraction is concentrated in instruments requiring recurrent expenditure, while procurement and demonstration pilots rise — a pattern consistent with substitution of low-cost visible commitments for high-cost sustained ones. Capacity-building and monitoring instruments fall most sharply. The pattern is compatible with a functional division of labor rather than with dilution of policy substance.",
+"abstract": "Background: Sports-health integration (SHI) is a core component of China's Healthy China strategy. Accounts of how SHI policy instruments differ across tiers rest largely on comparisons between documents sampled at different administrative levels, and whether these can be read as evidence of hierarchical policy weakening is contested. We describe the instrument configuration of SHI documents at national, provincial and municipal tiers. Methods: We assembled a purposeful sample of 31 SHI policy documents issued between 2016 and 2026 (14 national, 5 Zhejiang provincial, 3 Taizhou municipal, 8 other provincial, 1 other municipal). Full texts were coded with a four-category, 21-sub-category adaptation of the Rothwell-Zegveld framework; coding was performed by a large language model with 20% of clauses verified by two human coders. Coordination clauses and integration domains (F1-F5) were coded independently from the same texts. Exploratory fuzzy-set QCA (fsQCA) used four text-measurable conditions. Multi-platform social media discourse (95 items, 156 codings) provided triangulation. Results: Demand-side instruments declined monotonically across the Zhejiang-Taizhou sequence (12.6%, 9.0%, 5.5%), whereas supply-side instruments increased (31.5%, 35.4%, 38.7%) and environmental and system-side shares stayed close to national values. Sub-category composition shifted away from capacity-building and rule-setting (talent cultivation -70%, monitoring and evaluation -71%, information services -64%, regulatory instruments -59%) toward facility construction (+172%), target planning (+120%) and organizational build-up (+322%). Sports-rehabilitation integration was the densest domain at every tier; raw domain counts were length-confounded and are also reported as density per 1,000 characters. Eight other-provincial documents did not reproduce the decline (12.2%), indicating a property of the studied provincial-municipal pair rather than a general gradient. The exploratory fsQCA yielded no robust sufficiency solution (consistency 0.502) and no condition approached the necessity threshold. Conclusion: What differs across tiers is not the overall instrument mix but its composition. Within the demand category the contraction is concentrated in instruments requiring recurrent expenditure, while procurement and demonstration pilots rise - a pattern consistent with substitution of low-cost visible commitments for high-cost sustained ones. Capacity-building and monitoring instruments fall most sharply. The pattern is compatible with a functional division of labor rather than with dilution of policy substance.",
 "authors": [
 "Han-tao Jiang",
 "Feng-ze Wu",
@@ -10562,7 +12098,7 @@
 },
 {
 "title": "Governing aging: policy evolution in China’s older adult care services (2006–2025)",
-"abstract": "Introduction Population aging has become a major policy challenge worldwide, and China faces particular pressure as it has the world’s largest older population and one of the fastest aging trajectories. In response, the Chinese government has launched a succession of older adult care service (OACS) policies, yet systematic evidence on how these policies have evolved remains limited. To fill this gap, this study conducts a quantitative analysis of China’s OACS policies using text mining, aiming to systematically explore policy topics and their evolutionary logic. Methods We analyzed 128 national OACS policy documents (2006–2025) by applying the BERTopic model to construct policy topics and two complementary dynamic analysis approaches to comprehensively reveal their evolutionary patterns and trajectories. Results The results show that the evolution of China’s OACS policy system can be summarized as a descriptive three-phase trajectory, characterized by cumulative development and continuous updating. Discussion These patterns suggest an evolutionary logic that combines long-term stability with short-term dynamic adjustments. Policy recommendations are proposed to support future policy optimization in response to population aging, offering Chinese insights for global older adult care development and providing theoretical references for aging-related policymaking.",
+"abstract": "Introduction: Population aging has become a major policy challenge worldwide, and China faces particular pressure as it has the world's largest older population and one of the fastest aging trajectories. In response, the Chinese government has launched a succession of older adult care service (OACS) policies, yet systematic evidence on how these policies have evolved remains limited. To fill this gap, this study conducts a quantitative analysis of China's OACS policies using text mining, aiming to systematically explore policy topics and their evolutionary logic. Methods: We analyzed 128 national OACS policy documents (2006-2025) by applying the BERTopic model to construct policy topics and two complementary dynamic analysis approaches to comprehensively reveal their evolutionary patterns and trajectories. Results: The results show that the evolution of China's OACS policy system can be summarized as a descriptive three-phase trajectory, characterized by cumulative development and continuous updating. Discussion: These patterns suggest an evolutionary logic that combines long-term stability with short-term dynamic adjustments. Policy recommendations are proposed to support future policy optimization in response to population aging, offering Chinese insights for global older adult care development and providing theoretical references for aging-related policymaking.",
 "authors": [
 "Zheng Wang",
 "Yu Zhang"
@@ -11114,7 +12650,7 @@
 },
 "first_seen": "2026-12-24",
 "id": "7e567dc57e3aa1ac",
-"pdf": "pdfs/7e567dc57e3aa1ac.pdf",
+"pdf": "",
 "pdf_tries": 0
 },
 {
@@ -11150,7 +12686,7 @@
 },
 "first_seen": "2026-12-23",
 "id": "c27cbda23bc59c36",
-"pdf": "pdfs/c27cbda23bc59c36.pdf",
+"pdf": "",
 "pdf_tries": 0
 },
 {
@@ -11319,7 +12855,7 @@
 },
 "first_seen": "2026-12-23",
 "id": "e7196bc09814777d",
-"pdf": "pdfs/e7196bc09814777d.pdf",
+"pdf": "",
 "pdf_tries": 0
 },
 {
@@ -11357,7 +12893,7 @@
 },
 "first_seen": "2026-12-23",
 "id": "3fb48de980c04af8",
-"pdf": "pdfs/3fb48de980c04af8.pdf",
+"pdf": "",
 "pdf_tries": 0
 },
 {
@@ -11433,7 +12969,7 @@
 },
 "first_seen": "2026-12-23",
 "id": "799c45792ce497e2",
-"pdf": "pdfs/799c45792ce497e2.pdf",
+"pdf": "",
 "pdf_tries": 0
 },
 {
@@ -11550,7 +13086,7 @@
 },
 "first_seen": "2026-12-23",
 "id": "dca3e1d2388dae57",
-"pdf": "pdfs/dca3e1d2388dae57.pdf",
+"pdf": "",
 "pdf_tries": 0
 },
 {
@@ -11587,7 +13123,7 @@
 },
 "first_seen": "2026-12-23",
 "id": "2f58d0c887d2a8ce",
-"pdf": "pdfs/2f58d0c887d2a8ce.pdf",
+"pdf": "",
 "pdf_tries": 0
 },
 {
@@ -11625,7 +13161,7 @@
 },
 "first_seen": "2026-12-23",
 "id": "f6ec9aadac2cce1c",
-"pdf": "pdfs/f6ec9aadac2cce1c.pdf",
+"pdf": "",
 "pdf_tries": 0
 },
 {
@@ -11664,6 +13200,45 @@
 },
 "first_seen": "2026-12-23",
 "id": "efb4ed1379fbad6f",
+"pdf": ""
+},
+{
+"title": "IMPLEMENTASI ALGORITMA NAÏVE BAYES DAN INDOBERTUNTUK ANALISIS SENTIMEN PENGGUNA GAME ‘FISH IT’ PADA PLATFORM ROBLOX SEBAGAI DASAR EVALUASI USER EXPERIENCE",
+"abstract": "The Roblox platform hosts a user-generated content ecosystem that produces feedback at very large volumes, making manual User Experience (UX) evaluation inefficient. This research aims to implement the Multinomial Naïve Bayes algorithm and the IndoBERT model for sentiment analysis of user reviews of the game 'Fish It' on the Roblox platform, and to translate the results into a basis for UX evaluation. Data were collected via web scraping from TikTok, yielding 9,902 raw comments; after duplicate removal 7,098 unique reviews remained, and after preprocessing (noise removal, case folding, slang normalisation, and null-value removal) 6,937 clean reviews were obtained. Automatic labelling using the pre-trained mdhugol/indonesia-bert-sentiment-classification model produced a class distribution of 40.2% Neutral, 37.9% Negative, and 21.9% Positive. The dataset was split 80:20 (stratified). Multinomial Naïve Bayes used TF-IDF vectorisation (unigram + bigram, max 100,000 features), SMOTE for class balancing, and 5-fold GridSearchCV. IndoBERT (indobenchmark/indobert-base-p1) was fine-tuned for 3 epochs. IndoBERT achieved 85.08% accuracy, outperforming the optimised Naïve Bayes (66.28%) by 18.8 percentage points, although Naïve Bayes remained more computationally efficient. Sentiment interpretation across five UX dimensions revealed that negative sentiment concentrated on the Game Mechanics dimension while positive sentiment predominated on the Social & Community Features dimension.",
+"authors": [
+"Fitri Suryani",
+"Andri Triyono",
+"Kartika Imam Santoso",
+"Dhika Malita Puspita Arum"
+],
+"date": "2026-12-10",
+"url": "https://doi.org/10.56357/xty88m76",
+"doi": "10.56357/xty88m76",
+"kind": "published",
+"pdf_url": "https://ejournal.stmikbinapatria.ac.id/index.php/JT/article/download/522/530",
+"license": "",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "TRANSFORMASI",
+"url": "https://doi.org/10.56357/xty88m76"
+}
+],
+"score": 4.5,
+"methods": [
+"Sentiment and stance"
+],
+"fields": [
+"Media and platforms"
+],
+"hits": {
+"Sentiment and stance": [
+"sentiment analysis",
+"sentiment-classification"
+]
+},
+"first_seen": "2026-12-30",
+"id": "c20cbc427002ce27",
 "pdf": ""
 },
 {
@@ -11759,7 +13334,7 @@
 },
 "first_seen": "2026-12-23",
 "id": "2b5d6df2068559d5",
-"pdf": "pdfs/2b5d6df2068559d5.pdf",
+"pdf": "",
 "pdf_tries": 0
 },
 {
@@ -11833,7 +13408,7 @@
 },
 "first_seen": "2026-12-23",
 "id": "9c4d47c1668e782c",
-"pdf": "pdfs/9c4d47c1668e782c.pdf",
+"pdf": "",
 "pdf_tries": 0
 },
 {
@@ -11876,7 +13451,7 @@
 },
 "first_seen": "2026-12-23",
 "id": "e42a2c3cf56f3377",
-"pdf": "pdfs/e42a2c3cf56f3377.pdf",
+"pdf": "",
 "pdf_tries": 0
 },
 {
@@ -11918,7 +13493,7 @@
 },
 "first_seen": "2026-12-23",
 "id": "91a7a9b4ab8694c0",
-"pdf": "pdfs/91a7a9b4ab8694c0.pdf",
+"pdf": "",
 "pdf_tries": 0
 },
 {
@@ -16265,6 +17840,33 @@
 "pdf": ""
 },
 {
+"title": "Stemmatics",
+"abstract": "Lecture 9 for the Text as Data course at UAntwerpen",
+"authors": [
+"Joey McCollum"
+],
+"date": "2026-12-03",
+"url": "https://lirias.kuleuven.be/handle/20.500.12942/798600",
+"doi": "",
+"kind": "published",
+"pdf_url": "https://lirias.kuleuven.be/retrieve/cb1f8184-f8b2-4045-8d53-aec14303217a",
+"license": "other-oa",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Lirias (KU Leuven)",
+"url": "https://lirias.kuleuven.be/handle/20.500.12942/798600"
+}
+],
+"score": 4.0,
+"methods": [],
+"fields": [],
+"hits": {},
+"first_seen": "2026-12-30",
+"id": "4292d3c822d08e38",
+"pdf": ""
+},
+{
 "title": "Extracting Child Maltreatment Features from Australian Child Protection Intake Reports: A Computational Text Analysis Study (Preprint)",
 "abstract": "BACKGROUND Child protection intake reports document notifications containing details of notifier’s concerns, person(s) involved and other detailed relevant information. Although child protection intake reports contain valuable information, their use in statistical reporting is limited by the difficulty of extracting structured information from free-text unstructured data. OBJECTIVE This study aimed to evaluate the technical feasibility of employing a computational text-analysis framework for extracting child maltreatment information from these highly sensitive data sources. METHODS 10,100 South Australian Department for Child Protection (DCP) intake reports were used in this study: 100 redacted reports were manually annotated by domain experts for 13 out of 14 features (age, sex, gender, Aboriginal and Torres Strait Islander status, special health care needs or disabilities, mental, behavioural or neurodevelopmental (MBN) disorders, suicidality, substance use, physical, emotional and sexual abuse acts, and mentions of neglect and injuries), with family household composition being the only non-annotated feature. Aboriginal Torres Strait Islander status was examined solely to verify exclusion following ethics compliance. These annotations were used to develop an annotation guide to be used as a reference for an additional 300 (out of 10,000) randomly selected reports which were used as development (n=100), validation (n=100), and evaluation (n=100) sets for the text mining methods. Subsequently, 10,000 reports were text mined on-site. The text mining pipeline incorporated three rule-based approaches: regular expressions, rule-based with subject-feature linkage, and dictionary-based with regular expressions. RESULTS Our evaluation showed promising performance for all three approaches (F1-Score>0.87) across all features. ‘Physical abuse acts’ and ‘injury mentions’ had the best F1-Scores with 0.936 and 0.950. Text mining 10,000 reports identified 39.6% (n=3,961) of reports containing at least one MBN disorder mention, including 14.8% (n=1,480) linked to children and 13.1% (n=1,307) linked to alleged perpetrators. CONCLUSIONS The results demonstrate that it is feasible to use rule-based approaches to child protection intake reports to extract information previously not available in structured format for research and reporting purposes. To our knowledge, this is the first Australian study to demonstrate the technical feasibility of computational text analysis on sensitive child protection data. Further research is needed to refine the methods and assess their application in practice; findings should be interpreted with caution.",
 "authors": [
@@ -19636,6 +21238,41 @@
 ]
 },
 "first_seen": "2026-12-29",
+"id": "af333b9b5826f9b1",
+"pdf": ""
+},
+{
+"title": "From anatomy to affection: the historical semantics of the Turkic lexeme baɣїr “liver”",
+"abstract": "This article examines the historical semantics of the Turkic lexical family represented by Old Turkic “baɣїr”, Kazakh “bawyr”, Tatar “bavır”, Tuvan “baar”, Khakas “paar”, and cognate forms. It explores how anatomical reference intersects with the linguistic conceptualisation of kinship, affection, compassion, and emotional distress across geographically dispersed Turkic speech communities. The central objective is to reconstruct the relationships among these meanings while distinguishing historically attested semantic developments from analytically plausible interpretations and later cultural reinterpretations. The study reanalyses a previously assembled comparative dataset comprising historical lexicographic attestations, literary passages, contemporary dictionary entries, phraseological units, and proverbs. Its sources encompass Old Uyghur materials, Dīwān Luġāt at-Turk, Kutadgu Bilig, Kipchak lexicography, Old Anatolian Turkish, and selected modern Turkic languages. The methodological framework integrates historical-comparative linguistics, contextual lexicalsemantic analysis, conceptual metaphor and metonymy theory, and a cultural-linguistic account of shared conceptualisations. Particular attention is paid to evidential status: dictionary definitions, contextual meanings, conventionalised figurative expressions, and interpretive reconstructions are evaluated separately. Correspondences between written forms support lexical comparison but are not presented as a comprehensive demonstration of regular phonological developments. The analysis identifies a recurrent polysemous network linking ‘liver’, ‘inner body’, ‘chest/bosom’, ‘emotional interiority’, ‘affection’ and ‘kinship’. Within this network, bodily interiority and physical proximityprovide recurrent motivations for expressions of attachment, protection, adoption, and familial belonging. Metonymic associations between an internal organ and emotional experience interact withmetaphorical mappings through which burning, hardness, and bodily pain articulate suffering and emotional disposition. Historical derivatives glossed as ‘compassionate’ establish that affective meanings are attested in earlier linguistic periods and cannot be treated as exclusively modern innovations. Nevertheless, the available evidence does not warrant arranging all meanings into a single, universallyapplicable sequence of semantic change. Cross-linguistic comparison also reveals substantial asymmetry in the distribution and conventionalisation of individual senses. In contemporary standard Turkish, “bağır” primarily denotes the chest, bosom, or figurative interior, whereas “ciğer” and “karaciğer” conventionally express the anatomical meaning ‘liver’. Such differences demonstrate that cognate vocabulary can preserve shared semantic associations while undergoing divergent lexical specialisation. The article argues that this lexical family constitutes a significant and internally differentiated component of shared Turkic linguistic and cultural heritage. Its contribution lies in connecting diachronic lexical evidence with embodied and culturally mediated meaning construction without conflating semantic recurrence with uninterrupted ritual transmission or exclusive ethnic ownership. By distinguishing lexical inheritance, documented semantic extension, and cultural reinterpretation, the study establishes a transparent analytical framework for future corpus-based investigation of semantic chronology, phraseological conventionalisation, and regional variation. It thereby clarifies both the explanatory value and the evidential limits of using organ vocabulary to investigate the historical articulation of emotion, intimacy, and social relatedness.",
+"authors": [
+"З. Отузбай"
+],
+"date": "2026-12-01",
+"url": "https://doaj.org/article/4f29f6ea56a1462d9d6f47d31b630e25",
+"doi": "",
+"kind": "published",
+"pdf_url": "",
+"license": "cc-by-nc",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Turkic Studies Journal",
+"url": "https://doaj.org/article/4f29f6ea56a1462d9d6f47d31b630e25"
+}
+],
+"score": 4.5,
+"methods": [
+"Embeddings and meaning"
+],
+"fields": [
+"Society and culture"
+],
+"hits": {
+"Embeddings and meaning": [
+"semantic change"
+]
+},
+"first_seen": "2026-12-30",
 "id": "af333b9b5826f9b1",
 "pdf": ""
 },
