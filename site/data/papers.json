@@ -1,6 +1,6 @@
 {
 "title": "Text as Data Tracker",
-"updated": "2027-01-01T18:57:59+00:00",
+"updated": "2027-01-02T17:29:42+00:00",
 "methods": [
 "Topic models",
 "Sentiment and stance",
@@ -20,19 +20,19 @@
 ],
 "sources": {
 "arXiv": {
-"last_ok": "2027-01-01",
+"last_ok": "2027-01-02",
 "error": ""
 },
 "SocArXiv": {
-"last_ok": "2027-01-01",
+"last_ok": "2027-01-02",
 "error": ""
 },
 "PsyArXiv": {
-"last_ok": "2027-01-01",
+"last_ok": "2027-01-02",
 "error": ""
 },
 "OpenAlex": {
-"last_ok": "2027-01-01",
+"last_ok": "2027-01-02",
 "error": ""
 }
 },
@@ -75,7 +75,7 @@
 "first_seen": "2027-01-01",
 "id": "659bf658978359da",
 "pdf": "",
-"pdf_tries": 1
+"pdf_tries": 2
 },
 {
 "title": "Sentiment analysis of Generation Z character discourse on X: Comparison of Naive Bayes, SVM, and logistic regression for digital citizenship education",
@@ -118,6 +118,45 @@
 },
 "first_seen": "2027-01-01",
 "id": "91cf39173334a938",
+"pdf": ""
+},
+{
+"title": "Transformer-based depression detection from Arabic social media: Comparing traditional, transformer, and hybrid models",
+"abstract": "Depression-related language in social media offers opportunities for automated text analysis, but Arabic presents challenges arising from dialectal variation, informal writing, and limited annotated resources. This study compares nine traditional machine learning classifiers, a soft-voting ensemble, two Arabic transformers, Arabic bidirectional encoder representations from transformers (AraBERT) and an Arabic BERT model pretrained on multi-dialectal Arabic tweets (MARBERT), and an AraBERT–bidirectional long short-term memory (BiLSTM)–attention hybrid on a pooled corpus of 19,306 unique Arabic social media posts labeled Non-Depressed, Depressed, or Neutral, obtained after removing duplicate texts and texts with conflicting labels. All models were evaluated on the same stratified 70/15/15 split (2,895 test posts). The synthetic minority over-sampling technique (SMOTE) was applied only to the training term frequency–inverse document frequency (TF-IDF) features of the traditional classifiers, and its effect was measured in an ablation over five random seeds; transformer-based models used class-weighted cross-entropy. Evaluation used accuracy with 95% confidence intervals, the macro-averaged harmonic mean of precision and recall (Macro-F1), per-class results, McNemar tests, and paired bootstrap intervals. Light gradient-boosting machine (LightGBM) and the soft-voting ensemble both reached 91.05% accuracy (Macro-F1 76.37% and 75.35%), against 65.32% accuracy and 26.34% Macro-F1 for the majority-class baseline; their difference was not statistically significant. SMOTE increased Macro-F1 by 1.5–2.2 points and Neutral-class F1 by 4.9–6.5 points for the boosting models without materially changing accuracy. Averaged over five seeds, MARBERT achieved the highest Macro-F1 (77.30% ± 0.49) but lower accuracy than LightGBM (90.27% ± 0.73 vs. 91.05% ± 0.04), and the hybrid did not improve on AraBERT (75.79% vs. 75.89% Macro-F1). Class weighting raised Neutral recall for the transformers, but mean Neutral F1 was at most 0.46 for every model. These findings show that class-level performance must be evaluated alongside overall accuracy.",
+"authors": [
+"Nawal Alanazi",
+"Fai Alruwaili",
+"Shahad Alanizi",
+"Yasmeen Alenzi",
+"Atef Gharbi"
+],
+"date": "2027-01-01",
+"url": "https://doi.org/10.21833/ijaas.2027.01.004",
+"doi": "10.21833/ijaas.2027.01.004",
+"kind": "published",
+"pdf_url": "",
+"license": "",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "International Journal of ADVANCED AND APPLIED SCIENCES",
+"url": "https://doi.org/10.21833/ijaas.2027.01.004"
+}
+],
+"score": 8.5,
+"methods": [
+"Content and discourse"
+],
+"fields": [
+"Media and platforms"
+],
+"hits": {
+"Content and discourse": [
+"text analysis"
+]
+},
+"first_seen": "2027-01-02",
+"id": "dd11b6fe6639f5e3",
 "pdf": ""
 },
 {
@@ -284,6 +323,53 @@
 "pdf_tries": 0
 },
 {
+"title": "HMRNet: A Hybrid Multi-Representation Network with Cross-Representation Attention and Adaptive Fusion for Stable Neural Topic Modeling",
+"abstract": "Topic modeling of short social-media text is challenged by lexical sparsity, contextual ambiguity, and reliance on a single representation space. This study proposes HMRNet (Hybrid Multi-Representation Network), a variational neural topic-modeling framework that integrates bag-of-words features, multilingual Sentence-Transformer embeddings, and TF-IDF/SVD document representations. Cross-Representation Attention (CRA) models interactions among the three representation branches, while Adaptive Fusion (AF) learns document-specific representation weights before topic inference. HMRNet was primarily evaluated on 23,370 social-media documents concerning Indonesia’s Free Nutritious Meal policy through baseline comparison, two-stage ablation, topic-number and duplicate-aware sensitivity analyses, multi-seed stability evaluation, downstream sentiment classification, and automatic and human interpretability assessment. Cross-dataset evaluation was additionally conducted on 20 Newsgroups and StackOverflow. HMRNet-Final achieved Cv = 0.7095± 0.0257, CNPMI of 0.1598, Topic Diversity of 0.9585, Topic Redundancy of 0.0043, and Topic Stability of 0.9894. Final-configuration ablation showed a larger coherence contribution from CRA than AF, while some ablated variants achieved slightly higher diversity and stability. In downstream sentiment classification, Transformer + HMRNet achieved a mean Macro-F1 of 0.7453 compared with 0.7411 for Transformer-only, although statistical evidence was mixed. Automatic evaluation indicated improved inter-topic separation, while human evaluation revealed moderate interpretability and residual ambiguity in topic interpretation. On public datasets, HMRNet showed high reproducibility on 20 Newsgroups, whereas NMF achieved stronger lexical coherence on both datasets. Overall, HMRNet provides a document-adaptive trade-off among coherence, diversity, redundancy, stability, interpretability, and downstream utility rather than universal superiority on a single metric.",
+"authors": [
+"Sunneng Sandino Berutu",
+"Brij Gupta",
+"Harsanto Harsanto",
+"Muhammad Amir Yahya",
+"Alyesa Putri Aprilia",
+"Bangun Prajadi Cipto Utomo",
+"Suratno Suratno"
+],
+"date": "2027-01-01",
+"url": "https://doi.org/10.62411/jcta.18055",
+"doi": "10.62411/jcta.18055",
+"kind": "published",
+"pdf_url": "",
+"license": "cc-by",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Journal of Computing Theories and Applications",
+"url": "https://doi.org/10.62411/jcta.18055"
+}
+],
+"score": 7.5,
+"methods": [
+"Topic models",
+"Sentiment and stance"
+],
+"fields": [
+"Media and platforms"
+],
+"hits": {
+"Topic models": [
+"Topic Modeling",
+"Topic modeling",
+"topic-modeling"
+],
+"Sentiment and stance": [
+"sentiment classification"
+]
+},
+"first_seen": "2027-01-02",
+"id": "c08b68cecb90e8a0",
+"pdf": ""
+},
+{
 "title": "Detection of Fraud in Financial Statements Based on Managerial Tone Analysis, Financial Reporting Complexity, and Anomaly Detection Algorithms",
 "abstract": "The present study aimed to identify fraudulent financial reporting based on managerial tone analysis, financial reporting complexity, and anomaly detection algorithms among companies listed on the Tehran Stock Exchange. This study was conducted using a quantitative applied research design with a correlational and explanatory approach based on machine learning and textual analysis techniques. The statistical population consisted of companies listed on the Tehran Stock Exchange between 2018 and 2024, from which 186 firms were selected using purposive screening criteria, resulting in 1302 firm-year observations. Data were collected from audited annual reports, financial statements, explanatory notes, and management discussion sections. Managerial tone was measured through sentiment analysis using natural language processing methods, while financial reporting complexity was assessed through readability indicators, report length, and disclosure structure measures. Fraudulent reporting risk was identified using abnormal accrual indicators and anomaly detection techniques including Isolation Forest, Local Outlier Factor, One-Class Support Vector Machine, Random Forest, and Autoencoder Neural Networks. Data analysis was conducted using Python, SPSS-27, and RapidMiner software through descriptive statistics, correlation analysis, logistic regression, ROC curve analysis, and machine learning model evaluation indicators including accuracy, precision, recall, F1-score, and AUC. The findings demonstrated that positive managerial tone (β = 0.31, p < 0.001), negative managerial tone (β = 0.36, p < 0.001), financial reporting complexity (β = 0.39, p < 0.001), Fog readability index (β = 0.28, p < 0.001), abnormal accruals (β = 0.47, p < 0.001), and Isolation Forest anomaly scores (β = 0.51, p < 0.001) significantly predicted fraudulent financial reporting. Correlation analysis revealed significant positive relationships among fraud risk, reporting complexity, abnormal accruals, and anomaly detection indicators (p < 0.01). Among the evaluated algorithms, the Autoencoder Neural Network demonstrated the highest predictive performance with an accuracy of 0.93 and AUC of 0.96, followed by Isolation Forest with an accuracy of 0.91 and AUC of 0.94. Machine learning-based anomaly detection techniques significantly outperformed traditional logistic regression models in identifying suspicious financial reporting patterns. The results indicate that integrating managerial tone analysis, financial reporting complexity indicators, and anomaly detection algorithms substantially improves the identification of fraudulent financial statements. The findings highlight the importance of combining textual analysis, artificial intelligence, and forensic accounting techniques within modern auditing and financial supervision systems. Furthermore, the superior performance of deep learning and anomaly detection models suggests that advanced computational technologies can significantly enhance fraud detection accuracy and support auditors and regulators in identifying hidden manipulation patterns within corporate financial disclosures.",
 "authors": [
@@ -321,7 +407,7 @@
 "first_seen": "2027-01-01",
 "id": "eeb7dc546adbe1a6",
 "pdf": "",
-"pdf_tries": 1
+"pdf_tries": 2
 },
 {
 "title": "AI for business as a digital hybrid innovation ecosystem: Governance, course design, and learning experience in an asynchronous online micro-credential",
@@ -399,6 +485,43 @@
 "id": "9194c9b71adc971e",
 "pdf": "pdfs/9194c9b71adc971e.pdf",
 "pdf_tries": 0
+},
+{
+"title": "Deteksi Sarkasme Berbasis IndoBERT pada Analisis Sentimen terhadap Komentar Koperasi Desa Merah Putih",
+"abstract": "Sentiment analysis of public opinion on the Koperasi Desa/Kelurahan Merah Putih (KDMP) program can be disturbed by sarcasm because criticism written in positive words may be read as positive sentiment by lexicon-based labeling. This study measures the baseline performance of Multinomial Naïve Bayes (MNB) with TF-IDF, trains IndoBERT to predict automatically generated sarcasm labels, and analyzes changes in MNB performance after predicted sarcastic comments are filtered. The data consist of 51,199 YouTube and TikTok comments. After preprocessing and InSet lexicon labeling, 46,321 binary comments remained, comprising 4,338 positive and 41,983 negative comments. Sarcasm labels were produced from a four-indicator rule score and used to fine-tune IndoBERT on positive training comments. The same MNB model was evaluated before and after filtering. The baseline reached an accuracy of 0.9034 and a macro F1-score of 0.7682. IndoBERT removed 303 of 868 positive test comments (34.91%). After filtering, accuracy increased to 0.9125 and macro recall to 0.8625, with positive-class recall rising from 0.7454 to 0.8053. In contrast, macro precision decreased to 0.6945 and macro F1-score to 0.7444. This decrease is partly a mathematical consequence of the reduced positive-class support in the test data rather than a pure decline in model capability. Because all metrics are measured against InSet labels and sarcasm labels are generated automatically, the conclusions are limited to agreement with those labels and do not yet represent human-annotator validation. Therefore, sarcasm filtering improves model sensitivity in recognizing positive sentiment, but human validation and statistical testing are still required for future research.",
+"authors": [
+"Khoirun Nisa",
+"Fandy Setyo Utomo"
+],
+"date": "2027-01-01",
+"url": "https://doi.org/10.33395/jmp.v16i1.17042",
+"doi": "10.33395/jmp.v16i1.17042",
+"kind": "published",
+"pdf_url": "",
+"license": "cc-by-nc",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Jurnal Minfo Polgan",
+"url": "https://doi.org/10.33395/jmp.v16i1.17042"
+}
+],
+"score": 6.0,
+"methods": [
+"Sentiment and stance"
+],
+"fields": [
+"Media and platforms",
+"Society and culture"
+],
+"hits": {
+"Sentiment and stance": [
+"Sentiment analysis"
+]
+},
+"first_seen": "2027-01-02",
+"id": "90669bd0c9fdcf5e",
+"pdf": ""
 },
 {
 "title": "Descifrando la experiencia del visitante en cuevas con arte rupestre del Paleolítico: perspectivas a partir del análisis de sentimientos en reseñas en línea",
@@ -558,6 +681,44 @@
 "id": "ffa57f2017180aac",
 "pdf": "pdfs/ffa57f2017180aac.pdf",
 "pdf_tries": 0
+},
+{
+"title": "Research on proteomics-driven precision medicine: based on bibliometrics methods and visualization analysis",
+"abstract": "Objective: To provide a comprehensive understanding of proteomics-driven precision medicine research. Method: The bibliometric study was conducted in July 2024 and comprised literature search from January 2001 to July 2024 on the core collection of the Web of Science database, and the base information, like the number of relevant publications, was obtained from the citation report automatically generated by the database. The knowledge maps of author collaboration, institutional cooperation and country cooperation were generated using VOSviewer bibliometric software. The main research directions were summarised based on BERTopic method. Results: A total of 2,395 articles were retrieved, and the number of articles was seen to have proliferated, with proteomics-driven precision medicine having attracted significant attention from scholars worldwide in recent years. The United States was the main publishing country, with the highest number of publications (868, 36.24%) and citations (32,788), and the University of California system was the primary research institution (97, 4.05%). The Expert Review of Proteomics published the most articles (68, 2.84%) in related research. The researchers focused on the categories of oncology (367, 15.32%), biochemistry molecular biology (336, 14.03%) and biochemical research methods (316, 13.19%). Zhan, Xianquan was the most productive author (20, 0.84%), while Liotta, Lance A. had the highest h-index (14). The application of proteomics in the study of molecular mechanisms of diseases, disease biomarkers and drug development were the main research topic. Conclusion: The knowledge map visualised the research overview of proteomics-driven precision medicine, revealing the current main research countries, institutions, journals, authors and themes. Key Words: Proteome, Precision medicine, Proteomics-driven precision medicine, Bibliometrics, Knowledge map, BERTopic.",
+"authors": [
+"Qunjiao Yan",
+"Yin Rongling",
+"Liu Wei",
+"Wang Lei"
+],
+"date": "2027-01-01",
+"url": "https://doi.org/10.47391/jpma.30996",
+"doi": "10.47391/jpma.30996",
+"kind": "published",
+"pdf_url": "",
+"license": "cc-by",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Journal of the Pakistan Medical Association",
+"url": "https://doi.org/10.47391/jpma.30996"
+}
+],
+"score": 4.5,
+"methods": [
+"Topic models"
+],
+"fields": [
+"Education"
+],
+"hits": {
+"Topic models": [
+"BERTopic"
+]
+},
+"first_seen": "2027-01-02",
+"id": "8ff67c71af7c910b",
+"pdf": ""
 },
 {
 "title": "Mapping the Conceptual Structure and Temporal Evolution of Artificial Intelligence Research in Sport Using Structural Topic Modeling",
@@ -766,7 +927,7 @@
 "first_seen": "2027-01-01",
 "id": "57ad5317a7ca4087",
 "pdf": "",
-"pdf_tries": 1
+"pdf_tries": 2
 },
 {
 "title": "THE UNIVERSALITY OF TEXTS GENERATED BY ARTIFICIAL INTELLIGENCE PROGRAMS: A STUDY ON CHATGPT'S ALGORITHMIC POLITICAL TEXT PRODUCTION",
@@ -804,6 +965,42 @@
 },
 "first_seen": "2026-12-31",
 "id": "b847c788cfe394f8",
+"pdf": ""
+},
+{
+"title": "Intelligence artificielle et cybersécurité des services bancaires : revue bibliométrique et analyse de contenu de la littérature Scopus (2015-2025) et mise en perspective du cadre marocain",
+"abstract": "Digital banking services widen banks' attack surface, and artificial intelligence (AI) is presented both as a defence tool and as a source of risk. Existing reviews focus mainly on fraud-detection techniques and do not relate the structure of this literature to the regulatory frameworks of emerging countries. This article asks how indexed research on AI and banking cybersecurity is structured, which security functions and risks it covers, and what it implies for Morocco's framework. We combine a bibliometric review and an automated content analysis of 641 Scopus articles (2015-2025), complemented by statistical tests, sensitivity analyses and a documentary reading of Moroccan and international texts. Output is growing fast but remains dominated by card-fraud detection; governance, response and recovery receive little attention, and attacks on AI models never concern more than 2% of documents, whatever the perimeter. Moroccan research, mostly technical, seldom addresses governance. We derive three propositions and a prioritised research agenda. JEL Classification: G21, G28, K24, M15, O33 Paper type: Theoretical research (bibliometric literature review with automated content analysis)",
+"authors": [
+"Issam HERHAR",
+"Jawad Kibou"
+],
+"date": "2026-12-31",
+"url": "https://ijafame.org/index.php/ijafame/article/view/2876",
+"doi": "",
+"kind": "published",
+"pdf_url": "",
+"license": "cc-by-nc-nd",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "International Journal of Accounting, Finance, Auditing, Management and Economics",
+"url": "https://ijafame.org/index.php/ijafame/article/view/2876"
+}
+],
+"score": 8.5,
+"methods": [
+"Content and discourse"
+],
+"fields": [
+"Law and policy"
+],
+"hits": {
+"Content and discourse": [
+"content analysis"
+]
+},
+"first_seen": "2027-01-02",
+"id": "a7bfaa2e977475a3",
 "pdf": ""
 },
 {
@@ -889,6 +1086,83 @@
 "id": "89149d131e869011",
 "pdf": "pdfs/89149d131e869011.pdf",
 "pdf_tries": 0
+},
+{
+"title": "Mapping Online Gambling Fraud Discourse Using Social Network Analysis, Topic Modeling, and LLM-Assisted Annotation: A Case Study of a Single YouTube Video",
+"abstract": "Introduction: The prevalence of online gambling in Indonesia has made social media, including YouTube, a public space for discussing fraudulent practices behind such games. Method: This study mapped the interaction structure and content of conversations in the comments of a single YouTube video about online gambling fraud. From 2.081 collected popular comments and replies, interactions were analyzed using Social Network Analysis, while comments were annotated into four aspects using the DeepSeek-V3 LLM. Annotation reliability was tested on a subsample of 250 comments independently labeled by a human annotator (Cohen's Kappa = 0.901). The 1.266 comments with agreed labels formed the analysis corpus for aspect analysis and Latent Dirichlet Allocation (LDA). Results and Discussion: Network analysis showed that interactions among 1,044 accounts through 1,188 replies were almost entirely one-way and concentrated on a few popular accounts across 14 communities. Awareness dominated the annotations (52.3%), followed by Gambling Activity (25.8%), Fraud Mechanism (12.5%), and Loss Experience (9.5%). The four-topic LDA model (coherence 0.362) showed partial thematic alignment with these aspects: three topics corresponded to Fraud Mechanism, Loss Experience, and Awareness, while one reflected appreciation for the speaker. Conclusion: Public discussion on this video consisted more of warnings than personal experiences and centered on a small number of popular accounts. These findings are limited to a single video with moderate topic coherence. Still, they may inform platform managers, policymakers, and digital literacy advocates in comment moderation and anti-gambling education, even though the effectiveness of such efforts remains untested.",
+"authors": [
+"Josua Josen A. Limbong",
+"Dedi Iskandar Inan"
+],
+"date": "2026-12-31",
+"url": "https://doi.org/10.56705/ijodas.v7i3.500",
+"doi": "10.56705/ijodas.v7i3.500",
+"kind": "published",
+"pdf_url": "",
+"license": "cc-by-nc",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Indonesian Journal of Data and Science",
+"url": "https://doi.org/10.56705/ijodas.v7i3.500"
+}
+],
+"score": 7.0,
+"methods": [
+"Topic models"
+],
+"fields": [
+"Media and platforms",
+"Law and policy"
+],
+"hits": {
+"Topic models": [
+"LDA",
+"Latent Dirichlet Allocation",
+"Topic Modeling"
+]
+},
+"first_seen": "2027-01-02",
+"id": "7b2da3e8b94ddd21",
+"pdf": ""
+},
+{
+"title": "Comparison of Public Sentiment on Kompas and TikTok Media towards MBG Policy Using Aspect-Based Sentiment Analysis with the IndoBERT Model",
+"abstract": "The Free Nutritious Meal (MBG) program is a national policy aimed at meeting the nutritional needs of the public and enhancing the quality of Indonesia's human resources. The implementation of this policy has elicited diverse responses across social media and mass media, necessitating an analysis to identify the prevailing sentiments. This study aims to analyze and compare sentiments toward the MBG program using the Aspect-Based Sentiment Analysis (ABSA) method with the IndoBERT model. The data utilized include TikTok posts, representing public opinion, and articles from Kompas, representing mass media coverage. This study analyzed 854 cleaned text samples—comprising 457 TikTok posts and 397 Kompas articles collected between January and December 2025 regarding MBG policy. The analysis focuses on five aspects nutrition, budget, distribution, food quality, and implementation with sentiments categorized as positive, negative, or neutral. The analytical process encompasses data pre-processing, aspect and sentiment labeling, model training, and performance evaluation using metrics such as accuracy, precision, recall, and F1-score. Evaluation results for the TikTok data show an accuracy of 72.51%, precision of 76.60%, recall of 74.39%, and an F1-score of 74.04%. Meanwhile, the results for the Kompas data show an accuracy of 73.50%, precision of 73.66%, recall of 64.75%, and an F1-score of 66.38%. These differences in evaluation results indicate that the model's performance varies across the two data sources, particularly regarding the balance between precision and the model's ability to correctly identify sentiment categories. Overall, this study demonstrates that the IndoBERT model can be effectively employed to support ABSA in identifying aspect-based sentiments within Indonesian-language texts sourced from social media and mass media.",
+"authors": [
+"Siti Nurasriyanti Wahid",
+"Tiani Wahyu Utami",
+"Saeful Amri"
+],
+"date": "2026-12-31",
+"url": "https://doi.org/10.26714/jodi.v4i2.1336",
+"doi": "10.26714/jodi.v4i2.1336",
+"kind": "published",
+"pdf_url": "",
+"license": "cc-by-sa",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Journal Of Data Insights",
+"url": "https://doi.org/10.26714/jodi.v4i2.1336"
+}
+],
+"score": 7.0,
+"methods": [
+"Sentiment and stance"
+],
+"fields": [
+"Media and platforms",
+"Society and culture"
+],
+"hits": {
+"Sentiment and stance": [
+"Sentiment Analysis"
+]
+},
+"first_seen": "2027-01-02",
+"id": "607701ccbb8ddaff",
+"pdf": ""
 },
 {
 "title": "Mixed Short Text Sentiment Classifier Using CNN",
@@ -1028,7 +1302,7 @@
 "url": "https://doi.org/10.17211/tcd.1882109",
 "doi": "10.17211/tcd.1882109",
 "kind": "published",
-"pdf_url": "",
+"pdf_url": "https://dergipark.org.tr/en/download/article-file/5685770",
 "license": "",
 "versions": [
 {
@@ -1055,7 +1329,8 @@
 },
 "first_seen": "2027-01-01",
 "id": "8e15da1c97b7c500",
-"pdf": ""
+"pdf": "",
+"pdf_tries": 0
 },
 {
 "title": "In the Shadow of Capital: Employee Experience Vulnerabilities and Strengths of Non-Metropolitan Firms — A Large-Scale Text Mining Approach",
@@ -1133,6 +1408,83 @@
 },
 "first_seen": "2027-01-01",
 "id": "69e86698f014d2a2",
+"pdf": ""
+},
+{
+"title": "Recontextualizing Oh Su Hyang’s Communication Formula in Digital Da’wah through the Lens of Qur’anic Qaulan and Da’wah bil Hikmah",
+"abstract": "Purpose – This study examines how religious language serves as a source of moral legitimacy in public assessments of the disclosure of personal family conflicts in a YouTube infotainment programme. It explores the interplay between privacy concerns, claims to religious moral authority, and subtle forms of digital vigilantism in the comments section of one episode of 'Brownis'. Method – This study employs qualitative netnography to analyse 845 comments on a Brownis video published on the official TRANS TV YouTube channel on 8 June 2026. Data were collected using Google Colab, processed in Microsoft Excel, and analysed using the RIPES thematic analysis model, supported by sentiment analysis using Communalytic. Findings – Three interrelated patterns emerged. Firstly, the disclosure of family conflicts was accompanied by a renegotiation of privacy boundaries, in which commentators treated domestic information as the subject of public moral evaluation. Secondly, parasocial empathy and religious expressions, including prayers and appeals to divine justice, served as a source for claiming moral authority. Religious language functions ambivalently, expressing emotional solidarity whilst simultaneously legitimising judgements. Thirdly, some expressions of sympathy evolve into soft forms of digital vigilantism through moral labelling, public condemnation and symbolic punishment without adequate verification. Practical implications – These findings highlight the importance of Islamic communication ethics, particularly tabayyun, ishlah and the protection of human dignity, alongside the responsible production of infotainment and the moderation of comments. Originality/value – This study offers a conceptual explanation of how perceptions of symbolic shared ownership of personal information intersect with claims to religious moral authority, providing a foundation for understanding the transformation of digital solidarity into symbolic punishment. It links Communication Privacy Management to digital vigilantism through the ambivalent communicative functions of religious language.",
+"authors": [
+"Ahmad Dhiyaul Haq bin Mahsyar",
+"Aunul Muwaffaq",
+"Lazuardy Fadhlan Arrazy"
+],
+"date": "2026-12-31",
+"url": "https://doi.org/10.35905/komunida.v16i2.18649",
+"doi": "10.35905/komunida.v16i2.18649",
+"kind": "published",
+"pdf_url": "",
+"license": "cc-by-sa",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Komunida: Media Komunikasi dan Dakwah",
+"url": "https://doi.org/10.35905/komunida.v16i2.18649"
+}
+],
+"score": 6.0,
+"methods": [
+"Sentiment and stance"
+],
+"fields": [
+"Media and platforms",
+"Society and culture"
+],
+"hits": {
+"Sentiment and stance": [
+"sentiment analysis"
+]
+},
+"first_seen": "2027-01-02",
+"id": "2f46594bc686ed5c",
+"pdf": ""
+},
+{
+"title": "From Empathy to Judgement: Privacy Turbulence, Claims of Religious Moral Authority, and Digital Vigilantism in the Comments Section of the Brownis Programme on YouTube",
+"abstract": "Purpose – This study examines how religious language serves as a source of moral legitimacy in public assessments of the disclosure of personal family conflicts in a YouTube infotainment programme. It explores the interplay between privacy concerns, claims to religious moral authority, and subtle forms of digital vigilantism in the comments section of one episode of 'Brownis'. Method – This study employs qualitative netnography to analyse 845 comments on a Brownis video published on the official TRANS TV YouTube channel on 8 June 2026. Data were collected using Google Colab, processed in Microsoft Excel, and analysed using the RIPES thematic analysis model, supported by sentiment analysis using Communalytic. Findings – Three interrelated patterns emerged. Firstly, the disclosure of family conflicts was accompanied by a renegotiation of privacy boundaries, in which commentators treated domestic information as the subject of public moral evaluation. Secondly, parasocial empathy and religious expressions, including prayers and appeals to divine justice, served as a source for claiming moral authority. Religious language functions ambivalently, expressing emotional solidarity whilst simultaneously legitimising judgements. Thirdly, some expressions of sympathy evolve into soft forms of digital vigilantism through moral labelling, public condemnation and symbolic punishment without adequate verification. Practical implications – These findings highlight the importance of Islamic communication ethics, particularly tabayyun, ishlah and the protection of human dignity, alongside the responsible production of infotainment and the moderation of comments. Originality/value – This study offers a conceptual explanation of how perceptions of symbolic shared ownership of personal information intersect with claims to religious moral authority, providing a foundation for understanding the transformation of digital solidarity into symbolic punishment. It links Communication Privacy Management to digital vigilantism through the ambivalent communicative functions of religious language.",
+"authors": [
+"Nurhakki",
+"Wahyuddin Wahyuddin",
+"Waliyuddin",
+"Samirah Febriani"
+],
+"date": "2026-12-31",
+"url": "https://doi.org/10.35905/komunida.v16i2.18962",
+"doi": "10.35905/komunida.v16i2.18962",
+"kind": "published",
+"pdf_url": "",
+"license": "cc-by-sa",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Komunida: Media Komunikasi dan Dakwah",
+"url": "https://doi.org/10.35905/komunida.v16i2.18962"
+}
+],
+"score": 6.0,
+"methods": [
+"Sentiment and stance"
+],
+"fields": [
+"Media and platforms",
+"Society and culture"
+],
+"hits": {
+"Sentiment and stance": [
+"sentiment analysis"
+]
+},
+"first_seen": "2027-01-02",
+"id": "6ad0b465ffdc333a",
 "pdf": ""
 },
 {
@@ -1252,6 +1604,44 @@
 "id": "944cc5f9d3d3bbcb",
 "pdf": "pdfs/944cc5f9d3d3bbcb.pdf",
 "pdf_tries": 0
+},
+{
+"title": "BERTopic-Based Topic Modeling and LLM-Assisted Labeling for Parenting Research in Indonesia",
+"abstract": "Introduction: Parenting plays a significant role in child development, yet the rapid growth of parenting-related scholarship in Indonesia has made it increasingly difficult to synthesize dominant themes and track emerging research trends within the field. Method: This study analyzes dominant topics and their trends over the study period. Data were collected from four academic journal databases, totaling 2,671 articles after preprocessing. BERTopic was used to generate topic clusters, then LLM-assisted labeling was applied with three models for comparison, followed by manual validation of a purposive sample of nine topics (45 documents) by two evaluators using Cohen's kappa. Results and Discussion: After excluding 522 documents (19.54%) classified as outliers, the model identified 27 topics after merging two pairs of overlapping topics, achieving a Topic Coherence of 0.60 and Topic Diversity of 0.93. We adopted Llama for topic labeling because it had the highest mean cosine similarity and the lowest standard deviation among the three LLMs; validation on the sampled topics yielded 95.6% agreement and a Cohen's kappa of 0.65. Dominant topics include toddler nutrition status and stunting, children's social-emotional development, parenting within cultural context and father's role, and children's digitalization. Temporal analysis based on annual relative prevalence revealed heterogeneous patterns, including sustained dominance, event-driven rise-and-decline, growth followed by decline, and continued growth, with several less represented topics showing renewed attention in the final year. Conclusion: These findings indicate that parenting research in Indonesia is diverse and expanding, encompassing child health, psychosocial development, cultural context, and digital-era parenting.",
+"authors": [
+"Nur Almar'atussaliha",
+"Ahmad Fathan Hidayatullah",
+"Dhomas Hatta Fudholi"
+],
+"date": "2026-12-31",
+"url": "https://doi.org/10.56705/ijodas.v7i3.495",
+"doi": "10.56705/ijodas.v7i3.495",
+"kind": "published",
+"pdf_url": "",
+"license": "cc-by-nc",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Indonesian Journal of Data and Science",
+"url": "https://doi.org/10.56705/ijodas.v7i3.495"
+}
+],
+"score": 5.5,
+"methods": [
+"Topic models"
+],
+"fields": [
+"Society and culture"
+],
+"hits": {
+"Topic models": [
+"BERTopic",
+"Topic Modeling"
+]
+},
+"first_seen": "2027-01-02",
+"id": "452ee148979a4c65",
+"pdf": ""
 },
 {
 "title": "Recurring Issues in National Assembly Audits of the Korean Sports Sector: An Analysis of Legislators’ Problem Structuring and Respondents’ Responses",
@@ -1438,6 +1828,44 @@
 },
 "first_seen": "2027-01-01",
 "id": "0cd785568eb34b5b",
+"pdf": ""
+},
+{
+"title": "Sentiment Analysis of Bank Service Quality in Indonesia: Comparison of LSTM, INDOBERT, and Ensemble Methods",
+"abstract": "Bank service quality is a crucial factor in maintaining customer trust and business sustainability in the digital economy era. This research aims to analyze customer sentiment regarding the service quality of Bank Rakyat Indonesia (BRI) and Bank Central Asia (BCA) by utilizing social media data from Threads, TikTok, Instagram, and X. The method involves using Long Short-Term Memory (LSTM), IndoBERT, and an ensemble of both models. The results indicate that the ensemble model achieved the highest performance, outperforming single models with an accuracy of 74% for BCA customer sentiment and 70% for BRI. Sentiment analysis reveals that BCA received more positive responses, particularly concerning procedures, service speed, and staff friendliness. In contrast, BRI received less positive responses, primarily related to long queues and slow service.",
+"authors": [
+"Mutia Kemala Putri",
+"Gustriza Erda",
+"Haposan Sirait"
+],
+"date": "2026-12-31",
+"url": "https://doi.org/10.26714/jodi.v4i2.1189",
+"doi": "10.26714/jodi.v4i2.1189",
+"kind": "published",
+"pdf_url": "",
+"license": "cc-by-sa",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Journal Of Data Insights",
+"url": "https://doi.org/10.26714/jodi.v4i2.1189"
+}
+],
+"score": 4.5,
+"methods": [
+"Sentiment and stance"
+],
+"fields": [
+"Media and platforms"
+],
+"hits": {
+"Sentiment and stance": [
+"Sentiment Analysis",
+"Sentiment analysis"
+]
+},
+"first_seen": "2027-01-02",
+"id": "0495439da60d969a",
 "pdf": ""
 },
 {
@@ -1749,7 +2177,7 @@
 "first_seen": "2026-12-31",
 "id": "9178f09f7fd8970a",
 "pdf": "",
-"pdf_tries": 2
+"pdf_tries": 3
 },
 {
 "title": "The Application of Fintech in Banking and Finance: An Integrated Machine Learning and Bibliometric Review and Future Research Agenda",
@@ -3039,6 +3467,42 @@
 "pdf": ""
 },
 {
+"title": "Mapping the Intellectual Structure and Thematic Evolution of Library Tourism Research: A Bibliometric Analysis of Scopus-Indexed Publications, 2021-2025",
+"abstract": "Tourism is shifting toward experiential, knowledge-based forms, and so libraries are increasingly visited as cultural and heritage spaces. However, library tourism research remains fragmented. This study maps its intellectual structure and thematic evolution in Scopus-indexed publications from 2021 to 2025. A bibliometric analysis of 287 English-language journal articles (retrieved 3 January 2026) combined performance analysis with VOSviewer keyword co-occurrence and co-authorship mapping. Output rose from 49 documents in 2021 to 67 in 2024, with the United States and Indonesia leading; the 2025 count may be incomplete. Seven keyword clusters were weakly connected, indicating thematic fragmentation, while themes shifted from library services and cultural tourism toward digital, data-oriented topics such as sentiment analysis and virtual reality. Co-authorship was limited to one cluster of 14 authors. Library tourism research is interdisciplinary and growing but poorly integrated. Future studies should develop a coherent theoretical framework, broaden database coverage, and apply citation-based analyses.",
+"authors": [
+"Hendi Prasetyo",
+"Ade Yul Pascasari Katili"
+],
+"date": "2026-12-30",
+"url": "https://ejournal.brin.go.id/baca/article/view/14947",
+"doi": "",
+"kind": "published",
+"pdf_url": "",
+"license": "cc-by-sa",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "BACA: JURNAL DOKUMENTASI DAN INFORMASI",
+"url": "https://ejournal.brin.go.id/baca/article/view/14947"
+}
+],
+"score": 4.5,
+"methods": [
+"Sentiment and stance"
+],
+"fields": [
+"Society and culture"
+],
+"hits": {
+"Sentiment and stance": [
+"sentiment analysis"
+]
+},
+"first_seen": "2027-01-02",
+"id": "1f257a6077c9da92",
+"pdf": ""
+},
+{
 "title": "Mining Sticky Crises in the Digital Public Square: Investigating Public Discourse Through Structural Topic Model and fastText‐Enhanced Concreteness Analysis",
 "abstract": "This study applies a computational approach to advance our understanding of public discourse surrounding sticky crises. Focusing on the 2022 infant formula crisis in the United States, we analyzed a large dataset of social media posts on X collected over an extended period to investigate how social media discourse unfolds in the case of complex and long‐lasting sticky crises through a text mining approach. We employed a structural topic model (STM) to examine the topics and concreteness of the language used over time. The existing human‐rated concreteness dictionary was expanded by leveraging pretrained fastText word embeddings and assigning scores to previously unrated words based on cosine similarity, thereby enhancing the measurement of lexical concreteness. Topic modeling results showed the presence of diverse topics surrounding the crisis and revealed how the prevalence of each topic changed over time, and concreteness analysis elucidated the nature of these crisis‐relevant topics in public discourse. To conclude, we discuss theoretical and practical implications.",
 "authors": [
@@ -3513,6 +3977,51 @@
 },
 "first_seen": "2026-12-31",
 "id": "50a8d780efb372e4",
+"pdf": ""
+},
+{
+"title": "Enhancing Global Cultural Diversity through AI-Driven Language Processing and Content Personalisation",
+"abstract": "The current problem with AI systems is that they lack the linguistic (and non-verbal and affective) diversity that humans do. The current systems are generic, one size fits all, and they don't have the linguistic, non-verbal or affective variations that are present in the human community. Although there have been recent progress in Natural Language Processing (NLP) and multimodal machine learning, most AI communication systems are still biased towards the high-resource languages, and other prevailing cultural norms, while users whose language and cultural background are not well represented are systematically out-competed. This gap is filled in this paper which presents an integrated conceptualisation of the Cognitive-Cultural Adaptive Personalisation (CCAP) model a model that combines three computational modules, viz, Linguistic Nuance Detection, Non-Verbal Cue Recognition, and Cultural Sentiment Analysis, into one adaptive architecture which is a model controlled by Bayesian personalisation. The CCAP model continuously refines the cultural-linguistic profile of people through repeated interactions to account for the context of communication of specific users, including the vocabulary, register, non-verbal interpretation and affective framing. The manuscript reports improvements over five baseline models across four evaluation tasks. The reported statistical significance requires confirmation using the original paired evaluation results. CCAP has an accuracy of 88.45% on Linguistic Variability (2.44 pp higher than BLIP) and 90.01% on Personalised Content Delivery (2.34 pp higher than BLIP). Ablation tests suggest that the biggest gains are achieved when we use Linguistic Nuance Detection, and cross-lingual sub-group tests suggest that the highest gains are in middle-resource languages such as Arabic (+2.67 pp) and Hindi (+2.89 pp).",
+"authors": [
+"R. D. Gomathi",
+"Priyanka V",
+"Kavitha P",
+"Hemalatha S",
+"K. Santhi Maheswari",
+"Bhuvaneshwari N",
+"Lavanya K"
+],
+"date": "2026-12-29",
+"url": "https://doi.org/10.54392/ajir26416",
+"doi": "10.54392/ajir26416",
+"kind": "published",
+"pdf_url": "",
+"license": "",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Asian Journal of Interdisciplinary Research",
+"url": "https://doi.org/10.54392/ajir26416"
+}
+],
+"score": 5.5,
+"methods": [
+"Sentiment and stance",
+"Content and discourse"
+],
+"fields": [
+"Society and culture"
+],
+"hits": {
+"Sentiment and stance": [
+"Sentiment Analysis"
+],
+"Content and discourse": [
+"Natural Language Processing"
+]
+},
+"first_seen": "2027-01-02",
+"id": "2f4b8ca1161d89c7",
 "pdf": ""
 },
 {
@@ -8965,6 +9474,49 @@
 "pdf": ""
 },
 {
+"title": "Navigating AI-Generated Mental Health Information: A Fine-Tuned LLM Framework for Conversation Analysis and Response Evaluation",
+"abstract": "AI-powered mental health assistance must be capable of comprehending user intent, detecting emotions, and providing empathetic, safe, and context-appropriate responses. In fact, current models have difficulties in capturing the emotional context, offering empathetic responses, ensuring factual accuracy, and managing situations safely when they are about a crisis. They also struggle to provide actionable advice and have not been able to perform a regular check on the quality of their conversations. Thus, this study introduces a new LoRA-KR fine-tuned GPT-OSS-120B model to tackle such challenges and enhance mental-health conversational assistance. A public Kaggle dataset of mental-health conversations is cleaned, preprocessed, and filtered on the topics of youth-adult mental health. To gain insights into conversational patterns and emotional characteristics, the data is classified into intents, topic modeling, sentiment analysis, and emotion detection are conducted. The GPT-OSS-120B model is fine-tuned with the help of Low-Rank Adaptation (LoRA), cross-entropy learning, and Kullback–Leibler (KL) divergence regularization. A potential for harm verification process reviews potentially harmful material and crisis responses. Cognitive support, affective resonance, safety, actionability and overall quality are used to evaluate for performance. The intent classifier was able to get 95.0% accuracy. GPT-OSS-120B scored 53.6 on cognitive support, 39.5 on affective resonance, 99.8 on safety, 63.2 on actionability, and 46.56 on the overall quality, showing encouraging evaluation performance.",
+"authors": [
+"Himaja Challa",
+"Rohit Nagpal",
+"Ankush Sanjay Mahajan",
+"Samridhi Vats"
+],
+"date": "2026-12-19",
+"url": "https://doi.org/10.1922/comdem.v4i1s.20027",
+"doi": "10.1922/comdem.v4i1s.20027",
+"kind": "published",
+"pdf_url": "",
+"license": "cc-by",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Computer and Decision Making: An International Journal",
+"url": "https://doi.org/10.1922/comdem.v4i1s.20027"
+}
+],
+"score": 5.5,
+"methods": [
+"Topic models",
+"Sentiment and stance"
+],
+"fields": [
+"Health and climate"
+],
+"hits": {
+"Topic models": [
+"topic modeling"
+],
+"Sentiment and stance": [
+"emotion detection",
+"sentiment analysis"
+]
+},
+"first_seen": "2027-01-02",
+"id": "3e994ea5a169c90a",
+"pdf": ""
+},
+{
 "title": "Inside the Hive Mind: Mining Reddit Discussions to Characterize Public Perception of Cybersecurity",
 "abstract": "Cybersecurity has become an increasingly important global concern as individuals rely more heavily on online systems for communication, education, business, and daily activities. At the same time, the growing prevalence of cyber threats, including phishing, ransomware, privacy breaches, AI-driven attacks, and deepfake scams, has significantly influenced public discussions surrounding digital security. Social media platforms, particularly Reddit, provide an important space where users share their experiences, concerns, opinions, and reactions regarding cybersecurity-related issues. In this study, we conduct a large-scale empirical analysis of cybersecurity-related discussions on Reddit between 2020 and 2025 to characterize public perceptions and emotional responses toward cybersecurity. We collect and analyze 185,049 Reddit comments from 14 cybersecurity-related subreddits using a keyword-based data collection strategy. To identify major discussion themes, we apply BERTopic topic modeling, while VADER and DistilBERT-based models are utilized for sentiment and emotion analysis, respectively. Our findings reveal that discussions are primarily centered around password security, phishing, fraud, ransomware, privacy protection, compliance, and emerging AI-driven cybersecurity threats. The results further show that cybersecurity discussions are highly polarized, with most comments expressing either positive or negative sentiment, while emotions such as joy, anger, sadness, and fear dominate the discussions. Additionally, temporal analysis reveals how cybersecurity-related discussion topics, sentiments, and emotions change and evolve across the 2020-2025 period. Overall, this research provides valuable insights into how online communities perceive and respond to cybersecurity-related issues in their everyday digital interactions.",
 "authors": [
@@ -9988,7 +10540,7 @@
 },
 {
 "title": "Artificial intelligence-based analysis of FDA warning letters issued to Chinese manufacturers of gastrointestinal and hepatic pharmaceuticals",
-"abstract": "Background Pharmaceutical manufacturing facilities in China play a major role in the global supply chain for gastrointestinal (GI) and hepatic medications, including proton pump inhibitors (PPIs), histamine-2 (H2) receptor antagonists, and essential active pharmaceutical ingredients (APIs). The U.S. Food and Drug Administration (FDA) conducts cross-border inspections to monitor Current Good Manufacturing Practice (CGMP) compliance; however, FDA Warning Letters are archived as unstructured narrative text, limiting systematic longitudinal evaluation. Methods This computational regulatory study analyzed a decade (2014–2024) of FDA Warning Letters issued to Chinese pharmaceutical facilities producing GI and hepatic medications using an artificial intelligence (AI) and natural language processing (NLP) pipeline. From 3,412 global warning letters screened via a PRISMA-adapted workflow, 142 GI/hepatic-relevant letters (1,960 deficiency paragraphs) met inclusion criteria. A fine-tuned BioBERT Named Entity Recognition (NER) model (macro-F1 = 0.89) extracted structured regulatory entities, and unsupervised BERTopic modeling (Cv = 0.68) classified latent failure themes, with uncertainty quantified via 1,000-iteration bootstrap resampling. Results The NER pipeline extracted 1,840 regulatory citations, predominantly involving 21 CFR 211.68 (electronic equipment; 31.4%), 21 CFR 211.67 (equipment cleaning; 26.2%), 21 CFR 211.192 (production record review; 19.8%), and 21 CFR 211.22 (quality control unit responsibilities; 14.1%). BERTopic resolved 88.5% of compliance themes into three clusters: (1) Data Integrity and Paper-Digital Governance Gaps (42.1%), (2) API Cross-Contamination and Impurity Control (34.2%), and (3) Misbranding and Unapproved GI/Hepatic Claims (12.2%), with 11.5% residual deviations. Longitudinal analysis showed a shift from physical sanitation deficiencies (2014–2017) toward electronic record governance gaps (2018–2019) and post-pandemic out-of-specification (OOS) investigation backlogs (2023–2024). Conclusion Compliance deficiencies among exported GI and hepatic pharmaceuticals center primarily on laboratory paper-digital governance gaps and shared-line cleaning validation failures. While warning letters document regulatory deviations rather than confirmed patient harm, these upstream vulnerabilities represent potential risk factors associated with import alerts, chemical impurity recalls, and supply chain constraints. Strengthening international CGMP harmonization and automated regulatory surveillance may support proactive supply chain risk monitoring.",
+"abstract": "Background: Pharmaceutical manufacturing facilities in China play a major role in the global supply chain for gastrointestinal (GI) and hepatic medications, including proton pump inhibitors (PPIs), histamine-2 (H2) receptor antagonists, and essential active pharmaceutical ingredients (APIs). The U.S. Food and Drug Administration (FDA) conducts cross-border inspections to monitor Current Good Manufacturing Practice (CGMP) compliance; however, FDA Warning Letters are archived as unstructured narrative text, limiting systematic longitudinal evaluation. Methods: This computational regulatory study analyzed a decade (2014-2024) of FDA Warning Letters issued to Chinese pharmaceutical facilities producing GI and hepatic medications using an artificial intelligence (AI) and natural language processing (NLP) pipeline. From 3,412 global warning letters screened via a PRISMA-adapted workflow, 142 GI/hepatic-relevant letters (1,960 deficiency paragraphs) met inclusion criteria. A fine-tuned BioBERT Named Entity Recognition (NER) model (macro-F1 = 0.89) extracted structured regulatory entities, and unsupervised BERTopic modeling (Cv = 0.68) classified latent failure themes, with uncertainty quantified via 1,000-iteration bootstrap resampling. Results: The NER pipeline extracted 1,840 regulatory citations, predominantly involving 21 CFR 211.68 (electronic equipment; 31.4%), 21 CFR 211.67 (equipment cleaning; 26.2%), 21 CFR 211.192 (production record review; 19.8%), and 21 CFR 211.22 (quality control unit responsibilities; 14.1%). BERTopic resolved 88.5% of compliance themes into three clusters: (1) Data Integrity and Paper-Digital Governance Gaps (42.1%), (2) API Cross-Contamination and Impurity Control (34.2%), and (3) Misbranding and Unapproved GI/Hepatic Claims (12.2%), with 11.5% residual deviations. Longitudinal analysis showed a shift from physical sanitation deficiencies (2014-2017) toward electronic record governance gaps (2018-2019) and post-pandemic out-of-specification (OOS) investigation backlogs (2023-2024). Conclusion: Compliance deficiencies among exported GI and hepatic pharmaceuticals center primarily on laboratory paper-digital governance gaps and shared-line cleaning validation failures. While warning letters document regulatory deviations rather than confirmed patient harm, these upstream vulnerabilities represent potential risk factors associated with import alerts, chemical impurity recalls, and supply chain constraints. Strengthening international CGMP harmonization and automated regulatory surveillance may support proactive supply chain risk monitoring.",
 "authors": [
 "Ya Wang",
 "Xici Liu",
@@ -11328,7 +11880,7 @@
 "first_seen": "2027-01-01",
 "id": "018d2bc074c8e0a8",
 "pdf": "",
-"pdf_tries": 1
+"pdf_tries": 2
 },
 {
 "title": "How Platform Workers Experience Algorithmic Management Revealed through Theory-Anchored Topic Modelling and Hierarchical Clustering of Driver and Rider App Reviews",
@@ -13875,6 +14427,49 @@
 "pdf": ""
 },
 {
+"title": "A Sociological and Computational Linguistic Framework for Assessing Gendered Visibility and Representational Inequality in English Literature: A Statistical Decision-Making Approach",
+"abstract": "The gender representation in English literature is a result of historically ingrained social hierarchies, cultural expectations and structured inequalities. Literary analysis offers background information with the problem of its scalability and multidimensionality. This research is a structured narrative review attempt to show the gender representation and inequality in English literature using a sociological approach with a computational linguistic approach based on modelling. Reviewing works, synthesis of natural language processing, word embeddings and dependency parsing analysis and character network analysis and contextual language modelling techniques. 6 dimensions of assessment of complementarity identified in the synthesis: gender visibility, narrative agency, semantic stereotypes, occupational roles, emotional representation and structural prominence. This paper presents Gender Representation and Inequality Computational Assessment Framework (GRI-CAF), as a unified framework which incorporates both Linguistic Processing and multidimensional inequality evaluation, along with algorithmic fairness and evidence-based decision support to overcome the issues of methodological fragmentation. The framework serves as a conceptual base for transparently assessing literature and gender-sensitive curriculum development and editorial decision making. The novelty of this is to combine sociological interpretation with computational intelligence in the context of a fairness-aware assessment architecture. Despite the need for empirical validation, GRI-CAF offers a methodological framework for interdisciplinary research and gender inequality assessment in a specific context.",
+"authors": [
+"Mirsel Robertus",
+"Ravi Aavula",
+"Milena Saakian",
+"Amuthavalli A/P Balasubramaniyam"
+],
+"date": "2026-12-13",
+"url": "https://doi.org/10.1922/comdem.v4i1.1.20008",
+"doi": "10.1922/comdem.v4i1.1.20008",
+"kind": "published",
+"pdf_url": "",
+"license": "cc-by",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Computer and Decision Making: An International Journal",
+"url": "https://doi.org/10.1922/comdem.v4i1.1.20008"
+}
+],
+"score": 7.0,
+"methods": [
+"Embeddings and meaning",
+"Content and discourse"
+],
+"fields": [
+"Economy and work",
+"Society and culture"
+],
+"hits": {
+"Embeddings and meaning": [
+"word embeddings"
+],
+"Content and discourse": [
+"natural language processing"
+]
+},
+"first_seen": "2027-01-02",
+"id": "c7cd18446b9f315f",
+"pdf": ""
+},
+{
 "title": "Decoding Citizen Voice in Jordan’s Sanad Digital-Identity App: Leakage-Aware Sentiment Classification, Aspect Profiling and Topic Dynamics in Bilingual App Reviews",
 "abstract": "National digital-identity applications have become a primary interface between citizens and the state, yet app-store feedback written in dialectal Arabic and English is rarely analysed at scale. We analysed 20,439 Google Play and App Store reviews of Jordan’s Sanad application (2021–2026), combining duplicate-aware sentiment classification checked against a human-verified gold standard, a validated bilingual aspect lexicon, clustering-based topic modelling, regression and change-point analysis, a same-period platform comparison and thematic analysis of 158 severe complaints. Star ratings closely matched text sentiment. How classifiers were evaluated mattered: random splits mainly rewarded repeated short texts, the lower scores on later reviews partly reflected a change in class balance, and fine-tuned transformers held up best on later reviews. Performance and update failures were the strongest correlates of one- or two-star ratings, although the association roughly halved once evaluative wording was removed from the lexicon. Feedback peaked during a two-week vaccination-verification mandate in 2021, when complaints centred on registration and identity recognition; in recent releases, they centred on failures after updates, in an episodic rather than steady pattern. Citizens linked recognition failures, more than technical ones, to judgements about the state. Digital-identity services should be monitored according to where failure sits, when use is compulsory and which users are affected.",
 "authors": [
@@ -16339,7 +16934,7 @@
 },
 {
 "title": "TEXT ANALYSIS FOR RESEARCH INTEGRATION AND DISCOVERY (TARID) User Manual and Methodological Textbook",
-"abstract": "A User Manual and Methodological Guide to Computational Text Analysis, Qualitative Coding, Statistical Inference, Machine Learning, and Mixed-Methods Integration with the TARID software. File Integrity (SHA-256) TARID-Portable.zip (311,409,232 bytes)SHA-256: a6ebe43a2d39a894b5b1fd40b702ab7bd6f512fc75b645345468ce02e756ebae TARID-Setup.exe (282,360,570 bytes)SHA-256: dcbfba32a06de016ca95d8af42dfb2f6f9c57ec0397fd3d54debbd59fe3f3201",
+"abstract": "A User Manual and Methodological Guide to Computational Text Analysis, Qualitative Coding, Statistical Inference, Machine Learning, and Mixed-Methods Integration with the TARID software. File Integrity (SHA-256) v 1.1 TARID-Portable.zip (311813340 bytes) SHA-256: aec9d8cf58869bbffdd2bf2042d773859346feeead189ee0a975970c90a294b0 TARID-Setup.exe (282824146 bytes)SHA-256: 6590472fc4b1d7e1c17dfa65c99e2faf59e33b6dd57d2c59731876d6bb5d60a7",
 "authors": [
 "Tarid Wongvorachan"
 ],
@@ -20762,6 +21357,33 @@
 "pdf": ""
 },
 {
+"title": "Stemmatics",
+"abstract": "Lecture 9 for the Text as Data course at UAntwerpen",
+"authors": [
+"Joey McCollum"
+],
+"date": "2026-12-03",
+"url": "https://lirias.kuleuven.be/handle/20.500.12942/798600",
+"doi": "",
+"kind": "published",
+"pdf_url": "https://lirias.kuleuven.be/retrieve/cb1f8184-f8b2-4045-8d53-aec14303217a",
+"license": "other-oa",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Lirias (KU Leuven)",
+"url": "https://lirias.kuleuven.be/handle/20.500.12942/798600"
+}
+],
+"score": 4.0,
+"methods": [],
+"fields": [],
+"hits": {},
+"first_seen": "2027-01-02",
+"id": "4292d3c822d08e38",
+"pdf": ""
+},
+{
 "title": "Extracting Child Maltreatment Features from Australian Child Protection Intake Reports: A Computational Text Analysis Study (Preprint)",
 "abstract": "BACKGROUND Child protection intake reports document notifications containing details of notifier’s concerns, person(s) involved and other detailed relevant information. Although child protection intake reports contain valuable information, their use in statistical reporting is limited by the difficulty of extracting structured information from free-text unstructured data. OBJECTIVE This study aimed to evaluate the technical feasibility of employing a computational text-analysis framework for extracting child maltreatment information from these highly sensitive data sources. METHODS 10,100 South Australian Department for Child Protection (DCP) intake reports were used in this study: 100 redacted reports were manually annotated by domain experts for 13 out of 14 features (age, sex, gender, Aboriginal and Torres Strait Islander status, special health care needs or disabilities, mental, behavioural or neurodevelopmental (MBN) disorders, suicidality, substance use, physical, emotional and sexual abuse acts, and mentions of neglect and injuries), with family household composition being the only non-annotated feature. Aboriginal Torres Strait Islander status was examined solely to verify exclusion following ethics compliance. These annotations were used to develop an annotation guide to be used as a reference for an additional 300 (out of 10,000) randomly selected reports which were used as development (n=100), validation (n=100), and evaluation (n=100) sets for the text mining methods. Subsequently, 10,000 reports were text mined on-site. The text mining pipeline incorporated three rule-based approaches: regular expressions, rule-based with subject-feature linkage, and dictionary-based with regular expressions. RESULTS Our evaluation showed promising performance for all three approaches (F1-Score>0.87) across all features. ‘Physical abuse acts’ and ‘injury mentions’ had the best F1-Scores with 0.936 and 0.950. Text mining 10,000 reports identified 39.6% (n=3,961) of reports containing at least one MBN disorder mention, including 14.8% (n=1,480) linked to children and 13.1% (n=1,307) linked to alleged perpetrators. CONCLUSIONS The results demonstrate that it is feasible to use rule-based approaches to child protection intake reports to extract information previously not available in structured format for research and reporting purposes. To our knowledge, this is the first Australian study to demonstrate the technical feasibility of computational text analysis on sensitive child protection data. Further research is needed to refine the methods and assess their application in practice; findings should be interpreted with caution.",
 "authors": [
@@ -24353,6 +24975,41 @@
 ]
 },
 "first_seen": "2027-01-01",
+"id": "af333b9b5826f9b1",
+"pdf": ""
+},
+{
+"title": "From anatomy to affection: the historical semantics of the Turkic lexeme baɣїr “liver”",
+"abstract": "This article examines the historical semantics of the Turkic lexical family represented by Old Turkic “baɣїr”, Kazakh “bawyr”, Tatar “bavır”, Tuvan “baar”, Khakas “paar”, and cognate forms. It explores how anatomical reference intersects with the linguistic conceptualisation of kinship, affection, compassion, and emotional distress across geographically dispersed Turkic speech communities. The central objective is to reconstruct the relationships among these meanings while distinguishing historically attested semantic developments from analytically plausible interpretations and later cultural reinterpretations. The study reanalyses a previously assembled comparative dataset comprising historical lexicographic attestations, literary passages, contemporary dictionary entries, phraseological units, and proverbs. Its sources encompass Old Uyghur materials, Dīwān Luġāt at-Turk, Kutadgu Bilig, Kipchak lexicography, Old Anatolian Turkish, and selected modern Turkic languages. The methodological framework integrates historical-comparative linguistics, contextual lexicalsemantic analysis, conceptual metaphor and metonymy theory, and a cultural-linguistic account of shared conceptualisations. Particular attention is paid to evidential status: dictionary definitions, contextual meanings, conventionalised figurative expressions, and interpretive reconstructions are evaluated separately. Correspondences between written forms support lexical comparison but are not presented as a comprehensive demonstration of regular phonological developments. The analysis identifies a recurrent polysemous network linking ‘liver’, ‘inner body’, ‘chest/bosom’, ‘emotional interiority’, ‘affection’ and ‘kinship’. Within this network, bodily interiority and physical proximityprovide recurrent motivations for expressions of attachment, protection, adoption, and familial belonging. Metonymic associations between an internal organ and emotional experience interact withmetaphorical mappings through which burning, hardness, and bodily pain articulate suffering and emotional disposition. Historical derivatives glossed as ‘compassionate’ establish that affective meanings are attested in earlier linguistic periods and cannot be treated as exclusively modern innovations. Nevertheless, the available evidence does not warrant arranging all meanings into a single, universallyapplicable sequence of semantic change. Cross-linguistic comparison also reveals substantial asymmetry in the distribution and conventionalisation of individual senses. In contemporary standard Turkish, “bağır” primarily denotes the chest, bosom, or figurative interior, whereas “ciğer” and “karaciğer” conventionally express the anatomical meaning ‘liver’. Such differences demonstrate that cognate vocabulary can preserve shared semantic associations while undergoing divergent lexical specialisation. The article argues that this lexical family constitutes a significant and internally differentiated component of shared Turkic linguistic and cultural heritage. Its contribution lies in connecting diachronic lexical evidence with embodied and culturally mediated meaning construction without conflating semantic recurrence with uninterrupted ritual transmission or exclusive ethnic ownership. By distinguishing lexical inheritance, documented semantic extension, and cultural reinterpretation, the study establishes a transparent analytical framework for future corpus-based investigation of semantic chronology, phraseological conventionalisation, and regional variation. It thereby clarifies both the explanatory value and the evidential limits of using organ vocabulary to investigate the historical articulation of emotion, intimacy, and social relatedness.",
+"authors": [
+"З. Отузбай"
+],
+"date": "2026-12-01",
+"url": "https://doaj.org/article/4f29f6ea56a1462d9d6f47d31b630e25",
+"doi": "",
+"kind": "published",
+"pdf_url": "",
+"license": "cc-by-nc",
+"versions": [
+{
+"source": "OpenAlex",
+"venue": "Turkic Studies Journal",
+"url": "https://doaj.org/article/4f29f6ea56a1462d9d6f47d31b630e25"
+}
+],
+"score": 4.5,
+"methods": [
+"Embeddings and meaning"
+],
+"fields": [
+"Society and culture"
+],
+"hits": {
+"Embeddings and meaning": [
+"semantic change"
+]
+},
+"first_seen": "2027-01-02",
 "id": "af333b9b5826f9b1",
 "pdf": ""
 },
